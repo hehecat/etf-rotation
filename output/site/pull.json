@@ -1,21 +1,21 @@
 {
-  "stamp": "2026-10-07T14:40:55",
+  "stamp": "2026-11-27T17:36:37",
   "pool": "pool",
   "bars": 120,
   "bench": "SH510300",
   "bench_only": true,
   "before": {
-    "data_asof": "2026-09-30",
-    "data_lag": true
+    "data_asof": "2026-11-27",
+    "data_lag": false
   },
   "after": {
-    "data_asof": "2026-09-30",
-    "data_lag": true
+    "data_asof": "2026-11-27",
+    "data_lag": false
   },
   "advanced": false,
   "cleared_lag": false,
   "ok_n": 1,
   "fail_n": 0,
   "fail": [],
-  "bench_last": "2026-09-30"
+  "bench_last": "2026-11-27"
 }

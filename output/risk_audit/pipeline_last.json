@@ -1,5 +1,5 @@
 {
-  "stamp": "20261007_144051",
+  "stamp": "20261127_173633",
   "steps_requested": [
     "pull",
     "signal",
@@ -24,6 +24,7 @@
   ],
   "steps_run": [
     "pull",
+    "signal",
     "monitor",
     "compare",
     "live",
@@ -40,15 +41,16 @@
     "digest",
     "progress",
     "pulse",
+    "email",
     "pages"
   ],
   "strategy": "c01",
   "shadow": "c01_q10_vt08_soft_oh38_xgn",
   "dry_run": false,
-  "trading_day": false,
-  "trading_day_note": "source=cn_holidays_beyond_bench date=2026-10-07 bench_n=120 closed=True makeup=False asof=2026-09-30 lag=True",
-  "data_asof": "2026-09-15",
-  "data_lag": true,
+  "trading_day": true,
+  "trading_day_note": "source=bench_calendar date=2026-11-27 bench_n=120 closed=False makeup=False asof=2026-11-27 lag=False",
+  "data_asof": "2026-11-27",
+  "data_lag": false,
   "ok": true,
   "alert_error_n": 0,
   "alert_warn_n": 0,
@@ -56,25 +58,9 @@
   "monitor_fail_on_alert": true,
   "results": [
     {
-      "step": "signal",
-      "ok": true,
-      "skipped": true,
-      "reason": "non_trading_day",
-      "exit": 0,
-      "seconds": 0
-    },
-    {
-      "step": "email",
-      "ok": true,
-      "skipped": true,
-      "reason": "non_trading_day",
-      "exit": 0,
-      "seconds": 0
-    },
-    {
       "step": "pull",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "pull",
         "--no-follow",
@@ -82,12 +68,32 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.52
+      "seconds": 1.32
+    },
+    {
+      "step": "signal",
+      "cmd": [
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+        "/home/runner/work/etf-rotation/etf-rotation/scripts/run_signal.py",
+        "--strategy",
+        "c01",
+        "--shadow",
+        "c01_q10_vt08_soft_oh38_xgn",
+        "--pool",
+        "pool",
+        "--bars",
+        "120",
+        "--extra-shadows",
+        "c01_q10_vt08_soft_oh38,c01_q10_vt08_soft_oh38_xgn,c01_q10_vt09_oh35,c01_q10_vt11"
+      ],
+      "exit": 0,
+      "ok": true,
+      "seconds": 14.95
     },
     {
       "step": "monitor",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/shadow_monitor.py",
         "--shadows",
         "c01_q10_vt08_soft_oh38,c01_q10_vt08_soft_oh38_xgn,c01_q10_vt09_oh35,c01_q10_vt11",
@@ -101,12 +107,12 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.17
+      "seconds": 0.05
     },
     {
       "step": "summary",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/shadow_summary.py",
         "--names",
         "c01_q10_vt08_soft_oh38,c01_q10_vt08_soft_oh38_xgn,c01_q10_vt09_oh35,c01_q10_vt11",
@@ -117,12 +123,12 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.05
+      "seconds": 0.04
     },
     {
       "step": "compare",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/shadow_compare.py",
         "--json-out",
         "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/shadow_compare.json",
@@ -136,7 +142,7 @@
     {
       "step": "live",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/shadow_live.py",
         "--json-out",
         "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/shadow_live.json",
@@ -148,12 +154,12 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.6
+      "seconds": 1.35
     },
     {
       "step": "status",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/research_status.py",
         "--json-out",
         "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/research_status.json",
@@ -162,302 +168,322 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.05
     },
     {
       "step": "today",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "today"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.07
     },
     {
       "step": "asof",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "asof"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.07
     },
     {
       "step": "yield",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "yield"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.07
     },
     {
       "step": "brief",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "brief"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.07
     },
     {
       "step": "data",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "data"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.07
     },
     {
       "step": "next",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "next",
         "--no-refresh"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "go",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "go",
         "--no-wait",
         "--no-pull"
       ],
-      "exit": 4,
+      "exit": 0,
       "ok": true,
-      "seconds": 0.56,
-      "decision_exit": 4,
-      "note": "go decision code ignored for pipeline ok"
+      "seconds": 0.6
     },
     {
       "step": "ready",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "ready"
       ],
-      "exit": 3,
+      "exit": 0,
       "ok": true,
-      "seconds": 0.17,
-      "decision_exit": 3,
-      "note": "ready level code ignored for pipeline ok"
+      "seconds": 0.07
     },
     {
       "step": "digest",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "digest",
         "--no-refresh"
       ],
-      "exit": 3,
+      "exit": 0,
       "ok": true,
-      "seconds": 0.12,
-      "decision_exit": 3,
-      "note": "digest level code ignored for pipeline ok"
+      "seconds": 0.07
     },
     {
       "step": "progress",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "progress",
         "--no-refresh"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "pulse",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "pulse",
         "--no-refresh",
         "--quiet"
       ],
-      "exit": 3,
+      "exit": 0,
       "ok": true,
-      "seconds": 0.12,
-      "decision_exit": 3,
-      "note": "pulse level code ignored for pipeline ok"
+      "seconds": 0.06
     },
     {
       "step": "ledger",
       "ok": true,
       "exit": 0,
-      "date": "2026-09-15",
-      "readable_yield": false,
-      "level": "WAIT_DATA",
+      "date": "2026-11-27",
+      "readable_yield": true,
+      "level": "READY",
       "seconds": 0
+    },
+    {
+      "step": "email",
+      "cmd": [
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+        "/home/runner/work/etf-rotation/etf-rotation/scripts/send_email.py",
+        "--append-shadow",
+        "--append-alerts",
+        "--append-status",
+        "--append-compare",
+        "--append-live",
+        "--append-today",
+        "--append-asof",
+        "--append-yield",
+        "--append-brief",
+        "--append-data",
+        "--append-next",
+        "--append-go",
+        "--append-ready",
+        "--append-digest",
+        "--append-progress",
+        "--append-pulse",
+        "--shadow-names",
+        "c01_q10_vt08_soft_oh38,c01_q10_vt08_soft_oh38_xgn,c01_q10_vt09_oh35,c01_q10_vt11"
+      ],
+      "exit": 0,
+      "ok": true,
+      "seconds": 3.67
     },
     {
       "step": "pages",
       "cmd": [
-        "/opt/hostedtoolcache/Python/3.11.16/x64/bin/python3",
+        "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
         "/home/runner/work/etf-rotation/etf-rotation/scripts/build_pages.py",
         "--out",
         "output/site"
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.22
+      "seconds": 0.08
     }
   ],
   "latest_txt": "/home/runner/work/etf-rotation/etf-rotation/output/latest.txt",
   "latest_json": "/home/runner/work/etf-rotation/etf-rotation/output/latest.json",
-  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261007_144051.log",
+  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261127_173633.log",
   "pages_out": "output/site",
   "yield": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -1.518,
-    "live_excess_pct": 5.8979,
-    "bench_return_pct": -7.4159,
-    "days_live": 40,
+    "live_return_pct": -1.522,
+    "live_excess_pct": 11.5342,
+    "bench_return_pct": -13.0562,
+    "days_live": 41,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "空仓",
-    "market_asof": "2026-09-15",
-    "data_lag": true
+    "holdings": "家电ETF",
+    "market_asof": "2026-11-27",
+    "data_lag": false
   },
   "brief": {
-    "stamp": "2026-10-07T14:40:58",
-    "market_asof": "2026-09-15",
-    "data_lag": true,
-    "action": "⚪ 空仓观望",
-    "market_ok": false,
-    "live_return_pct": -1.518,
-    "live_excess_pct": 5.8979,
-    "days_live": 40,
+    "stamp": "2026-11-27T17:36:54",
+    "market_asof": "2026-11-27",
+    "data_lag": false,
+    "action": "🟢 买入 家电ETF",
+    "market_ok": true,
+    "live_return_pct": -1.522,
+    "live_excess_pct": 11.5342,
+    "days_live": 41,
     "thin_live": false,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/brief.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/brief.json"
   },
   "data_status": {
-    "market_asof": "2026-09-15",
-    "data_lag": true,
-    "latest_stale": true,
-    "decision": "refresh",
-    "action": "⚪ 空仓观望",
+    "market_asof": "2026-11-27",
+    "data_lag": false,
+    "latest_stale": false,
+    "decision": "ok",
+    "action": "🟢 买入 家电ETF",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/data_status.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/data_status.json"
   },
   "next": {
-    "decision": "refresh",
-    "market_asof": "2026-09-15",
-    "data_lag": true,
-    "latest_stale": true,
-    "recommend": "./etf refresh",
-    "why": "latest 过旧, 需刷信号; 然后 ./etf",
+    "decision": "ok",
+    "market_asof": "2026-11-27",
+    "data_lag": false,
+    "latest_stale": false,
+    "recommend": "./etf",
+    "why": "数据齐: 裸 ./etf=pulse 看可判后读 yield",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/next.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/next.json"
   },
   "pull": {
-    "stamp": "2026-10-07T14:40:55",
+    "stamp": "2026-11-27T17:36:37",
     "before": {
-      "data_asof": "2026-09-30",
-      "data_lag": true
+      "data_asof": "2026-11-27",
+      "data_lag": false
     },
     "after": {
-      "data_asof": "2026-09-30",
-      "data_lag": true
+      "data_asof": "2026-11-27",
+      "data_lag": false
     },
     "advanced": false,
     "cleared_lag": false,
     "ok_n": 1,
     "fail_n": 0,
-    "bench_last": "2026-09-30",
+    "bench_last": "2026-11-27",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/pull.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pull.json"
   },
   "go": {
-    "stamp": "2026-10-07T14:40:58",
-    "decision": "refresh",
-    "market_asof": "2026-09-15",
-    "data_lag": true,
+    "stamp": "2026-11-27T17:36:54",
+    "decision": "ok",
+    "market_asof": "2026-11-27",
+    "data_lag": false,
     "did_wait": false,
     "wait_code": 0,
-    "recommend": "./etf refresh",
+    "recommend": "./etf",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/go.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/go.json"
   },
   "ready": {
-    "level": "WAIT_DATA",
-    "ready": false,
-    "market_asof": "2026-09-15",
-    "data_lag": true,
-    "days_live": 40,
+    "level": "READY",
+    "ready": true,
+    "market_asof": "2026-11-27",
+    "data_lag": false,
+    "days_live": 41,
     "thin_live": false,
-    "live_return_pct": -1.518,
-    "live_excess_pct": 5.8979,
-    "note": "行情滞后; 收益字段可能仅锚日 → ./etf wait-asof",
+    "live_return_pct": -1.522,
+    "live_excess_pct": 11.5342,
+    "note": "可用 live%/xs% 做真实有效收益结论",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/ready.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/ready.json"
   },
   "digest": {
-    "level": "WAIT_DATA",
-    "market_asof": "2026-09-15",
-    "data_lag": true,
-    "decision": "refresh",
-    "live_return_pct": -1.518,
-    "live_excess_pct": 5.8979,
-    "days_live": 40,
-    "recommend": "./etf wait --timeout 600",
+    "level": "READY",
+    "market_asof": "2026-11-27",
+    "data_lag": false,
+    "decision": "ok",
+    "live_return_pct": -1.522,
+    "live_excess_pct": 11.5342,
+    "days_live": 41,
+    "recommend": "./etf yield",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/digest.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/digest.json"
   },
   "progress": {
-    "date": "2026-09-15",
-    "level": "WAIT_DATA",
-    "market_asof": "2026-09-15",
-    "days_live": 40,
+    "date": "2026-11-27",
+    "level": "READY",
+    "market_asof": "2026-11-27",
+    "days_live": 41,
     "days_to_ready": 0,
-    "live_return_pct": -1.518,
-    "live_excess_pct": 5.8979,
-    "data_lag": true,
+    "live_return_pct": -1.522,
+    "live_excess_pct": 11.5342,
+    "data_lag": false,
     "source": "pulse",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/progress.txt",
     "path_jsonl": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/progress.jsonl"
   },
   "pulse": {
-    "level": "WAIT_DATA",
-    "market_asof": "2026-09-15",
-    "days_live": 40,
+    "level": "READY",
+    "market_asof": "2026-11-27",
+    "days_live": 41,
     "days_to_ready": 0,
     "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-    "decision": "refresh",
-    "next_action": "refresh",
-    "why": "latest 过旧, 先刷信号",
-    "recommend": "./etf refresh",
-    "exit_code": 3,
-    "readable_yield": false,
-    "live_return_pct": -1.518,
-    "live_excess_pct": 5.8979,
+    "decision": "ok",
+    "next_action": "read_yield",
+    "why": "可判: 以 live%+xs% 为真实有效收益",
+    "recommend": "./etf yield",
+    "exit_code": 0,
+    "readable_yield": true,
+    "live_return_pct": -1.522,
+    "live_excess_pct": 11.5342,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/pulse.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pulse.json"
   },
-  "ready_level": "WAIT_DATA",
+  "ready_level": "READY",
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "next_action": "refresh",
-  "readable_yield": false,
-  "pulse_exit": 3
+  "next_action": "read_yield",
+  "readable_yield": true,
+  "pulse_exit": 0
 }

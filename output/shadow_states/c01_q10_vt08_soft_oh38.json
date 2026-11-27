@@ -1,6 +1,13 @@
 {
-  "cash": 98481.9,
-  "holding": null,
+  "cash": 14408.2,
+  "holding": {
+    "code": "SZ159996",
+    "name": "家电ETF",
+    "buy_price": 1.385,
+    "shares": 60700,
+    "buy_date": "2026-11-27",
+    "park": false
+  },
   "trades": [
     {
       "date": "2026-08-07",
@@ -20,20 +27,38 @@
       "shares": 28500,
       "pnl_pct": -1.97,
       "reason": "趋势空仓"
+    },
+    {
+      "date": "2026-11-27",
+      "action": "BUY",
+      "code": "SZ159996",
+      "name": "家电ETF",
+      "price": 1.385,
+      "shares": 60700,
+      "reason": "信号买入"
     }
   ],
   "total_trades": 1,
   "wins": 0,
   "losses": 1,
   "total_pnl": -1514.26,
-  "total_value": 98481.9,
+  "total_value": 98477.7,
   "return_pct": -1.52,
-  "last_rebalance": "2026-08-07",
+  "last_rebalance": "2026-11-27",
   "config": "C01_Q10_VT08_SOFT_OH38_双端研究候选",
-  "last_update": "2026-09-15 12:50",
-  "holdings": [],
-  "days_to_rebalance": 0,
-  "market_ok": false,
+  "last_update": "2026-11-27 17:36",
+  "holdings": [
+    {
+      "code": "SZ159996",
+      "name": "家电ETF",
+      "buy_price": 1.385,
+      "shares": 60700,
+      "buy_date": "2026-11-27",
+      "park": false
+    }
+  ],
+  "days_to_rebalance": 10,
+  "market_ok": true,
   "nav_history": [
     {
       "date": "2026-07-21",
@@ -198,6 +223,10 @@
     {
       "date": "2026-09-15",
       "nav": 98481.9
+    },
+    {
+      "date": "2026-11-27",
+      "nav": 98477.7
     }
   ],
   "port_rets": [
@@ -240,22 +269,23 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.0,
+    -4.264743064463783e-05
   ],
   "live_start_date": "2026-07-21",
   "live_anchor_nav": 100000.0,
   "live": {
     "anchor_nav": 100000.0,
     "start_date": "2026-07-21",
-    "nav": 98481.9,
-    "return_pct": -1.518,
-    "n_nav": 41,
-    "n_rets": 40,
-    "sharpe": -1.183,
-    "n_trades": 2,
-    "n_holdings": 0,
-    "holdings": "空仓",
-    "asof": "2026-09-15 12:50",
+    "nav": 98477.7,
+    "return_pct": -1.522,
+    "n_nav": 42,
+    "n_rets": 41,
+    "sharpe": -1.173,
+    "n_trades": 3,
+    "n_holdings": 1,
+    "holdings": "家电ETF",
+    "asof": "2026-11-27 17:36",
     "from_warmup": false
   }
 }

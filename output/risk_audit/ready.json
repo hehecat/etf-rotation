@@ -1,21 +1,19 @@
 {
-  "stamp": "2026-10-07T14:40:58",
-  "level": "WAIT_DATA",
-  "note": "行情滞后; 收益字段可能仅锚日 → ./etf wait-asof",
-  "market_asof": "2026-09-15",
-  "data_lag": true,
-  "days_live": 40,
+  "stamp": "2026-11-27T17:36:55",
+  "level": "READY",
+  "note": "可用 live%/xs% 做真实有效收益结论",
+  "market_asof": "2026-11-27",
+  "data_lag": false,
+  "days_live": 41,
   "thin_live": false,
-  "live_return_pct": -1.518,
-  "live_excess_pct": 5.8979,
-  "action": "⚪ 空仓观望",
-  "market_ok": false,
-  "holdings": "空仓",
-  "decision": "refresh",
-  "blockers": [
-    "DATA_LAG: 行情未到 wall 日, xs 勿解读"
-  ],
+  "live_return_pct": -1.522,
+  "live_excess_pct": 11.5342,
+  "action": "🟢 买入 家电ETF",
+  "market_ok": true,
+  "holdings": "家电ETF",
+  "decision": "ok",
+  "blockers": [],
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "ready": false
+  "ready": true
 }

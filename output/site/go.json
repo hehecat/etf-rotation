@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-10-07T14:40:58",
-  "decision": "refresh",
-  "data_lag": true,
-  "market_asof": "2026-09-15",
+  "stamp": "2026-11-27T17:36:54",
+  "decision": "ok",
+  "data_lag": false,
+  "market_asof": "2026-11-27",
   "wait_code": 0,
   "did_wait": false,
-  "recommend": "./etf refresh",
+  "recommend": "./etf",
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "ready_level": "WAIT_DATA"
+  "ready_level": "READY"
 }

@@ -1,14 +1,14 @@
 ======== PROGRESS 可判性轨迹 ========
-2026-09-11 level=READY asof=2026-09-11 Lrets=38 dtr=0 live=-1.518 xs=2.8271 lag=False src=pulse
-2026-09-11 level=READY asof=2026-09-11 Lrets=38 dtr=0 live=-1.518 xs=2.8271 lag=False src=pull_noadv
-2026-09-14 level=READY asof=2026-09-14 Lrets=39 dtr=0 live=-1.518 xs=3.3911 lag=False src=go
-2026-09-14 level=READY asof=2026-09-14 Lrets=39 dtr=0 live=-1.518 xs=3.3911 lag=False src=ready
 2026-09-14 level=READY asof=2026-09-14 Lrets=39 dtr=0 live=-1.518 xs=3.3911 lag=False src=digest
 2026-09-14 level=READY asof=2026-09-14 Lrets=39 dtr=0 live=-1.518 xs=3.3911 lag=False src=pulse
 2026-09-14 level=READY asof=2026-09-14 Lrets=39 dtr=0 live=-1.518 xs=3.3911 lag=False src=pull_noadv
-2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=pull_noadv
 2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=go
 2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=ready
 2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=digest
 2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=pulse
+2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=pull_noadv
+2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=go
+2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=ready
+2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=digest
+2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=pulse
 ========
