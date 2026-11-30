@@ -1,15 +1,15 @@
 {
-  "stamp": "2026-11-27T17:37:00",
-  "date": "2026-11-27",
+  "stamp": "2026-11-30T20:28:16",
+  "date": "2026-11-30",
   "level": "READY",
-  "market_asof": "2026-11-27",
+  "market_asof": "2026-11-30",
   "data_lag": false,
-  "days_live": 41,
+  "days_live": 42,
   "days_to_ready": 0,
   "thin_live": false,
-  "live_return_pct": -1.522,
-  "live_excess_pct": 11.5342,
+  "live_return_pct": 0.602,
+  "live_excess_pct": 13.2195,
   "decision": "ok",
-  "action": "🟢 买入 家电ETF",
+  "action": "🟡 持有 家电ETF (无需操作)",
   "source": "pull_noadv"
 }

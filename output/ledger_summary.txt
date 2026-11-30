@@ -1,10 +1,10 @@
 ======== LEDGER 日更账本 ========
-样本日: 39  (2026-07-21 → 2026-11-27)
-可读收益日: 36  THIN: 2  DATA_LAG: 2
-趋势开/关: 9/30  生产空仓/有仓: 30/9
-可读 xs%: n=36 中位=1.8244  min=-0.203 max=11.5342  +日35/-日1  last=11.5342
-可读 live%: n=36 中位=-1.518  min=-1.522 max=2.362  last=-1.522
-最新: 2026-11-27 level=READY readable=True live=-1.522 xs=11.5342 action=🟢 买入 家电ETF next=read_yield
+样本日: 40  (2026-07-21 → 2026-11-30)
+可读收益日: 37  THIN: 2  DATA_LAG: 2
+趋势开/关: 10/30  生产空仓/有仓: 30/10
+可读 xs%: n=37 中位=1.8244  min=-0.203 max=13.2195  +日36/-日1  last=13.2195
+可读 live%: n=37 中位=-1.518  min=-1.522 max=2.362  last=0.602
+最新: 2026-11-30 level=READY readable=True live=0.602 xs=13.2195 action=🟡 持有 家电ETF (无需操作) next=read_yield
 口径: 只认 live%+xs%; lag/THIN 日不参与改进判断
 改进门槛: 可读日≥60 且 dual-end 门控仍过, 才讨论结构变更
 ========
