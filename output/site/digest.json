@@ -1,17 +1,17 @@
 {
-  "stamp": "2026-11-30T20:28:10",
+  "stamp": "2026-12-02T04:53:01",
   "level": "READY",
-  "market_asof": "2026-11-30",
+  "market_asof": "2026-12-02",
   "data_lag": false,
   "decision": "ok",
   "action": "🟡 持有 家电ETF (无需操作)",
   "market_ok": true,
-  "live_return_pct": 0.602,
-  "live_excess_pct": 13.2195,
-  "days_live": 42,
+  "live_return_pct": -0.551,
+  "live_excess_pct": 12.8394,
+  "days_live": 43,
   "thin_live": false,
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "recommend": "./etf yield",
-  "text": "======== DIGEST ========\n可判性: READY\nasof: 2026-11-30 lag=False\nlive=0.602 xs=13.2195 Lrets=42 thin=False\ndecision: ok\neta: 样本已够, 若无 DATA_LAG 则应 READY\n推荐: ./etf yield\n========\n"
+  "text": "======== DIGEST ========\n可判性: READY\nasof: 2026-12-02 lag=False\nlive=-0.551 xs=12.8394 Lrets=43 thin=False\ndecision: ok\neta: 样本已够, 若无 DATA_LAG 则应 READY\n推荐: ./etf yield\n========\n"
 }

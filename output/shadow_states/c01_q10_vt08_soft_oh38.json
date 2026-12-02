@@ -42,11 +42,11 @@
   "wins": 0,
   "losses": 1,
   "total_pnl": -1514.26,
-  "total_value": 100602.2,
-  "return_pct": 0.6,
+  "total_value": 99448.9,
+  "return_pct": -0.55,
   "last_rebalance": "2026-11-27",
   "config": "C01_Q10_VT08_SOFT_OH38_双端研究候选",
-  "last_update": "2026-11-30 20:27",
+  "last_update": "2026-12-02 04:52",
   "holdings": [
     {
       "code": "SZ159996",
@@ -57,7 +57,7 @@
       "park": false
     }
   ],
-  "days_to_rebalance": 9,
+  "days_to_rebalance": 7,
   "market_ok": true,
   "nav_history": [
     {
@@ -231,6 +231,10 @@
     {
       "date": "2026-11-30",
       "nav": 100602.2
+    },
+    {
+      "date": "2026-12-02",
+      "nav": 99448.9
     }
   ],
   "port_rets": [
@@ -275,22 +279,23 @@
     0.0,
     0.0,
     -4.264743064463783e-05,
-    0.02157341205166241
+    0.02157341205166241,
+    -0.011463964008739391
   ],
   "live_start_date": "2026-07-21",
   "live_anchor_nav": 100000.0,
   "live": {
     "anchor_nav": 100000.0,
     "start_date": "2026-07-21",
-    "nav": 100602.2,
-    "return_pct": 0.602,
-    "n_nav": 43,
-    "n_rets": 42,
-    "sharpe": 0.429,
+    "nav": 99448.9,
+    "return_pct": -0.551,
+    "n_nav": 44,
+    "n_rets": 43,
+    "sharpe": -0.287,
     "n_trades": 3,
     "n_holdings": 1,
     "holdings": "家电ETF",
-    "asof": "2026-11-30 20:27",
+    "asof": "2026-12-02 04:52",
     "from_warmup": false
   }
 }

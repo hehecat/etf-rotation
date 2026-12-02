@@ -225,7 +225,7 @@ footer{
     <div class="brand-row">
       <div class="brand-meta">
         <h1>ETF 轮动 · 日更面板</h1>
-        <div class="muted">生成于 2026-11-30 20:28:14 · 生产账户冻结 · 研究影子观察中</div>
+        <div class="muted">生成于 2026-12-02 04:53:05 · 生产账户冻结 · 研究影子观察中</div>
       </div>
       <span class="chip">只读 · 非投资建议</span>
     </div>
@@ -246,20 +246,20 @@ footer{
 </div>
 <p><span class="badge ok">无告警</span></p>
 <div class="card"><details><summary>今日速览</summary><pre class='raw'>======== ETF 今日速览 ========
-时间: 2026-11-30T20:28:09
+时间: 2026-12-02T04:53:00
 信号默认影子: c01_q10_vt08_soft_oh38_xgn
 ----------------------------
 生产动作: 🟡 持有 家电ETF (无需操作)
-市场: 开  宽度=0.36538461538461536  配置=C01_效15d  信号时间: 2026-11-30 20:27  行情截至: 2026-11-30
+市场: 开  宽度=0.21153846153846154  配置=C01_效15d  信号时间: 2026-12-02 04:52  行情截至: 2026-12-02
 原因:
-  · 持仓即最优 家电ETF → 继续持有
-研究影子动作: HOLD 家电ETF @暴露86%
+  · 有更优标黄金ETF, 但调仓窗口未到(还需12日)
+研究影子动作: HOLD 黄金ETF @暴露86%
 研究目标暴露: 85.5%
 -------- 有效收益 (SIGNAL) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=+0.602%  xs=+13.220%  bench=-12.617%
-  from=2026-07-21  Lrets=42  持仓=家电ETF
-  行情截至: 2026-11-30
+  live=-0.551%  xs=+12.839%  bench=-13.390%
+  from=2026-07-21  Lrets=43  持仓=家电ETF
+  行情截至: 2026-12-02
 -------- 监控告警 --------
   error=0 warn=0 ok=True
 -------- 下一步 --------
@@ -278,8 +278,8 @@ ETA: 样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details><summary>脉搏</summary><pre class='raw'>======== PULSE 脉搏 ========
 level: READY
-asof: 2026-11-30 lag=False
-live=0.602 xs=13.2195 Lrets=42 thin=False
+asof: 2026-12-02 lag=False
+live=-0.551 xs=12.8394 Lrets=43 thin=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 decision: ok
 next_action: read_yield
@@ -290,71 +290,66 @@ readable_yield: True
 ========
 </pre></details><details><summary>摘要</summary><pre class='raw'>======== DIGEST ========
 可判性: READY
-asof: 2026-11-30 lag=False
-live=0.602 xs=13.2195 Lrets=42 thin=False
+asof: 2026-12-02 lag=False
+live=-0.551 xs=12.8394 Lrets=43 thin=False
 decision: ok
 eta: 样本已够, 若无 DATA_LAG 则应 READY
 推荐: ./etf yield
 ========
 </pre></details><details><summary>可判性</summary><pre class='raw'>======== READY 有效收益可判性 ========
 level: READY
-asof: 2026-11-30 lag=False
-live=0.602 xs=13.2195 Lrets=42 thin=False
+asof: 2026-12-02 lag=False
+live=-0.551 xs=12.8394 Lrets=43 thin=False
 decision: ok
 days_to_ready: 0
 eta: 样本已够, 若无 DATA_LAG 则应 READY
 blockers: 无
 ========
 </pre></details><details><summary>有效收益</summary><pre class='raw'>======== 有效收益 (live段) ========
-时间: 2026-11-30T20:28:09
-行情截至: 2026-11-30
+时间: 2026-12-02T04:53:01
+行情截至: 2026-12-02
 动作: 🟡 持有 家电ETF (无需操作)  市场: 开
 策略: c01_q10_vt08_soft_oh38_xgn
-live=0.602 xs=13.2195 bench=-12.6175 Lrets=42 thin=False
+live=-0.551 xs=12.8394 bench=-13.3904 Lrets=43 thin=False
 from=2026-07-21 持仓=家电ETF
 days_to_ready=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details id='asof'><summary>行情取证</summary><pre class='raw'>======== 行情/收益取证 ========
-时间: 2026-11-30T20:28:09
-交易日: True date=2026-11-30 source=bench_calendar
-行情截至: 2026-11-30
-信号时间: 2026-11-30 20:27  动作: 🟡 持有 家电ETF (无需操作)  市场: 开
+时间: 2026-12-02T04:53:00
+交易日: True date=2026-12-02 source=bench_calendar
+行情截至: 2026-12-02
+信号时间: 2026-12-02 04:52  动作: 🟡 持有 家电ETF (无需操作)  市场: 开
 SIGNAL: c01_q10_vt08_soft_oh38_xgn
-  live=0.602 xs=13.2195 Lrets=42 thin=False 持仓=家电ETF
-pipeline_last: stamp=20261127_173633 ok=True asof=2026-11-27 lag=False
-site_meta: asof=2026-11-27 lag=True
+  live=-0.551 xs=12.8394 Lrets=43 thin=False 持仓=家电ETF
+pipeline_last: stamp=20261130_202750 ok=True asof=2026-11-30 lag=False
+site_meta: asof=2026-11-30 lag=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY
 ========
 </pre></details><details id='data'><summary>行情状态</summary><pre class='raw'>======== 行情状态 ========
-行情截至: 2026-11-30
-信号时间: 2026-11-30 20:27
+行情截至: 2026-12-02
+信号时间: 2026-12-02 04:52
 决策: ok
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details><summary>下一步</summary><pre class='raw'>======== NEXT 决策 ========
 decision: ok
-asof: 2026-11-30 lag=False stale=False
+asof: 2026-12-02 lag=False stale=False
 推荐: ./etf
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details id='pull'><summary>强刷行情</summary><pre class='raw'>======== PULL 强刷行情 ========
-刷前 asof=2026-11-30 lag=False
-刷后 asof=2026-11-30 lag=False
+刷前 asof=2026-12-02 lag=False
+刷后 asof=2026-12-02 lag=False
 advanced=False cleared_lag=False
 ok=1 fail=0
 ========
 </pre></details><details id='go'><summary>一键闭环</summary><pre class='raw'>======== GO 一键闭环 ========
 decision=ok
-asof=2026-11-30 lag=False
+asof=2026-12-02 lag=False
 did_wait=False wait_code=0
 推荐: ./etf
 ========
 </pre></details><details><summary>可判性轨迹</summary><pre class='raw'>======== PROGRESS 可判性轨迹 ========
-2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=digest
-2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=pulse
-2026-09-15 level=WAIT_DATA asof=2026-09-15 Lrets=40 dtr=0 live=-1.518 xs=5.8979 lag=True src=pull_noadv
-2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=go
-2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=ready
 2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=digest
 2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=pulse
 2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=pull_noadv
@@ -362,69 +357,74 @@ did_wait=False wait_code=0
 2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=ready
 2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=digest
 2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=pulse
+2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=pull_noadv
+2026-12-02 level=READY asof=2026-12-02 Lrets=43 dtr=0 live=-0.551 xs=12.8394 lag=False src=go
+2026-12-02 level=READY asof=2026-12-02 Lrets=43 dtr=0 live=-0.551 xs=12.8394 lag=False src=ready
+2026-12-02 level=READY asof=2026-12-02 Lrets=43 dtr=0 live=-0.551 xs=12.8394 lag=False src=digest
+2026-12-02 level=READY asof=2026-12-02 Lrets=43 dtr=0 live=-0.551 xs=12.8394 lag=False src=pulse
 ========
 </pre></details><details><summary>三合一速览</summary><pre class='raw'>======== BRIEF 速览 ========
-时间: 2026-11-30T20:28:09
-行情截至: 2026-11-30
+时间: 2026-12-02T04:53:01
+行情截至: 2026-12-02
 动作: 🟡 持有 家电ETF (无需操作)  市场: 开
-live=0.602 xs=13.2195 Lrets=42 thin=False
+live=-0.551 xs=12.8394 Lrets=43 thin=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details id='signal'><summary>信号原文</summary><pre class='raw'>================================================================
-  ETF跨行业轮动 · C01_效15d  2026-11-30 20:27
+  ETF跨行业轮动 · C01_效15d  2026-12-02 04:52
   因子: {&#x27;eff&#x27;: 0.6, &#x27;mtf&#x27;: 0.4} | 调仓15日 | 止损-8%
   迟滞20% | 最小持仓5日 | 冻结:True
 ================================================================
 
-📊 沪深300: 4.183  MA20:4.088(+2.3%)  20日:+2.4%  ✅ 向上(可开仓)
-📈 市场宽度: 37%  有效池:52  剔除异常:0
+📊 沪深300: 4.146  MA20:4.090(+1.4%)  20日:-0.7%  ✅ 向上(可开仓)
+📈 市场宽度: 21%  有效池:52  剔除异常:0
 
   【主策略】效率排名 TOP10
     # 名称                  现价     20日     效率  MTF     得分 状态
   --------------------------------------------------------------
-   1★ 家电ETF            1.420   +6.1%  0.297 1.00  +2.16 可选
-   2  科创50ETF          1.499  +19.0%  0.280 1.00  +2.02 可选
-   3  半导体ETF           0.843  +14.2%  0.192 1.00  +1.31 可选
-   4  物流ETF            1.132   -3.7%  0.289 0.33  +1.25 可选
-   5  沪深300ETF         4.183   +2.4%  0.142 1.00  +0.91 可选
-   6  煤炭ETF            1.147   -6.0%  0.269 0.00  +0.68 可选
-   7  人工智能ETF          1.450   +6.8%  0.106 1.00  +0.62 可选
-   8  房地产ETF           0.507   -5.9%  0.208 0.33  +0.60 可选
-   9  建材ETF            0.517   -4.8%  0.203 0.33  +0.56 可选
-  10  黄金ETF            7.775   -6.3%  0.190 0.33  +0.46 可选
+   1★ 黄金ETF            7.620  -11.4%  0.377 0.33  +0.95 可选
+   2  建材ETF            0.508   -8.3%  0.365 0.33  +0.88 可选
+   3  基建ETF            0.937   -4.7%  0.354 0.33  +0.82 可选
+   4  有色金属ETF          1.318  -10.3%  0.267 0.67  +0.79 可选
+   5  科创50ETF          1.469   +9.6%  0.172 1.00  +0.71 可选
+   6  半导体ETF           0.847   +9.7%  0.164 1.00  +0.67 可选
+   7  家电ETF            1.401   +3.4%  0.162 1.00  +0.65 可选
+   8  恒生科技ETF          0.440  -10.4%  0.288 0.33  +0.44 可选
+   9  光伏ETF            0.670   -7.7%  0.203 0.67  +0.42 可选
+  10  中概互联ETF          0.866  -11.2%  0.285 0.33  +0.42 可选
 
   【影子】C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ TOP5 (不交易)
     # 名称                 20日     5日    影子分
   ------------------------------------------
-    1 家电ETF            +6.1%  +3.6%  +0.00
-    2 科创50ETF         +19.0% +15.5%  +0.00
-    3 半导体ETF          +14.2% +12.7%  +0.00
-    4 物流ETF            -3.7%  +0.5%  +0.00
-    5 沪深300ETF         +2.4%  +4.0%  +0.00
+    1 黄金ETF           -11.4%  +1.7%  +0.00
+    2 建材ETF            -8.3%  +2.0%  +0.00
+    3 基建ETF            -4.7%  +2.6%  +0.00
+    4 有色金属ETF         -10.3%  +8.7%  +0.00
+    5 科创50ETF          +9.6% +17.1%  +0.00
 
 ================================================================
   ▸ 今日动作: 🟡 持有 家电ETF (无需操作)
 ================================================================
-    · 持仓即最优 家电ETF → 继续持有
+    · 有更优标黄金ETF, 但调仓窗口未到(还需12日)
 
   决策检查清单
     [✓] 大盘&gt;MA20     趋势过滤
-    [✗] 调仓窗口        距上次1日 / 需≥15日
-    [✗] 最小持仓        已持1/5日
-    [✓] 未触止损        浮盈亏+2.5% / 线-8%
-    [✓] 有合格标的       家电ETF 得分+2.16
+    [✗] 调仓窗口        距上次3日 / 需≥15日
+    [✗] 最小持仓        已持3/5日
+    [✓] 未触止损        浮盈亏+1.2% / 线-8%
+    [✓] 有合格标的       黄金ETF 得分+0.95
     [✓] 目标暴露        95.0%
 
-  调仓时钟: 上次 2026-11-27 | 已过 1 交易日 | 还需 14 交易日 | 锁定中
+  调仓时钟: 上次 2026-11-27 | 已过 3 交易日 | 还需 12 交易日 | 锁定中
 
 ================================================================
   模拟账户 · C01_效15d · 起步10万
 ================================================================
   持仓: 家电ETF(SZ159996)  67300股
   成本:1.385  止损:1.274
-  持仓天数: 1
-  现金:   4,909.85   持仓市值:  95,566.00
-  总资产: 100,475.85   总收益: +0.48%   累计盈亏: -1,870.25
+  持仓天数: 3
+  现金:   4,909.85   持仓市值:  94,287.30
+  总资产:  99,197.15   总收益: -0.80%   累计盈亏: -1,870.25
   交易: 1笔 (胜0/负1)  胜率:0%
 
   最近交易:
@@ -433,12 +433,12 @@ dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
     2026-11-27 BUY  家电ETF          1.385×67300 信号买入
 
   对照 · C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ
-    影子趋势: ✅  建议: HOLD 家电ETF @暴露86%
+    影子趋势: ✅  建议: HOLD 黄金ETF @暴露86%
     研究暴露: 85.5%  regime=chop×0.9  vol_scale=1.0 src=portfolio  inv=1.0
-    影子账户: 总资产=100602.2  收益=0.6%  port_rets=42  path=/home/runner/work/etf-rotation/etf-rotation/output/shadow_states/c01_q10_vt08_soft_oh38_xgn.json
+    影子账户: 总资产=99448.9  收益=-0.55%  port_rets=43  path=/home/runner/work/etf-rotation/etf-rotation/output/shadow_states/c01_q10_vt08_soft_oh38_xgn.json
     影子持仓: 家电ETF 60700股 @ 1.385
     注: vol_target 用组合已实现波动
-    · 持仓即最优 家电ETF → 继续持有
+    · 有更优标黄金ETF, 但调仓窗口未到(还需7日)
     主策略现态: 家电ETF
     主策略目标暴露: 95.0%
 
@@ -446,16 +446,16 @@ dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
   实盘备忘 (非投资建议)
     1. 继续持有 家电ETF, 无需操作
     2. 盯止损 1.274
-    3. 调仓窗口还需 14 交易日
+    3. 调仓窗口还需 12 交易日
     · 固定配置至少跑满3个月再调参
 ================================================================
 
-  [持仓快照] 现价:1.420 浮盈亏:+2.53% 止损:1.274(距10.3%) 得分:+2.16
+  [持仓快照] 现价:1.401 浮盈亏:+1.16% 止损:1.274(距9.1%) 得分:+0.65
 -------- 有效收益 (SIGNAL live) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=+0.602%  xs=+13.220%  bench=-12.617%
-  from=2026-07-21  Lrets=42  持仓=家电ETF
-  行情截至: 2026-11-30
+  live=-0.551%  xs=+12.839%  bench=-13.390%
+  from=2026-07-21  Lrets=43  持仓=家电ETF
+  行情截至: 2026-12-02
   口径: live%=暖机末→今 · xs%=live−基准 · 非全样本
 ----------------------------------------
 </pre></details><details><summary>影子对照</summary><pre class='raw'>======== 主线影子对照 ========
@@ -463,10 +463,10 @@ dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 目录: /home/runner/work/etf-rotation/etf-rotation/output/shadow_states
 ----------------------------
 name                              sh     dd   live%     xs%         tv gate note
-  c01_q10_vt08_soft_oh38           —      —   +0.60  +11.53     100602    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
-  c01_q10_vt08_soft_oh38_xgn       —      —   +0.60  +11.53     100602    ? SIGNAL CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
-  c01_q10_vt09_oh35                —      —   +0.67  +11.36     100666    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
-  c01_q10_vt11                     —      —   +0.67  +11.36     100666    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38           —      —   -0.55  +13.22      99449    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38_xgn       —      —   -0.55  +13.22      99449    ? SIGNAL CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt09_oh35                —      —   -0.61  +13.28      99385    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt11                     —      —   -0.61  +13.28      99385    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
 ----------------------------
 说明: sh/dd=暖机; live%/xs%=暖机末→今 (xs=live-基准); THIN=样本&lt;5日
   python3 scripts/etf.py live
@@ -479,56 +479,56 @@ name                              sh     dd   live%     xs%         tv gate note
 超额: excess% = live% - 基准SH510300同期%
 ----------------------------
 name                              live%   bench%      xs%        nav Lrets note
-  c01_q10_vt08_soft_oh38        +0.602% -12.617% +13.220%     100602    42 H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=0.429
-  c01_q10_vt08_soft_oh38_xgn    +0.602% -12.617% +13.220%     100602    42 SIGNAL H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=0.429
-  c01_q10_vt09_oh35             +0.666% -12.617% +13.284%     100666    42 H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=0.432
-  c01_q10_vt11                  +0.666% -12.617% +13.284%     100666    42 H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=0.432
+  c01_q10_vt08_soft_oh38        -0.551% -13.390% +12.839%      99449    43 H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=-0.287
+  c01_q10_vt08_soft_oh38_xgn    -0.551% -13.390% +12.839%      99449    43 SIGNAL H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=-0.287
+  c01_q10_vt09_oh35             -0.615% -13.390% +12.775%      99385    43 H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=-0.283
+  c01_q10_vt11                  -0.615% -13.390% +12.775%      99385    43 H=家电ETF from 2026-07-21 BUY 家电ETF Lsh=-0.283
 ----------------------------
 提示: 趋势关空仓 live≈0; 若基准下跌则 excess&gt;0 表示避险有效
   python3 scripts/etf.py daily --dry-run
 ========
 </pre></details><details><summary>影子监控</summary><pre class='raw'>======== 影子只读监控 ========
-基准 SH510300: 4.183 MA20=4.088(+2.3%) 20日=+2.4% 趋势=开
+基准 SH510300: 4.146 MA20=4.090(+1.4%) 20日=-0.7% 趋势=开
 生产 STATE: /home/runner/work/etf-rotation/etf-rotation/output/模拟仓位.json (本脚本只读)
 --------
-c01_q10_vt08_soft_oh38  暴露= 85.5%  regime=chop×0.9  vol_src=portfolio scale=1.0  rets=42
-  账户=100602.2 收益=0.6 持仓1: 家电ETF
-  live=+0.602% xs=+11.534% bench=-13.056% anchor=100000.0 from=2026-07-21 Lrets=41
+c01_q10_vt08_soft_oh38  暴露= 77.2%  regime=chop×0.9  vol_src=portfolio scale=0.903  rets=43
+  账户=99448.9 收益=-0.55 持仓1: 家电ETF
+  live=-0.551% xs=+13.220% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
   注: vol_target 用组合已实现波动
 --------
-c01_q10_vt08_soft_oh38_xgn  暴露= 85.5%  regime=chop×0.9  vol_src=portfolio scale=1.0  rets=42
-  账户=100602.2 收益=0.6 持仓1: 家电ETF
-  live=+0.602% xs=+11.534% bench=-13.056% anchor=100000.0 from=2026-07-21 Lrets=41
+c01_q10_vt08_soft_oh38_xgn  暴露= 77.2%  regime=chop×0.9  vol_src=portfolio scale=0.903  rets=43
+  账户=99448.9 收益=-0.55 持仓1: 家电ETF
+  live=-0.551% xs=+13.220% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
   注: vol_target 用组合已实现波动
 --------
-c01_q10_vt09_oh35  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=42
-  账户=100665.77 收益=0.67 持仓1: 家电ETF
-  live=+0.666% xs=+11.363% bench=-13.056% anchor=100000.0 from=2026-07-21 Lrets=41
+c01_q10_vt09_oh35  暴露= 86.8%  regime=None×1.0  vol_src=portfolio scale=0.9138  rets=43
+  账户=99385.17 收益=-0.61 持仓1: 家电ETF
+  live=-0.615% xs=+13.284% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
   注: vol_target 用组合已实现波动
 --------
-c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=42
-  账户=100665.77 收益=0.67 持仓1: 家电ETF
-  live=+0.666% xs=+11.363% bench=-13.056% anchor=100000.0 from=2026-07-21 Lrets=41
+c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=43
+  账户=99385.17 收益=-0.61 持仓1: 家电ETF
+  live=-0.615% xs=+13.284% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
   注: vol_target 用组合已实现波动
 --------
 告警汇总: error=0 warn=0
-行情截至: 2026-11-30
+行情截至: 2026-12-02
 </pre></details><details><summary>影子摘要</summary><pre class='raw'>--------
 影子仓位 · /home/runner/work/etf-rotation/etf-rotation/output/shadow_states
 --------
-  c01_q10_vt08_soft_oh38               资产=  100602.2  live=  +0.60%  xs= +13.22%  全样本=    0.6  持仓1: 家电ETF  rets=42
-    更新: 2026-11-30 20:27  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=42
-  c01_q10_vt08_soft_oh38_xgn           资产=  100602.2  live=  +0.60%  xs= +13.22%  全样本=    0.6  持仓1: 家电ETF  rets=42
-    更新: 2026-11-30 20:27  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=42
-  c01_q10_vt09_oh35                    资产= 100665.77  live=  +0.67%  xs= +13.28%  全样本=   0.67  持仓1: 家电ETF  rets=42
-    更新: 2026-11-30 20:27  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=42
-  c01_q10_vt11                         资产= 100665.77  live=  +0.67%  xs= +13.28%  全样本=   0.67  持仓1: 家电ETF  rets=42
-    更新: 2026-11-30 20:27  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=42
-  行情截至: 2026-11-30
+  c01_q10_vt08_soft_oh38               资产=   99448.9  live=  -0.55%  xs= +12.84%  全样本=  -0.55  持仓1: 家电ETF  rets=43
+    更新: 2026-12-02 04:52  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=43
+  c01_q10_vt08_soft_oh38_xgn           资产=   99448.9  live=  -0.55%  xs= +12.84%  全样本=  -0.55  持仓1: 家电ETF  rets=43
+    更新: 2026-12-02 04:52  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=43
+  c01_q10_vt09_oh35                    资产=  99385.17  live=  -0.61%  xs= +12.78%  全样本=  -0.61  持仓1: 家电ETF  rets=43
+    更新: 2026-12-02 04:52  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=43
+  c01_q10_vt11                         资产=  99385.17  live=  -0.61%  xs= +12.78%  全样本=  -0.61  持仓1: 家电ETF  rets=43
+    更新: 2026-12-02 04:52  上次调仓: 2026-11-27  live_from=2026-07-21  Lrets=43
+  行情截至: 2026-12-02
 </pre></details><details><summary>研究状态</summary><pre class='raw'>======== 研究状态面板 ========
-时间: 2026-11-30T20:28:09
-交易日: True source=bench_calendar date=2026-11-30  行情截至=2026-11-30
-生产 state: True  latest: True  信号时间: 2026-11-30 20:27
+时间: 2026-12-02T04:53:00
+交易日: True source=bench_calendar date=2026-12-02  行情截至=2026-12-02
+生产 state: True  latest: True  信号时间: 2026-12-02 04:52
 -------- 可判性首屏 --------
   level=READY  → ./etf pulse | ./etf digest
   days_to_ready=0  → ./etf pulse | ./etf progress
@@ -536,54 +536,54 @@ c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets
   推荐: ./etf yield
 -------- 有效收益 (SIGNAL) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=+0.602%  xs=+13.220%  bench=-12.617%
-  from=2026-07-21  Lrets=42  持仓=家电ETF
-  行情截至: 2026-11-30
+  live=-0.551%  xs=+12.839%  bench=-13.390%
+  from=2026-07-21  Lrets=43  持仓=家电ETF
+  行情截至: 2026-12-02
 -------- 行情取证 (asof) --------
-  行情截至=2026-11-27  lag=False  动作=🟢 买入 家电ETF
-  live=-1.522 xs=11.5342 Lrets=41 thin=False
+  行情截至=2026-11-30  lag=False  动作=🟡 持有 家电ETF (无需操作)
+  live=0.602 xs=13.2195 Lrets=42 thin=False
   · 全文 → ./etf asof
 -------- 有效收益产物 (yield) --------
-  live=-1.522 xs=11.5342 Lrets=41 thin=False asof=2026-11-27
+  live=0.602 xs=13.2195 Lrets=42 thin=False asof=2026-11-30
   · 全文 → ./etf yield
 -------- 三合一 (brief) --------
-  asof=2026-11-27 lag=False 动作=🟢 买入 家电ETF
-  live=-1.522 xs=11.5342 Lrets=41
+  asof=2026-11-30 lag=False 动作=🟡 持有 家电ETF (无需操作)
+  live=0.602 xs=13.2195 Lrets=42
   · 全文 → ./etf brief
 -------- 行情状态 (data) --------
-  asof=2026-11-27 lag=False stale=False decision=ok
+  asof=2026-11-30 lag=False stale=False decision=ok
   · 全文 → ./etf data
 -------- 下一步 (next) --------
-  decision=ok asof=2026-11-27 lag=False
+  decision=ok asof=2026-11-30 lag=False
   推荐: ./etf
   · 全文 → ./etf next
 -------- 行情强刷 (pull) --------
-  before=2026-11-30→after=2026-11-30 advanced=False lag=False
+  before=2026-12-02→after=2026-12-02 advanced=False lag=False
   · 全文 → ./etf pull --bench-only
 -------- 一键闭环 (go) --------
-  decision=ok asof=2026-11-27 lag=False did_wait=False
+  decision=ok asof=2026-11-30 lag=False did_wait=False
   · 全文 → ./etf go --no-wait
 -------- 可判性 (ready) --------
-  level=READY asof=2026-11-27 Lrets=41 thin=False days_to_ready=0
+  level=READY asof=2026-11-30 Lrets=42 thin=False days_to_ready=0
   说明: 可用 live%/xs% 做真实有效收益结论
   · 全文 → ./etf ready
 -------- 摘要 (digest) --------
-  level=READY decision=ok live=-1.522 xs=11.5342
+  level=READY decision=ok live=0.602 xs=13.2195
   推荐: ./etf yield
   · 全文 → ./etf digest
 -------- 收盘闭环 (eod) --------
   · 未生成 → ./etf eod --timeout 1800
 -------- 可判轨迹 (progress) --------
-  latest: 2026-11-27 level=READY Lrets=41 dtr=0 live=-1.522 xs=11.5342 src=pull_noadv
+  latest: 2026-11-30 level=READY Lrets=42 dtr=0 live=0.602 xs=13.2195 src=pull_noadv
   ETA: 样本已够 (若无 DATA_LAG → READY)
-  Δ: Lrets 0→41 (+41)  level NOT_READY→READY
-  2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=ready
-  2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=digest
-  2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=pulse
-  2026-11-27 level=READY asof=2026-11-27 Lrets=41 dtr=0 live=-1.522 xs=11.5342 lag=False src=pull_noadv
+  Δ: Lrets 0→42 (+42)  level NOT_READY→READY
+  2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=ready
+  2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=digest
+  2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=pulse
+  2026-11-30 level=READY asof=2026-11-30 Lrets=42 dtr=0 live=0.602 xs=13.2195 lag=False src=pull_noadv
   · 全文 → ./etf pulse | ./etf progress | ./etf progress --json
 -------- 脉搏 (pulse) --------
-  level=READY dtr=0 live=-1.522 xs=11.5342 asof=2026-11-27
+  level=READY dtr=0 live=0.602 xs=13.2195 asof=2026-11-30
   next_action=read_yield readable=True → ./etf do
   ETA: 样本已够, 若无 DATA_LAG 则应 READY
   推荐: ./etf yield
@@ -595,53 +595,53 @@ c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets
   c01_q10_vt09_oh35: frozen=False research=True vt=0.09 top_n=1
   c01_q10_vt11: frozen=False research=True vt=0.11 top_n=1
 -------- 影子 --------
-  c01_q10_vt08_soft_oh38: rets=42 资产=100602.2 live=+0.60% xs=+13.22% 持仓=家电ETF warmup=False Lrets=42
-  c01_q10_vt08_soft_oh38_xgn: rets=42 资产=100602.2 live=+0.60% xs=+13.22% 持仓=家电ETF warmup=False Lrets=42
-  c01_q10_vt09_oh35: rets=42 资产=100665.77 live=+0.67% xs=+13.28% 持仓=家电ETF warmup=False Lrets=42
-  c01_q10_vt11: rets=42 资产=100665.77 live=+0.67% xs=+13.28% 持仓=家电ETF warmup=False Lrets=42
+  c01_q10_vt08_soft_oh38: rets=43 资产=99448.9 live=-0.55% xs=+12.84% 持仓=家电ETF warmup=False Lrets=43
+  c01_q10_vt08_soft_oh38_xgn: rets=43 资产=99448.9 live=-0.55% xs=+12.84% 持仓=家电ETF warmup=False Lrets=43
+  c01_q10_vt09_oh35: rets=43 资产=99385.17 live=-0.61% xs=+12.78% 持仓=家电ETF warmup=False Lrets=43
+  c01_q10_vt11: rets=43 资产=99385.17 live=-0.61% xs=+12.78% 持仓=家电ETF warmup=False Lrets=43
 -------- 监控告警 --------
   error=0 warn=0 ok=True
 -------- pipeline 上次 --------
-  stamp=20261127_173633 ok=True alerts=0/0 td=True asof=2026-11-27 lag=False
+  stamp=20261130_202750 ok=True alerts=0/0 td=True asof=2026-11-30 lag=False
 -------- healthcheck 上次 --------
   stamp=None ok=None secs=None
 -------- weekly 上次 --------
   stamp=None ok=None alert_fail=None
 -------- site --------
-  built=2026-11-27T17:36:58 alerts=0/0 today=True live=True compare=True
+  built=2026-11-30T20:28:14 alerts=0/0 today=True live=True compare=True
 -------- 主线对照 --------
   ======== 主线影子对照 ========
   信号默认: c01_q10_vt08_soft_oh38_xgn
-  c01_q10_vt08_soft_oh38           —      —   +0.60  +11.53     100602    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
-  c01_q10_vt08_soft_oh38_xgn       —      —   +0.60  +11.53     100602    ? SIGNAL CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
-  c01_q10_vt09_oh35                —      —   +0.67  +11.36     100666    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
-  c01_q10_vt11                     —      —   +0.67  +11.36     100666    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38           —      —   -0.55  +13.22      99449    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38_xgn       —      —   -0.55  +13.22      99449    ? SIGNAL CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt09_oh35                —      —   -0.61  +13.28      99385    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
+  c01_q10_vt11                     —      —   -0.61  +13.28      99385    ? CASH≠NAV H=家电ETF T=BUY 家电ETF L@2026-07-21
   ========
 -------- 主线 LIVE --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=+0.602%  xs=+13.220%  bench=-12.617%
-  from=2026-07-21  Lrets=42  持仓=家电ETF
+  live=-0.551%  xs=+12.839%  bench=-13.390%
+  from=2026-07-21  Lrets=43  持仓=家电ETF
 -------- 影子摘要 --------
   影子仓位 · /home/runner/work/etf-rotation/etf-rotation/output/shadow_states
-  c01_q10_vt08_soft_oh38               资产=  100602.2  live=  +0.60%  xs= +11.53%  全样本=    0.6  持仓1: 家电ETF  rets=42
-  c01_q10_vt08_soft_oh38_xgn           资产=  100602.2  live=  +0.60%  xs= +11.53%  全样本=    0.6  持仓1: 家电ETF  rets=42
-  c01_q10_vt09_oh35                    资产= 100665.77  live=  +0.67%  xs= +11.36%  全样本=   0.67  持仓1: 家电ETF  rets=42
-  c01_q10_vt11                         资产= 100665.77  live=  +0.67%  xs= +11.36%  全样本=   0.67  持仓1: 家电ETF  rets=42
+  c01_q10_vt08_soft_oh38               资产=   99448.9  live=  -0.55%  xs= +13.22%  全样本=  -0.55  持仓1: 家电ETF  rets=43
+  c01_q10_vt08_soft_oh38_xgn           资产=   99448.9  live=  -0.55%  xs= +13.22%  全样本=  -0.55  持仓1: 家电ETF  rets=43
+  c01_q10_vt09_oh35                    资产=  99385.17  live=  -0.61%  xs= +13.28%  全样本=  -0.61  持仓1: 家电ETF  rets=43
+  c01_q10_vt11                         资产=  99385.17  live=  -0.61%  xs= +13.28%  全样本=  -0.61  持仓1: 家电ETF  rets=43
 -------- 今日速览 --------
-  时间: 2026-11-27T17:36:54
+  时间: 2026-11-30T20:28:09
   信号默认影子: c01_q10_vt08_soft_oh38_xgn
   ----------------------------
-  生产动作: 🟢 买入 家电ETF
-  市场: 开  宽度=0.35294117647058826  配置=C01_效15d  信号时间: 2026-11-27 17:36  行情截至: 2026-11-27
+  生产动作: 🟡 持有 家电ETF (无需操作)
+  市场: 开  宽度=0.36538461538461536  配置=C01_效15d  信号时间: 2026-11-30 20:27  行情截至: 2026-11-30
   原因:
-  · 空仓+趋势开 → 买入 家电ETF
-  研究影子动作: BUY 家电ETF @暴露86%
+  · 持仓即最优 家电ETF → 继续持有
+  研究影子动作: HOLD 家电ETF @暴露86%
   研究目标暴露: 85.5%
   -------- 有效收益 (SIGNAL) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=-1.522%  xs=+11.534%  bench=-13.056%
-  from=2026-07-21  Lrets=41  持仓=家电ETF
-  行情截至: 2026-11-27
+  live=+0.602%  xs=+13.220%  bench=-12.617%
+  from=2026-07-21  Lrets=42  持仓=家电ETF
+  行情截至: 2026-11-30
   -------- 监控告警 --------
   error=0 warn=0 ok=True
 -------- 下一步 --------

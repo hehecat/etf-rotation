@@ -1,23 +1,23 @@
 {
-  "stamp": "2026-11-30T20:28:09",
+  "stamp": "2026-12-02T04:53:00",
   "signal_shadow": "c01_q10_vt08_soft_oh38_xgn",
   "latest_action": "🟡 持有 家电ETF (无需操作)",
   "market_ok": true,
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": 0.602,
-    "bench_return_pct": -12.6175,
-    "live_excess_pct": 13.2195,
-    "days_live": 42,
+    "live_return_pct": -0.551,
+    "bench_return_pct": -13.3904,
+    "live_excess_pct": 12.8394,
+    "days_live": 43,
     "thin_live": false,
     "live_start": "2026-07-21",
     "holdings": "家电ETF",
-    "total_value": 100602.2,
-    "market_asof": "2026-11-30",
+    "total_value": 99448.9,
+    "market_asof": "2026-12-02",
     "data_lag": false
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "READY",
-  "text": "======== ETF 今日速览 ========\n时间: 2026-11-30T20:28:09\n信号默认影子: c01_q10_vt08_soft_oh38_xgn\n----------------------------\n生产动作: 🟡 持有 家电ETF (无需操作)\n市场: 开  宽度=0.36538461538461536  配置=C01_效15d  信号时间: 2026-11-30 20:27  行情截至: 2026-11-30\n原因:\n  · 持仓即最优 家电ETF → 继续持有\n研究影子动作: HOLD 家电ETF @暴露86%\n研究目标暴露: 85.5%\n-------- 有效收益 (SIGNAL) --------\n  策略: c01_q10_vt08_soft_oh38_xgn\n  live=+0.602%  xs=+13.220%  bench=-12.617%\n  from=2026-07-21  Lrets=42  持仓=家电ETF\n  行情截至: 2026-11-30\n-------- 监控告警 --------\n  error=0 warn=0 ok=True\n-------- 下一步 --------\n  ./etf yield    # 有效收益 live%/xs%\n  ./etf brief    # 三合一速览\n  ./etf data     # 行情状态/决策\n  ./etf next     # 唯一推荐下一步\n  ./etf preview\n  ./etf live\n  ./etf check --checks data_asof,asof\n  ./etf refresh   # 日常预演\n距可判: 0 交易日  READY\nETA: 样本已够, 若无 DATA_LAG 则应 READY\n轨迹: ./etf progress\n口径: 有效收益=live%+xs%; DATA_LAG 等行情; 生产 c01 冻结\n========"
+  "text": "======== ETF 今日速览 ========\n时间: 2026-12-02T04:53:00\n信号默认影子: c01_q10_vt08_soft_oh38_xgn\n----------------------------\n生产动作: 🟡 持有 家电ETF (无需操作)\n市场: 开  宽度=0.21153846153846154  配置=C01_效15d  信号时间: 2026-12-02 04:52  行情截至: 2026-12-02\n原因:\n  · 有更优标黄金ETF, 但调仓窗口未到(还需12日)\n研究影子动作: HOLD 黄金ETF @暴露86%\n研究目标暴露: 85.5%\n-------- 有效收益 (SIGNAL) --------\n  策略: c01_q10_vt08_soft_oh38_xgn\n  live=-0.551%  xs=+12.839%  bench=-13.390%\n  from=2026-07-21  Lrets=43  持仓=家电ETF\n  行情截至: 2026-12-02\n-------- 监控告警 --------\n  error=0 warn=0 ok=True\n-------- 下一步 --------\n  ./etf yield    # 有效收益 live%/xs%\n  ./etf brief    # 三合一速览\n  ./etf data     # 行情状态/决策\n  ./etf next     # 唯一推荐下一步\n  ./etf preview\n  ./etf live\n  ./etf check --checks data_asof,asof\n  ./etf refresh   # 日常预演\n距可判: 0 交易日  READY\nETA: 样本已够, 若无 DATA_LAG 则应 READY\n轨迹: ./etf progress\n口径: 有效收益=live%+xs%; DATA_LAG 等行情; 生产 c01 冻结\n========"
 }
