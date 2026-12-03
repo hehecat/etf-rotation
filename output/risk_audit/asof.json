@@ -1,48 +1,48 @@
 {
-  "stamp": "2026-12-02T04:53:00",
+  "stamp": "2026-12-03T09:20:11",
   "trading_day": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "is_trading_day": true,
     "source": "bench_calendar",
     "bench_n": 120,
-    "bench_first": "2026-06-09",
-    "bench_last": "2026-12-02",
-    "data_asof": "2026-12-02",
+    "bench_first": "2026-06-10",
+    "bench_last": "2026-12-03",
+    "data_asof": "2026-12-03",
     "data_lag": false,
     "in_closed_table": false,
     "in_makeup_table": false
   },
-  "market_asof": "2026-12-02",
+  "market_asof": "2026-12-03",
   "data_lag": false,
-  "latest_time": "2026-12-02 04:52",
+  "latest_time": "2026-12-03 09:19",
   "action": "🟡 持有 家电ETF (无需操作)",
   "market_ok": true,
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.551,
-    "bench_return_pct": -13.3904,
-    "live_excess_pct": 12.8394,
-    "days_live": 43,
+    "live_return_pct": -0.733,
+    "bench_return_pct": -13.7456,
+    "live_excess_pct": 13.0126,
+    "days_live": 44,
     "thin_live": false,
     "live_start": "2026-07-21",
     "holdings": "家电ETF",
-    "total_value": 99448.9,
-    "market_asof": "2026-12-02",
+    "total_value": 99266.8,
+    "market_asof": "2026-12-03",
     "data_lag": false
   },
   "pipeline_last": {
-    "stamp": "20261130_202750",
+    "stamp": "20261202_045241",
     "ok": true,
-    "data_asof": "2026-11-30",
+    "data_asof": "2026-12-02",
     "data_lag": false
   },
   "site_meta": {
-    "market_asof": "2026-11-30",
+    "market_asof": "2026-12-02",
     "data_lag": false,
-    "built_at": "2026-11-30T20:28:14"
+    "built_at": "2026-12-02T04:53:05"
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "READY",
-  "text": "======== 行情/收益取证 ========\n时间: 2026-12-02T04:53:00\n交易日: True date=2026-12-02 source=bench_calendar\n行情截至: 2026-12-02\n信号时间: 2026-12-02 04:52  动作: 🟡 持有 家电ETF (无需操作)  市场: 开\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.551 xs=12.8394 Lrets=43 thin=False 持仓=家电ETF\npipeline_last: stamp=20261130_202750 ok=True asof=2026-11-30 lag=False\nsite_meta: asof=2026-11-30 lag=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY\n========\n"
+  "text": "======== 行情/收益取证 ========\n时间: 2026-12-03T09:20:11\n交易日: True date=2026-12-03 source=bench_calendar\n行情截至: 2026-12-03\n信号时间: 2026-12-03 09:19  动作: 🟡 持有 家电ETF (无需操作)  市场: 开\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.733 xs=13.0126 Lrets=44 thin=False 持仓=家电ETF\npipeline_last: stamp=20261202_045241 ok=True asof=2026-12-02 lag=False\nsite_meta: asof=2026-12-02 lag=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY\n========\n"
 }

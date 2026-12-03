@@ -42,11 +42,11 @@
   "wins": 0,
   "losses": 1,
   "total_pnl": -1684.29,
-  "total_value": 99385.17,
-  "return_pct": -0.61,
+  "total_value": 99182.97,
+  "return_pct": -0.82,
   "last_rebalance": "2026-11-27",
   "config": "C01_Q10_VT11_防过拟合主候选",
-  "last_update": "2026-12-02 04:52",
+  "last_update": "2026-12-03 09:19",
   "holdings": [
     {
       "code": "SZ159996",
@@ -57,7 +57,7 @@
       "park": false
     }
   ],
-  "days_to_rebalance": 7,
+  "days_to_rebalance": 6,
   "market_ok": true,
   "nav_history": [
     {
@@ -235,6 +235,10 @@
     {
       "date": "2026-12-02",
       "nav": 99385.17000000001
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 99182.97
     }
   ],
   "port_rets": [
@@ -280,22 +284,23 @@
     0.0,
     -4.750210148485312e-05,
     0.023996312766658923,
-    -0.012721305365269608
+    -0.012721305365269608,
+    -0.0020345087702723363
   ],
   "live_start_date": "2026-07-21",
   "live_anchor_nav": 100000.0,
   "live": {
     "anchor_nav": 100000.0,
     "start_date": "2026-07-21",
-    "nav": 99385.17,
-    "return_pct": -0.615,
-    "n_nav": 44,
-    "n_rets": 43,
-    "sharpe": -0.283,
+    "nav": 99182.97,
+    "return_pct": -0.817,
+    "n_nav": 45,
+    "n_rets": 44,
+    "sharpe": -0.389,
     "n_trades": 3,
     "n_holdings": 1,
     "holdings": "家电ETF",
-    "asof": "2026-12-02 04:52",
+    "asof": "2026-12-03 09:19",
     "from_warmup": false
   }
 }

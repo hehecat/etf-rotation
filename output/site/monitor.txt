@@ -1,26 +1,26 @@
 ======== 影子只读监控 ========
-基准 SH510300: 4.146 MA20=4.090(+1.4%) 20日=-0.7% 趋势=开
+基准 SH510300: 4.129 MA20=4.087(+1.0%) 20日=-1.6% 趋势=开
 生产 STATE: /home/runner/work/etf-rotation/etf-rotation/output/模拟仓位.json (本脚本只读)
 --------
-c01_q10_vt08_soft_oh38  暴露= 77.2%  regime=chop×0.9  vol_src=portfolio scale=0.903  rets=43
-  账户=99448.9 收益=-0.55 持仓1: 家电ETF
-  live=-0.551% xs=+13.220% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
+c01_q10_vt08_soft_oh38  暴露= 76.9%  regime=chop×0.9  vol_src=portfolio scale=0.8992  rets=44
+  账户=99266.8 收益=-0.73 持仓1: 家电ETF
+  live=-0.733% xs=+12.839% bench=-13.390% anchor=100000.0 from=2026-07-21 Lrets=43
   注: vol_target 用组合已实现波动
 --------
-c01_q10_vt08_soft_oh38_xgn  暴露= 77.2%  regime=chop×0.9  vol_src=portfolio scale=0.903  rets=43
-  账户=99448.9 收益=-0.55 持仓1: 家电ETF
-  live=-0.551% xs=+13.220% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
+c01_q10_vt08_soft_oh38_xgn  暴露= 76.9%  regime=chop×0.9  vol_src=portfolio scale=0.8992  rets=44
+  账户=99266.8 收益=-0.73 持仓1: 家电ETF
+  live=-0.733% xs=+12.839% bench=-13.390% anchor=100000.0 from=2026-07-21 Lrets=43
   注: vol_target 用组合已实现波动
 --------
-c01_q10_vt09_oh35  暴露= 86.8%  regime=None×1.0  vol_src=portfolio scale=0.9138  rets=43
-  账户=99385.17 收益=-0.61 持仓1: 家电ETF
-  live=-0.615% xs=+13.284% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
+c01_q10_vt09_oh35  暴露= 86.5%  regime=None×1.0  vol_src=portfolio scale=0.9099  rets=44
+  账户=99182.97 收益=-0.82 持仓1: 家电ETF
+  live=-0.817% xs=+12.775% bench=-13.390% anchor=100000.0 from=2026-07-21 Lrets=43
   注: vol_target 用组合已实现波动
 --------
-c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=43
-  账户=99385.17 收益=-0.61 持仓1: 家电ETF
-  live=-0.615% xs=+13.284% bench=-12.617% anchor=100000.0 from=2026-07-21 Lrets=42
+c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=44
+  账户=99182.97 收益=-0.82 持仓1: 家电ETF
+  live=-0.817% xs=+12.775% bench=-13.390% anchor=100000.0 from=2026-07-21 Lrets=43
   注: vol_target 用组合已实现波动
 --------
 告警汇总: error=0 warn=0
-行情截至: 2026-12-02
+行情截至: 2026-12-03

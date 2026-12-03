@@ -1,9 +1,9 @@
 ======== 有效收益 (live段) ========
-时间: 2026-12-02T04:53:01
-行情截至: 2026-12-02
+时间: 2026-12-03T09:20:12
+行情截至: 2026-12-03
 动作: 🟡 持有 家电ETF (无需操作)  市场: 开
 策略: c01_q10_vt08_soft_oh38_xgn
-live=-0.551 xs=12.8394 bench=-13.3904 Lrets=43 thin=False
+live=-0.733 xs=13.0126 bench=-13.7456 Lrets=44 thin=False
 from=2026-07-21 持仓=家电ETF
 days_to_ready=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========

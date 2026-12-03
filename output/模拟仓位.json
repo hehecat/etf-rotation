@@ -42,164 +42,164 @@
   "wins": 0,
   "losses": 1,
   "total_pnl": -1870.25,
-  "total_value": 99197.15,
-  "return_pct": -0.8,
+  "total_value": 98995.25,
+  "return_pct": -1.0,
   "last_rebalance": "2026-11-27",
   "config": "C01_效15d",
-  "last_update": "2026-12-02 04:52",
+  "last_update": "2026-12-03 09:19",
   "note": "重置: 云端首跑无基准误买稀土, 已回滚空仓",
-  "days_to_rebalance": 12,
+  "days_to_rebalance": 11,
   "market_ok": true,
-  "breadth": 0.212,
+  "breadth": 0.173,
   "shadow": {
     "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
     "research": true,
     "market_ok": true,
     "picks": [
       {
-        "code": "SZ159934",
-        "name": "黄金ETF",
-        "score": 0.952
+        "code": "SH513050",
+        "name": "中概互联ETF",
+        "score": 0.967
       }
     ],
-    "action": "HOLD 黄金ETF @暴露86%",
+    "action": "HOLD 中概互联ETF @暴露77%",
     "mainline": [
       {
         "name": "c01_q10_vt08_soft_oh38_xgn",
-        "action": "HOLD 黄金ETF @暴露86%",
+        "action": "HOLD 中概互联ETF @暴露77%",
         "market_ok": true,
         "signal": true,
         "error": null,
         "holdings": "家电ETF",
         "n_holdings": 1,
-        "total_value": 99448.9,
-        "return_pct": -0.55,
+        "total_value": 99266.8,
+        "return_pct": -0.73,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99448.9,
-          "return_pct": -0.551,
-          "n_nav": 44,
-          "n_rets": 43,
-          "sharpe": -0.287,
+          "nav": 99266.8,
+          "return_pct": -0.733,
+          "n_nav": 45,
+          "n_rets": 44,
+          "sharpe": -0.393,
           "n_trades": 3,
           "n_holdings": 1,
           "holdings": "家电ETF",
-          "asof": "2026-12-02",
+          "asof": "2026-12-03",
           "from_warmup": false
         },
-        "live_return_pct": -0.551,
+        "live_return_pct": -0.733,
         "executed": null
       },
       {
         "name": "c01_q10_vt08_soft_oh38",
-        "action": "HOLD 黄金ETF @暴露86%",
+        "action": "HOLD 中概互联ETF @暴露77%",
         "market_ok": true,
         "signal": false,
         "error": null,
         "holdings": "家电ETF",
         "n_holdings": 1,
-        "total_value": 99448.9,
-        "return_pct": -0.55,
+        "total_value": 99266.8,
+        "return_pct": -0.73,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99448.9,
-          "return_pct": -0.551,
-          "n_nav": 44,
-          "n_rets": 43,
-          "sharpe": -0.287,
+          "nav": 99266.8,
+          "return_pct": -0.733,
+          "n_nav": 45,
+          "n_rets": 44,
+          "sharpe": -0.393,
           "n_trades": 3,
           "n_holdings": 1,
           "holdings": "家电ETF",
-          "asof": "2026-12-02",
+          "asof": "2026-12-03",
           "from_warmup": false
         },
-        "live_return_pct": -0.551,
+        "live_return_pct": -0.733,
         "executed": null
       },
       {
         "name": "c01_q10_vt09_oh35",
-        "action": "HOLD 黄金ETF @暴露95%",
+        "action": "HOLD 中概互联ETF @暴露87%",
         "market_ok": true,
         "signal": false,
         "error": null,
         "holdings": "家电ETF",
         "n_holdings": 1,
-        "total_value": 99385.17,
-        "return_pct": -0.61,
+        "total_value": 99182.97,
+        "return_pct": -0.82,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99385.17,
-          "return_pct": -0.615,
-          "n_nav": 44,
-          "n_rets": 43,
-          "sharpe": -0.283,
+          "nav": 99182.97,
+          "return_pct": -0.817,
+          "n_nav": 45,
+          "n_rets": 44,
+          "sharpe": -0.389,
           "n_trades": 3,
           "n_holdings": 1,
           "holdings": "家电ETF",
-          "asof": "2026-12-02",
+          "asof": "2026-12-03",
           "from_warmup": false
         },
-        "live_return_pct": -0.615,
+        "live_return_pct": -0.817,
         "executed": null
       },
       {
         "name": "c01_q10_vt11",
-        "action": "HOLD 黄金ETF @暴露95%",
+        "action": "HOLD 中概互联ETF @暴露95%",
         "market_ok": true,
         "signal": false,
         "error": null,
         "holdings": "家电ETF",
         "n_holdings": 1,
-        "total_value": 99385.17,
-        "return_pct": -0.61,
+        "total_value": 99182.97,
+        "return_pct": -0.82,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99385.17,
-          "return_pct": -0.615,
-          "n_nav": 44,
-          "n_rets": 43,
-          "sharpe": -0.283,
+          "nav": 99182.97,
+          "return_pct": -0.817,
+          "n_nav": 45,
+          "n_rets": 44,
+          "sharpe": -0.389,
           "n_trades": 3,
           "n_holdings": 1,
           "holdings": "家电ETF",
-          "asof": "2026-12-02",
+          "asof": "2026-12-03",
           "from_warmup": false
         },
-        "live_return_pct": -0.615,
+        "live_return_pct": -0.817,
         "executed": null
       }
     ],
     "decision": {
       "action": "HOLD",
-      "target": "SZ159934",
-      "name": "黄金ETF",
-      "target_exposure": 0.855,
+      "target": "SH513050",
+      "name": "中概互联ETF",
+      "target_exposure": 0.7721,
       "reasons": [
-        "有更优标黄金ETF, 但调仓窗口未到(还需7日)"
+        "有更优标中概互联ETF, 但调仓窗口未到(还需6日)"
       ],
       "exposure": {
-        "target_exposure": 0.855,
+        "target_exposure": 0.7721,
         "parts": {
           "position_pct": 0.95,
           "inv_vol_scale": 1.0,
           "inv_vol_src": "portfolio",
-          "vol20": 0.004824,
+          "vol20": 0.005581,
           "regime": "chop",
           "regime_mult": 0.9,
           "regime_info": {
             "market_ok": true,
-            "ma20": 4.0899,
-            "ma60": 4.287317,
+            "ma20": 4.08685,
+            "ma60": 4.279217,
             "ma_up": false,
-            "vol20": 0.013757
+            "vol20": 0.013739
           },
           "vol_target": 0.08,
-          "vol_ann": 0.0766,
-          "vol_scale": 1.0,
+          "vol_ann": 0.0886,
+          "vol_scale": 0.903,
           "vol_src": "portfolio"
         },
         "notes": [
@@ -230,21 +230,21 @@
       "holdings_str": "家电ETF",
       "n_holdings": 1,
       "cash": 14408.2,
-      "total_value": 99448.9,
-      "return_pct": -0.55,
-      "n_port_rets": 43,
+      "total_value": 99266.8,
+      "return_pct": -0.73,
+      "n_port_rets": 44,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
-        "nav": 99448.9,
-        "return_pct": -0.551,
-        "n_nav": 44,
-        "n_rets": 43,
-        "sharpe": -0.287,
+        "nav": 99266.8,
+        "return_pct": -0.733,
+        "n_nav": 45,
+        "n_rets": 44,
+        "sharpe": -0.393,
         "n_trades": 3,
         "n_holdings": 1,
         "holdings": "家电ETF",
-        "asof": "2026-12-02",
+        "asof": "2026-12-03",
         "from_warmup": false
       },
       "executed": null
@@ -252,7 +252,7 @@
   },
   "action_summary": "🟡 持有 家电ETF (无需操作)",
   "decision_reasons": [
-    "有更优标黄金ETF, 但调仓窗口未到(还需12日)"
+    "有更优标中概互联ETF, 但调仓窗口未到(还需11日)"
   ],
   "holdings": [
     {
@@ -440,6 +440,10 @@
     {
       "date": "2026-12-02",
       "nav": 99197.15000000001
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 98995.25
     }
   ],
   "port_rets": [
@@ -485,6 +489,7 @@
     0.0,
     -4.7490441019926166e-05,
     0.024006233161622426,
-    -0.012726441229409802
+    -0.012726441229409802,
+    -0.0020353407330755413
   ]
 }

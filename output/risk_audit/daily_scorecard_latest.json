@@ -1,83 +1,83 @@
 {
   "schema": 1,
   "source": "pipeline",
-  "date": "2026-12-02",
-  "market_asof": "2026-12-02",
+  "date": "2026-12-03",
+  "market_asof": "2026-12-03",
   "data_lag": false,
   "latest_stale": false,
   "trading_day": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "is_trading_day": true,
-    "data_asof": "2026-12-02",
+    "data_asof": "2026-12-03",
     "data_lag": false
   },
   "level": "READY",
   "decision": "ok",
   "next_action": "read_yield",
   "readable_yield": true,
-  "days_live": 43,
+  "days_live": 44,
   "days_to_ready": 0,
   "thin_live": false,
-  "live_return_pct": -0.551,
-  "live_excess_pct": 12.8394,
+  "live_return_pct": -0.733,
+  "live_excess_pct": 13.0126,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "prod": {
     "config": "C01_效15d",
     "action": "🟡 持有 家电ETF (无需操作)",
     "market_ok": true,
     "holding": "家电ETF",
-    "total_value": 99197.15,
-    "return_pct": -0.8,
-    "time": "2026-12-02 04:52"
+    "total_value": 98995.25,
+    "return_pct": -1.0,
+    "time": "2026-12-03 09:19"
   },
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.551,
-    "live_excess_pct": 12.8394,
-    "days_live": 43,
+    "live_return_pct": -0.733,
+    "live_excess_pct": 13.0126,
+    "days_live": 44,
     "thin_live": false,
     "holdings": "家电ETF",
-    "market_asof": "2026-12-02"
+    "market_asof": "2026-12-03"
   },
   "shadows": [
     {
       "name": "c01_q10_vt08_soft_oh38",
-      "live_return_pct": -0.551,
-      "live_excess_pct": 12.8394,
-      "days_live": 43,
+      "live_return_pct": -0.733,
+      "live_excess_pct": 13.0126,
+      "days_live": 44,
       "thin_live": false,
       "holdings": "家电ETF",
-      "total_value": 99448.9,
+      "total_value": 99266.8,
       "signal": false
     },
     {
       "name": "c01_q10_vt08_soft_oh38_xgn",
-      "live_return_pct": -0.551,
-      "live_excess_pct": 12.8394,
-      "days_live": 43,
+      "live_return_pct": -0.733,
+      "live_excess_pct": 13.0126,
+      "days_live": 44,
       "thin_live": false,
       "holdings": "家电ETF",
-      "total_value": 99448.9,
+      "total_value": 99266.8,
       "signal": true
     },
     {
       "name": "c01_q10_vt09_oh35",
-      "live_return_pct": -0.615,
-      "live_excess_pct": 12.7754,
-      "days_live": 43,
+      "live_return_pct": -0.817,
+      "live_excess_pct": 12.9286,
+      "days_live": 44,
       "thin_live": false,
       "holdings": "家电ETF",
-      "total_value": 99385.17,
+      "total_value": 99182.97,
       "signal": false
     },
     {
       "name": "c01_q10_vt11",
-      "live_return_pct": -0.615,
-      "live_excess_pct": 12.7754,
-      "days_live": 43,
+      "live_return_pct": -0.817,
+      "live_excess_pct": 12.9286,
+      "days_live": 44,
       "thin_live": false,
       "holdings": "家电ETF",
-      "total_value": 99385.17,
+      "total_value": 99182.97,
       "signal": false
     }
   ],
@@ -86,6 +86,6 @@
     "warn_n": 0
   },
   "pipeline_ok": true,
-  "pipeline_stamp": "20261130_202750",
-  "stamp": "2026-12-02T04:53:01"
+  "pipeline_stamp": "20261202_045241",
+  "stamp": "2026-12-03T09:20:12"
 }
