@@ -1,24 +1,24 @@
 {
-  "stamp": "2026-12-03T09:20:16",
-  "market_asof": "2026-12-03",
+  "stamp": "2026-12-04T16:18:55",
+  "market_asof": "2026-12-04",
   "data_lag": false,
-  "action": "🟡 持有 家电ETF (无需操作)",
-  "market_ok": true,
-  "latest_time": "2026-12-03 09:19",
+  "action": "🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%",
+  "market_ok": false,
+  "latest_time": "2026-12-04 16:18",
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.733,
-    "bench_return_pct": -13.7456,
-    "live_excess_pct": 13.0126,
-    "days_live": 44,
+    "live_return_pct": -0.495,
+    "bench_return_pct": -14.7692,
+    "live_excess_pct": 14.2742,
+    "days_live": 45,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "家电ETF",
-    "total_value": 99266.8,
-    "market_asof": "2026-12-03",
+    "holdings": "空仓",
+    "total_value": 99505.34,
+    "market_asof": "2026-12-04",
     "data_lag": false
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "text": "======== BRIEF 速览 ========\n时间: 2026-12-03T09:20:16\n行情截至: 2026-12-03\n动作: 🟡 持有 家电ETF (无需操作)  市场: 开\nlive=-0.733 xs=13.0126 Lrets=44 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
+  "text": "======== BRIEF 速览 ========\n时间: 2026-12-04T16:18:55\n行情截至: 2026-12-04\n动作: 🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%  市场: 关\nlive=-0.495 xs=14.2742 Lrets=45 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
 }

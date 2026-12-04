@@ -1,13 +1,6 @@
 {
-  "cash": 4909.85,
-  "holding": {
-    "code": "SZ159996",
-    "name": "家电ETF",
-    "buy_price": 1.385,
-    "shares": 67300,
-    "buy_date": "2026-11-27",
-    "park": false
-  },
+  "cash": 99259.73,
+  "holding": null,
   "trades": [
     {
       "date": "2026-08-07",
@@ -36,234 +29,245 @@
       "price": 1.385,
       "shares": 67300,
       "reason": "信号买入"
+    },
+    {
+      "date": "2026-12-04",
+      "action": "SELL",
+      "code": "SZ159996",
+      "name": "家电ETF",
+      "price": 1.402,
+      "shares": 67300,
+      "pnl_pct": 1.23,
+      "reason": "趋势空仓"
     }
   ],
-  "total_trades": 1,
-  "wins": 0,
+  "total_trades": 2,
+  "wins": 1,
   "losses": 1,
-  "total_pnl": -1870.25,
-  "total_value": 98995.25,
-  "return_pct": -1.0,
+  "total_pnl": -730.87,
+  "total_value": 99259.73,
+  "return_pct": -0.74,
   "last_rebalance": "2026-11-27",
   "config": "C01_效15d",
-  "last_update": "2026-12-03 09:19",
+  "last_update": "2026-12-04 16:18",
   "note": "重置: 云端首跑无基准误买稀土, 已回滚空仓",
-  "days_to_rebalance": 11,
-  "market_ok": true,
-  "breadth": 0.173,
+  "days_to_rebalance": 10,
+  "market_ok": false,
+  "breadth": 0.231,
   "shadow": {
     "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
     "research": true,
-    "market_ok": true,
+    "market_ok": false,
     "picks": [
       {
         "code": "SH513050",
         "name": "中概互联ETF",
-        "score": 0.967
+        "score": 0.863
       }
     ],
-    "action": "HOLD 中概互联ETF @暴露77%",
+    "action": "SELL (沪深300跌破MA20 → 清仓)",
     "mainline": [
       {
         "name": "c01_q10_vt08_soft_oh38_xgn",
-        "action": "HOLD 中概互联ETF @暴露77%",
-        "market_ok": true,
+        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "market_ok": false,
         "signal": true,
         "error": null,
-        "holdings": "家电ETF",
-        "n_holdings": 1,
-        "total_value": 99266.8,
-        "return_pct": -0.73,
+        "holdings": "空仓",
+        "n_holdings": 0,
+        "total_value": 99505.34,
+        "return_pct": -0.49,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99266.8,
-          "return_pct": -0.733,
-          "n_nav": 45,
-          "n_rets": 44,
-          "sharpe": -0.393,
-          "n_trades": 3,
-          "n_holdings": 1,
-          "holdings": "家电ETF",
-          "asof": "2026-12-03",
+          "nav": 99505.34,
+          "return_pct": -0.495,
+          "n_nav": 46,
+          "n_rets": 45,
+          "sharpe": -0.246,
+          "n_trades": 4,
+          "n_holdings": 0,
+          "holdings": "空仓",
+          "asof": "2026-12-04",
           "from_warmup": false
         },
-        "live_return_pct": -0.733,
-        "executed": null
+        "live_return_pct": -0.495,
+        "executed": {
+          "side": "卖出",
+          "name": "家电ETF",
+          "pnl": 1.2274368231046862,
+          "reason": "趋势空仓"
+        }
       },
       {
         "name": "c01_q10_vt08_soft_oh38",
-        "action": "HOLD 中概互联ETF @暴露77%",
-        "market_ok": true,
+        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "market_ok": false,
         "signal": false,
         "error": null,
-        "holdings": "家电ETF",
-        "n_holdings": 1,
-        "total_value": 99266.8,
-        "return_pct": -0.73,
+        "holdings": "空仓",
+        "n_holdings": 0,
+        "total_value": 99505.34,
+        "return_pct": -0.49,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99266.8,
-          "return_pct": -0.733,
-          "n_nav": 45,
-          "n_rets": 44,
-          "sharpe": -0.393,
-          "n_trades": 3,
-          "n_holdings": 1,
-          "holdings": "家电ETF",
-          "asof": "2026-12-03",
+          "nav": 99505.34,
+          "return_pct": -0.495,
+          "n_nav": 46,
+          "n_rets": 45,
+          "sharpe": -0.246,
+          "n_trades": 4,
+          "n_holdings": 0,
+          "holdings": "空仓",
+          "asof": "2026-12-04",
           "from_warmup": false
         },
-        "live_return_pct": -0.733,
-        "executed": null
+        "live_return_pct": -0.495,
+        "executed": {
+          "side": "卖出",
+          "name": "家电ETF",
+          "pnl": 1.2274368231046862,
+          "reason": "趋势空仓"
+        }
       },
       {
         "name": "c01_q10_vt09_oh35",
-        "action": "HOLD 中概互联ETF @暴露87%",
-        "market_ok": true,
+        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "market_ok": false,
         "signal": false,
         "error": null,
-        "holdings": "家电ETF",
-        "n_holdings": 1,
-        "total_value": 99182.97,
-        "return_pct": -0.82,
+        "holdings": "空仓",
+        "n_holdings": 0,
+        "total_value": 99447.85,
+        "return_pct": -0.55,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99182.97,
-          "return_pct": -0.817,
-          "n_nav": 45,
-          "n_rets": 44,
-          "sharpe": -0.389,
-          "n_trades": 3,
-          "n_holdings": 1,
-          "holdings": "家电ETF",
-          "asof": "2026-12-03",
+          "nav": 99447.85,
+          "return_pct": -0.552,
+          "n_nav": 46,
+          "n_rets": 45,
+          "sharpe": -0.242,
+          "n_trades": 4,
+          "n_holdings": 0,
+          "holdings": "空仓",
+          "asof": "2026-12-04",
           "from_warmup": false
         },
-        "live_return_pct": -0.817,
-        "executed": null
+        "live_return_pct": -0.552,
+        "executed": {
+          "side": "卖出",
+          "name": "家电ETF",
+          "pnl": 1.2274368231046862,
+          "reason": "趋势空仓"
+        }
       },
       {
         "name": "c01_q10_vt11",
-        "action": "HOLD 中概互联ETF @暴露95%",
-        "market_ok": true,
+        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "market_ok": false,
         "signal": false,
         "error": null,
-        "holdings": "家电ETF",
-        "n_holdings": 1,
-        "total_value": 99182.97,
-        "return_pct": -0.82,
+        "holdings": "空仓",
+        "n_holdings": 0,
+        "total_value": 99447.85,
+        "return_pct": -0.55,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99182.97,
-          "return_pct": -0.817,
-          "n_nav": 45,
-          "n_rets": 44,
-          "sharpe": -0.389,
-          "n_trades": 3,
-          "n_holdings": 1,
-          "holdings": "家电ETF",
-          "asof": "2026-12-03",
+          "nav": 99447.85,
+          "return_pct": -0.552,
+          "n_nav": 46,
+          "n_rets": 45,
+          "sharpe": -0.242,
+          "n_trades": 4,
+          "n_holdings": 0,
+          "holdings": "空仓",
+          "asof": "2026-12-04",
           "from_warmup": false
         },
-        "live_return_pct": -0.817,
-        "executed": null
+        "live_return_pct": -0.552,
+        "executed": {
+          "side": "卖出",
+          "name": "家电ETF",
+          "pnl": 1.2274368231046862,
+          "reason": "趋势空仓"
+        }
       }
     ],
     "decision": {
-      "action": "HOLD",
-      "target": "SH513050",
-      "name": "中概互联ETF",
-      "target_exposure": 0.7721,
+      "action": "SELL",
+      "target": null,
+      "name": "",
+      "target_exposure": 0.0,
       "reasons": [
-        "有更优标中概互联ETF, 但调仓窗口未到(还需6日)"
+        "沪深300跌破MA20 → 清仓"
       ],
       "exposure": {
-        "target_exposure": 0.7721,
+        "target_exposure": 0.0,
         "parts": {
           "position_pct": 0.95,
           "inv_vol_scale": 1.0,
           "inv_vol_src": "portfolio",
-          "vol20": 0.005581,
-          "regime": "chop",
-          "regime_mult": 0.9,
+          "vol20": 0.005604,
+          "regime": "bear",
+          "regime_mult": 0.0,
           "regime_info": {
-            "market_ok": true,
-            "ma20": 4.08685,
-            "ma60": 4.279217,
+            "market_ok": false,
+            "ma20": 4.08465,
+            "ma60": 4.2702,
             "ma_up": false,
-            "vol20": 0.013739
+            "vol20": 0.013468
           },
           "vol_target": 0.08,
-          "vol_ann": 0.0886,
-          "vol_scale": 0.903,
+          "vol_ann": 0.089,
+          "vol_scale": 0.8992,
           "vol_src": "portfolio"
         },
         "notes": [
-          "vol_target 用组合已实现波动"
+          "vol_target 用组合已实现波动",
+          "趋势关 → 目标暴露 0"
         ]
       }
     },
     "state_path": "/home/runner/work/etf-rotation/etf-rotation/output/shadow_states/c01_q10_vt08_soft_oh38_xgn.json",
     "state": {
-      "holding": {
-        "code": "SZ159996",
-        "name": "家电ETF",
-        "buy_price": 1.385,
-        "shares": 60700,
-        "buy_date": "2026-11-27",
-        "park": false
-      },
-      "holdings": [
-        {
-          "code": "SZ159996",
-          "name": "家电ETF",
-          "buy_price": 1.385,
-          "shares": 60700,
-          "buy_date": "2026-11-27",
-          "park": false
-        }
-      ],
-      "holdings_str": "家电ETF",
-      "n_holdings": 1,
-      "cash": 14408.2,
-      "total_value": 99266.8,
-      "return_pct": -0.73,
-      "n_port_rets": 44,
+      "holding": null,
+      "holdings": [],
+      "holdings_str": "空仓",
+      "n_holdings": 0,
+      "cash": 99505.34,
+      "total_value": 99505.34,
+      "return_pct": -0.49,
+      "n_port_rets": 45,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
-        "nav": 99266.8,
-        "return_pct": -0.733,
-        "n_nav": 45,
-        "n_rets": 44,
-        "sharpe": -0.393,
-        "n_trades": 3,
-        "n_holdings": 1,
-        "holdings": "家电ETF",
-        "asof": "2026-12-03",
+        "nav": 99505.34,
+        "return_pct": -0.495,
+        "n_nav": 46,
+        "n_rets": 45,
+        "sharpe": -0.246,
+        "n_trades": 4,
+        "n_holdings": 0,
+        "holdings": "空仓",
+        "asof": "2026-12-04",
         "from_warmup": false
       },
-      "executed": null
+      "executed": {
+        "side": "卖出",
+        "name": "家电ETF",
+        "pnl": 1.2274368231046862,
+        "reason": "趋势空仓"
+      }
     }
   },
-  "action_summary": "🟡 持有 家电ETF (无需操作)",
+  "action_summary": "🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%",
   "decision_reasons": [
-    "有更优标中概互联ETF, 但调仓窗口未到(还需11日)"
+    "沪深300跌破MA20 → 清仓"
   ],
-  "holdings": [
-    {
-      "code": "SZ159996",
-      "name": "家电ETF",
-      "buy_price": 1.385,
-      "shares": 67300,
-      "buy_date": "2026-11-27",
-      "park": false
-    }
-  ],
+  "holdings": [],
   "nav_history": [
     {
       "date": "2026-07-21",
@@ -444,6 +448,10 @@
     {
       "date": "2026-12-03",
       "nav": 98995.25
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 99259.73
     }
   ],
   "port_rets": [
@@ -490,6 +498,7 @@
     -4.7490441019926166e-05,
     0.024006233161622426,
     -0.012726441229409802,
-    -0.0020353407330755413
+    -0.0020353407330755413,
+    0.002671643336422669
   ]
 }

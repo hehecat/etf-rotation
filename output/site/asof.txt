@@ -1,11 +1,11 @@
 ======== 行情/收益取证 ========
-时间: 2026-12-03T09:20:11
-交易日: True date=2026-12-03 source=bench_calendar
-行情截至: 2026-12-03
-信号时间: 2026-12-03 09:19  动作: 🟡 持有 家电ETF (无需操作)  市场: 开
+时间: 2026-12-04T16:18:49
+交易日: True date=2026-12-04 source=bench_calendar
+行情截至: 2026-12-04
+信号时间: 2026-12-04 16:18  动作: 🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%  市场: 关
 SIGNAL: c01_q10_vt08_soft_oh38_xgn
-  live=-0.733 xs=13.0126 Lrets=44 thin=False 持仓=家电ETF
-pipeline_last: stamp=20261202_045241 ok=True asof=2026-12-02 lag=False
-site_meta: asof=2026-12-02 lag=False
+  live=-0.495 xs=14.2742 Lrets=45 thin=False 持仓=空仓
+pipeline_last: stamp=20261203_091948 ok=True asof=2026-12-03 lag=False
+site_meta: asof=2026-12-03 lag=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY
 ========

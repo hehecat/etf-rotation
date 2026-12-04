@@ -1,7 +1,7 @@
 ======== READY 有效收益可判性 ========
 level: READY
-asof: 2026-12-03 lag=False
-live=-0.733 xs=13.0126 Lrets=44 thin=False
+asof: 2026-12-04 lag=False
+live=-0.495 xs=14.2742 Lrets=45 thin=False
 decision: ok
 days_to_ready: 0
 eta: 样本已够, 若无 DATA_LAG 则应 READY

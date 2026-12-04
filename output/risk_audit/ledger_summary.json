@@ -1,41 +1,41 @@
 {
-  "n": 42,
+  "n": 43,
   "path": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/daily_scorecard.jsonl",
   "first_date": "2026-07-21",
-  "last_date": "2026-12-03",
-  "readable_n": 39,
+  "last_date": "2026-12-04",
+  "readable_n": 40,
   "lag_n": 2,
   "thin_n": 2,
   "trend_on_n": 12,
-  "trend_off_n": 30,
-  "prod_empty_n": 30,
+  "trend_off_n": 31,
+  "prod_empty_n": 31,
   "prod_open_n": 12,
   "xs_readable": {
-    "n": 39,
+    "n": 40,
     "min": -0.203,
-    "max": 13.2195,
-    "median": 1.8275,
-    "last": 13.0126,
-    "pos": 38,
+    "max": 14.2742,
+    "median": 1.8871,
+    "last": 14.2742,
+    "pos": 39,
     "neg": 1
   },
   "live_readable": {
-    "n": 39,
+    "n": 40,
     "min": -1.522,
     "max": 2.362,
-    "median": -1.518,
-    "last": -0.733,
+    "median": -0.733,
+    "last": -0.495,
     "pos": 7,
-    "neg": 24
+    "neg": 25
   },
   "last_row": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "level": "READY",
     "readable_yield": true,
-    "live_return_pct": -0.733,
-    "live_excess_pct": 13.0126,
+    "live_return_pct": -0.495,
+    "live_excess_pct": 14.2742,
     "data_lag": false,
     "next_action": "read_yield",
-    "action": "🟡 持有 家电ETF (无需操作)"
+    "action": "🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%"
   }
 }
