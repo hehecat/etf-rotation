@@ -49,27 +49,27 @@
   "return_pct": -0.74,
   "last_rebalance": "2026-11-27",
   "config": "C01_效15d",
-  "last_update": "2026-12-04 16:18",
+  "last_update": "2026-12-07 20:57",
   "note": "重置: 云端首跑无基准误买稀土, 已回滚空仓",
-  "days_to_rebalance": 10,
+  "days_to_rebalance": 9,
   "market_ok": false,
-  "breadth": 0.231,
+  "breadth": 0.154,
   "shadow": {
     "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
     "research": true,
     "market_ok": false,
     "picks": [
       {
-        "code": "SH513050",
-        "name": "中概互联ETF",
-        "score": 0.863
+        "code": "SH515170",
+        "name": "食品饮料ETF",
+        "score": 1.461
       }
     ],
-    "action": "SELL (沪深300跌破MA20 → 清仓)",
+    "action": "空仓(趋势关) 暴露0%",
     "mainline": [
       {
         "name": "c01_q10_vt08_soft_oh38_xgn",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": true,
         "error": null,
@@ -82,26 +82,21 @@
           "start_date": "2026-07-21",
           "nav": 99505.34,
           "return_pct": -0.495,
-          "n_nav": 46,
-          "n_rets": 45,
-          "sharpe": -0.246,
+          "n_nav": 47,
+          "n_rets": 46,
+          "sharpe": -0.243,
           "n_trades": 4,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-04",
+          "asof": "2026-12-07",
           "from_warmup": false
         },
         "live_return_pct": -0.495,
-        "executed": {
-          "side": "卖出",
-          "name": "家电ETF",
-          "pnl": 1.2274368231046862,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       },
       {
         "name": "c01_q10_vt08_soft_oh38",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": false,
         "error": null,
@@ -114,26 +109,21 @@
           "start_date": "2026-07-21",
           "nav": 99505.34,
           "return_pct": -0.495,
-          "n_nav": 46,
-          "n_rets": 45,
-          "sharpe": -0.246,
+          "n_nav": 47,
+          "n_rets": 46,
+          "sharpe": -0.243,
           "n_trades": 4,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-04",
+          "asof": "2026-12-07",
           "from_warmup": false
         },
         "live_return_pct": -0.495,
-        "executed": {
-          "side": "卖出",
-          "name": "家电ETF",
-          "pnl": 1.2274368231046862,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       },
       {
         "name": "c01_q10_vt09_oh35",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": false,
         "error": null,
@@ -146,26 +136,21 @@
           "start_date": "2026-07-21",
           "nav": 99447.85,
           "return_pct": -0.552,
-          "n_nav": 46,
-          "n_rets": 45,
-          "sharpe": -0.242,
+          "n_nav": 47,
+          "n_rets": 46,
+          "sharpe": -0.24,
           "n_trades": 4,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-04",
+          "asof": "2026-12-07",
           "from_warmup": false
         },
         "live_return_pct": -0.552,
-        "executed": {
-          "side": "卖出",
-          "name": "家电ETF",
-          "pnl": 1.2274368231046862,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       },
       {
         "name": "c01_q10_vt11",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": false,
         "error": null,
@@ -178,31 +163,26 @@
           "start_date": "2026-07-21",
           "nav": 99447.85,
           "return_pct": -0.552,
-          "n_nav": 46,
-          "n_rets": 45,
-          "sharpe": -0.242,
+          "n_nav": 47,
+          "n_rets": 46,
+          "sharpe": -0.24,
           "n_trades": 4,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-04",
+          "asof": "2026-12-07",
           "from_warmup": false
         },
         "live_return_pct": -0.552,
-        "executed": {
-          "side": "卖出",
-          "name": "家电ETF",
-          "pnl": 1.2274368231046862,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       }
     ],
     "decision": {
-      "action": "SELL",
+      "action": "HOLD",
       "target": null,
       "name": "",
       "target_exposure": 0.0,
       "reasons": [
-        "沪深300跌破MA20 → 清仓"
+        "大盘趋势向下 → 保持空仓"
       ],
       "exposure": {
         "target_exposure": 0.0,
@@ -210,19 +190,19 @@
           "position_pct": 0.95,
           "inv_vol_scale": 1.0,
           "inv_vol_src": "portfolio",
-          "vol20": 0.005604,
+          "vol20": 0.005621,
           "regime": "bear",
           "regime_mult": 0.0,
           "regime_info": {
             "market_ok": false,
-            "ma20": 4.08465,
-            "ma60": 4.2702,
+            "ma20": 4.0813,
+            "ma60": 4.260983,
             "ma_up": false,
-            "vol20": 0.013468
+            "vol20": 0.013485
           },
           "vol_target": 0.08,
-          "vol_ann": 0.089,
-          "vol_scale": 0.8992,
+          "vol_ann": 0.0892,
+          "vol_scale": 0.8966,
           "vol_src": "portfolio"
         },
         "notes": [
@@ -240,32 +220,27 @@
       "cash": 99505.34,
       "total_value": 99505.34,
       "return_pct": -0.49,
-      "n_port_rets": 45,
+      "n_port_rets": 46,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
         "nav": 99505.34,
         "return_pct": -0.495,
-        "n_nav": 46,
-        "n_rets": 45,
-        "sharpe": -0.246,
+        "n_nav": 47,
+        "n_rets": 46,
+        "sharpe": -0.243,
         "n_trades": 4,
         "n_holdings": 0,
         "holdings": "空仓",
-        "asof": "2026-12-04",
+        "asof": "2026-12-07",
         "from_warmup": false
       },
-      "executed": {
-        "side": "卖出",
-        "name": "家电ETF",
-        "pnl": 1.2274368231046862,
-        "reason": "趋势空仓"
-      }
+      "executed": null
     }
   },
-  "action_summary": "🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%",
+  "action_summary": "⚪ 空仓观望",
   "decision_reasons": [
-    "沪深300跌破MA20 → 清仓"
+    "大盘趋势向下 → 保持空仓"
   ],
   "holdings": [],
   "nav_history": [
@@ -452,6 +427,10 @@
     {
       "date": "2026-12-04",
       "nav": 99259.73
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 99259.73
     }
   ],
   "port_rets": [
@@ -499,6 +478,7 @@
     0.024006233161622426,
     -0.012726441229409802,
     -0.0020353407330755413,
-    0.002671643336422669
+    0.002671643336422669,
+    0.0
   ]
 }

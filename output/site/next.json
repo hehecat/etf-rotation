@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-04T16:18:50",
+  "stamp": "2026-12-07T20:57:39",
   "decision": "ok",
-  "market_asof": "2026-12-04",
+  "market_asof": "2026-12-07",
   "data_lag": false,
   "latest_stale": false,
-  "action": "🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%",
+  "action": "⚪ 空仓观望",
   "why": "数据齐: 裸 ./etf=pulse 看可判后读 yield",
   "recommend": "./etf",
   "days_to_ready": 0,

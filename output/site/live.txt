@@ -5,10 +5,10 @@
 超额: excess% = live% - 基准SH510300同期%
 ----------------------------
 name                              live%   bench%      xs%        nav Lrets note
-  c01_q10_vt08_soft_oh38        -0.495% -14.769% +14.274%      99505    45 from 2026-07-21 SELL 家电ETF Lsh=-0.246
-  c01_q10_vt08_soft_oh38_xgn    -0.495% -14.769% +14.274%      99505    45 SIGNAL from 2026-07-21 SELL 家电ETF Lsh=-0.246
-  c01_q10_vt09_oh35             -0.552% -14.769% +14.217%      99448    45 from 2026-07-21 SELL 家电ETF Lsh=-0.242
-  c01_q10_vt11                  -0.552% -14.769% +14.217%      99448    45 from 2026-07-21 SELL 家电ETF Lsh=-0.242
+  c01_q10_vt08_soft_oh38        -0.495% -15.124% +14.629%      99505    46 from 2026-07-21 SELL 家电ETF Lsh=-0.243
+  c01_q10_vt08_soft_oh38_xgn    -0.495% -15.124% +14.629%      99505    46 SIGNAL from 2026-07-21 SELL 家电ETF Lsh=-0.243
+  c01_q10_vt09_oh35             -0.552% -15.124% +14.572%      99448    46 from 2026-07-21 SELL 家电ETF Lsh=-0.24
+  c01_q10_vt11                  -0.552% -15.124% +14.572%      99448    46 from 2026-07-21 SELL 家电ETF Lsh=-0.24
 ----------------------------
 提示: 趋势关空仓 live≈0; 若基准下跌则 excess>0 表示避险有效
   python3 scripts/etf.py daily --dry-run

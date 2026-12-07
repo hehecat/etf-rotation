@@ -1,50 +1,50 @@
 {
   "schema": 1,
   "source": "pipeline",
-  "date": "2026-12-04",
-  "market_asof": "2026-12-04",
+  "date": "2026-12-07",
+  "market_asof": "2026-12-07",
   "data_lag": false,
   "latest_stale": false,
   "trading_day": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "is_trading_day": true,
-    "data_asof": "2026-12-04",
+    "data_asof": "2026-12-07",
     "data_lag": false
   },
   "level": "READY",
   "decision": "ok",
   "next_action": "read_yield",
   "readable_yield": true,
-  "days_live": 45,
+  "days_live": 46,
   "days_to_ready": 0,
   "thin_live": false,
   "live_return_pct": -0.495,
-  "live_excess_pct": 14.2742,
+  "live_excess_pct": 14.6293,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "prod": {
     "config": "C01_效15d",
-    "action": "🔴 卖出 家电ETF (趋势空仓) 盈亏+1.2%",
+    "action": "⚪ 空仓观望",
     "market_ok": false,
     "holding": null,
     "total_value": 99259.73,
     "return_pct": -0.74,
-    "time": "2026-12-04 16:18"
+    "time": "2026-12-07 20:57"
   },
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.495,
-    "live_excess_pct": 14.2742,
-    "days_live": 45,
+    "live_excess_pct": 14.6293,
+    "days_live": 46,
     "thin_live": false,
     "holdings": "空仓",
-    "market_asof": "2026-12-04"
+    "market_asof": "2026-12-07"
   },
   "shadows": [
     {
       "name": "c01_q10_vt08_soft_oh38",
       "live_return_pct": -0.495,
-      "live_excess_pct": 14.2742,
-      "days_live": 45,
+      "live_excess_pct": 14.6293,
+      "days_live": 46,
       "thin_live": false,
       "holdings": "空仓",
       "total_value": 99505.34,
@@ -53,8 +53,8 @@
     {
       "name": "c01_q10_vt08_soft_oh38_xgn",
       "live_return_pct": -0.495,
-      "live_excess_pct": 14.2742,
-      "days_live": 45,
+      "live_excess_pct": 14.6293,
+      "days_live": 46,
       "thin_live": false,
       "holdings": "空仓",
       "total_value": 99505.34,
@@ -63,8 +63,8 @@
     {
       "name": "c01_q10_vt09_oh35",
       "live_return_pct": -0.552,
-      "live_excess_pct": 14.2172,
-      "days_live": 45,
+      "live_excess_pct": 14.5723,
+      "days_live": 46,
       "thin_live": false,
       "holdings": "空仓",
       "total_value": 99447.85,
@@ -73,8 +73,8 @@
     {
       "name": "c01_q10_vt11",
       "live_return_pct": -0.552,
-      "live_excess_pct": 14.2172,
-      "days_live": 45,
+      "live_excess_pct": 14.5723,
+      "days_live": 46,
       "thin_live": false,
       "holdings": "空仓",
       "total_value": 99447.85,
@@ -86,6 +86,6 @@
     "warn_n": 0
   },
   "pipeline_ok": true,
-  "pipeline_stamp": "20261203_091948",
-  "stamp": "2026-12-04T16:18:51"
+  "pipeline_stamp": "20261204_161824",
+  "stamp": "2026-12-07T20:57:39"
 }
