@@ -1,6 +1,13 @@
 {
-  "cash": 99505.34,
-  "holding": null,
+  "cash": 23223.93,
+  "holding": {
+    "code": "SH515170",
+    "name": "食品饮料ETF",
+    "buy_price": 0.514,
+    "shares": 148400,
+    "buy_date": "2026-12-08",
+    "park": false
+  },
   "trades": [
     {
       "date": "2026-08-07",
@@ -39,20 +46,38 @@
       "shares": 60700,
       "pnl_pct": 1.23,
       "reason": "趋势空仓"
+    },
+    {
+      "date": "2026-12-08",
+      "action": "BUY",
+      "code": "SH515170",
+      "name": "食品饮料ETF",
+      "price": 0.514,
+      "shares": 148400,
+      "reason": "信号买入"
     }
   ],
   "total_trades": 2,
   "wins": 1,
   "losses": 1,
   "total_pnl": -486.62,
-  "total_value": 99505.34,
-  "return_pct": -0.49,
-  "last_rebalance": "2026-11-27",
+  "total_value": 99501.53,
+  "return_pct": -0.5,
+  "last_rebalance": "2026-12-08",
   "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
-  "last_update": "2026-12-07 20:57",
-  "holdings": [],
-  "days_to_rebalance": 4,
-  "market_ok": false,
+  "last_update": "2026-12-08 19:41",
+  "holdings": [
+    {
+      "code": "SH515170",
+      "name": "食品饮料ETF",
+      "buy_price": 0.514,
+      "shares": 148400,
+      "buy_date": "2026-12-08",
+      "park": false
+    }
+  ],
+  "days_to_rebalance": 10,
+  "market_ok": true,
   "nav_history": [
     {
       "date": "2026-07-21",
@@ -241,6 +266,10 @@
     {
       "date": "2026-12-07",
       "nav": 99505.34
+    },
+    {
+      "date": "2026-12-08",
+      "nav": 99501.53
     }
   ],
   "port_rets": [
@@ -289,22 +318,23 @@
     -0.011463964008739391,
     -0.0018310911432907195,
     0.0024030189348303033,
-    0.0
+    0.0,
+    -3.8289402357727376e-05
   ],
   "live_start_date": "2026-07-21",
   "live_anchor_nav": 100000.0,
   "live": {
     "anchor_nav": 100000.0,
     "start_date": "2026-07-21",
-    "nav": 99505.34,
-    "return_pct": -0.495,
-    "n_nav": 47,
-    "n_rets": 46,
+    "nav": 99501.53,
+    "return_pct": -0.498,
+    "n_nav": 48,
+    "n_rets": 47,
     "sharpe": -0.243,
-    "n_trades": 4,
-    "n_holdings": 0,
-    "holdings": "空仓",
-    "asof": "2026-12-07 20:57",
+    "n_trades": 5,
+    "n_holdings": 1,
+    "holdings": "食品饮料ETF",
+    "asof": "2026-12-08 19:41",
     "from_warmup": false
   }
 }
