@@ -1,41 +1,41 @@
 {
-  "n": 45,
+  "n": 46,
   "path": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/daily_scorecard.jsonl",
   "first_date": "2026-07-21",
-  "last_date": "2026-12-08",
-  "readable_n": 42,
+  "last_date": "2026-12-09",
+  "readable_n": 43,
   "lag_n": 2,
   "thin_n": 2,
   "trend_on_n": 13,
-  "trend_off_n": 32,
-  "prod_empty_n": 32,
+  "trend_off_n": 33,
+  "prod_empty_n": 33,
   "prod_open_n": 13,
   "xs_readable": {
-    "n": 42,
+    "n": 43,
     "min": -0.203,
     "max": 14.6293,
     "median": 1.9497,
-    "last": 14.104,
-    "pos": 41,
+    "last": 14.497,
+    "pos": 42,
     "neg": 1
   },
   "live_readable": {
-    "n": 42,
+    "n": 43,
     "min": -1.522,
     "max": 2.362,
     "median": -0.551,
-    "last": -0.498,
+    "last": -0.502,
     "pos": 7,
-    "neg": 27
+    "neg": 28
   },
   "last_row": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "level": "READY",
     "readable_yield": true,
-    "live_return_pct": -0.498,
-    "live_excess_pct": 14.104,
+    "live_return_pct": -0.502,
+    "live_excess_pct": 14.497,
     "data_lag": false,
     "next_action": "read_yield",
-    "action": "🟢 买入 食品饮料ETF"
+    "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%"
   }
 }

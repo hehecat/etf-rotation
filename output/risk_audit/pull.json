@@ -1,15 +1,15 @@
 {
-  "stamp": "2026-12-08T19:42:11",
+  "stamp": "2026-12-09T22:42:06",
   "pool": "pool",
   "bars": 120,
   "bench": "SH510300",
   "bench_only": true,
   "before": {
-    "data_asof": "2026-12-08",
+    "data_asof": "2026-12-09",
     "data_lag": false
   },
   "after": {
-    "data_asof": "2026-12-08",
+    "data_asof": "2026-12-09",
     "data_lag": false
   },
   "advanced": false,
@@ -17,5 +17,5 @@
   "ok_n": 1,
   "fail_n": 0,
   "fail": [],
-  "bench_last": "2026-12-08"
+  "bench_last": "2026-12-09"
 }

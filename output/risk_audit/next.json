@@ -1,10 +1,10 @@
 {
-  "stamp": "2026-12-08T19:42:09",
+  "stamp": "2026-12-09T22:42:04",
   "decision": "ok",
-  "market_asof": "2026-12-08",
+  "market_asof": "2026-12-09",
   "data_lag": false,
   "latest_stale": false,
-  "action": "🟢 买入 食品饮料ETF",
+  "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
   "why": "数据齐: 裸 ./etf=pulse 看可判后读 yield",
   "recommend": "./etf",
   "days_to_ready": 0,

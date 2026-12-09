@@ -3,10 +3,10 @@
 目录: /home/runner/work/etf-rotation/etf-rotation/output/shadow_states
 ----------------------------
 name                              sh     dd   live%     xs%         tv gate note
-  c01_q10_vt08_soft_oh38           —      —   -0.50  +14.63      99502    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
-  c01_q10_vt08_soft_oh38_xgn       —      —   -0.50  +14.63      99502    ? SIGNAL CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
-  c01_q10_vt09_oh35                —      —   -0.56  +14.57      99444    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
-  c01_q10_vt11                     —      —   -0.56  +14.57      99443    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38           —      —   -0.50  +14.10      99498    ? T=SELL 食品饮料ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38_xgn       —      —   -0.50  +14.10      99498    ? SIGNAL T=SELL 食品饮料ETF L@2026-07-21
+  c01_q10_vt09_oh35                —      —   -0.56  +14.05      99439    ? T=SELL 食品饮料ETF L@2026-07-21
+  c01_q10_vt11                     —      —   -0.56  +14.04      99438    ? T=SELL 食品饮料ETF L@2026-07-21
 ----------------------------
 说明: sh/dd=暖机; live%/xs%=暖机末→今 (xs=live-基准); THIN=样本<5日
   python3 scripts/etf.py live

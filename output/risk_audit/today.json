@@ -1,23 +1,23 @@
 {
-  "stamp": "2026-12-08T19:42:03",
+  "stamp": "2026-12-09T22:41:58",
   "signal_shadow": "c01_q10_vt08_soft_oh38_xgn",
-  "latest_action": "🟢 买入 食品饮料ETF",
-  "market_ok": true,
+  "latest_action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
+  "market_ok": false,
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.498,
-    "bench_return_pct": -14.602,
-    "live_excess_pct": 14.104,
-    "days_live": 47,
+    "live_return_pct": -0.502,
+    "bench_return_pct": -14.999,
+    "live_excess_pct": 14.497,
+    "days_live": 48,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "食品饮料ETF",
-    "total_value": 99501.53,
-    "market_asof": "2026-12-08",
+    "holdings": "空仓",
+    "total_value": 99497.72,
+    "market_asof": "2026-12-09",
     "data_lag": false
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "READY",
-  "text": "======== ETF 今日速览 ========\n时间: 2026-12-08T19:42:03\n信号默认影子: c01_q10_vt08_soft_oh38_xgn\n----------------------------\n生产动作: 🟢 买入 食品饮料ETF\n市场: 开  宽度=0.19230769230769232  配置=C01_效15d  信号时间: 2026-12-08 19:41  行情截至: 2026-12-08\n原因:\n  · 空仓+趋势开 → 买入 食品饮料ETF\n研究影子动作: BUY 食品饮料ETF @暴露77%\n研究目标暴露: 76.7%\n-------- 有效收益 (SIGNAL) --------\n  策略: c01_q10_vt08_soft_oh38_xgn\n  live=-0.498%  xs=+14.104%  bench=-14.602%\n  from=2026-07-21  Lrets=47  持仓=食品饮料ETF\n  行情截至: 2026-12-08\n-------- 监控告警 --------\n  error=0 warn=0 ok=True\n-------- 下一步 --------\n  ./etf yield    # 有效收益 live%/xs%\n  ./etf brief    # 三合一速览\n  ./etf data     # 行情状态/决策\n  ./etf next     # 唯一推荐下一步\n  ./etf preview\n  ./etf live\n  ./etf check --checks data_asof,asof\n  ./etf refresh   # 日常预演\n距可判: 0 交易日  READY\nETA: 样本已够, 若无 DATA_LAG 则应 READY\n轨迹: ./etf progress\n口径: 有效收益=live%+xs%; DATA_LAG 等行情; 生产 c01 冻结\n========"
+  "text": "======== ETF 今日速览 ========\n时间: 2026-12-09T22:41:58\n信号默认影子: c01_q10_vt08_soft_oh38_xgn\n----------------------------\n生产动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%\n市场: 关  宽度=0.19230769230769232  配置=C01_效15d  信号时间: 2026-12-09 22:41  行情截至: 2026-12-09\n原因:\n  · 沪深300跌破MA20 → 清仓\n研究影子动作: SELL (沪深300跌破MA20 → 清仓)\n研究目标暴露: 0.0%\n-------- 有效收益 (SIGNAL) --------\n  策略: c01_q10_vt08_soft_oh38_xgn\n  live=-0.502%  xs=+14.497%  bench=-14.999%\n  from=2026-07-21  Lrets=48  持仓=空仓\n  行情截至: 2026-12-09\n-------- 监控告警 --------\n  error=0 warn=0 ok=True\n-------- 下一步 --------\n  ./etf yield    # 有效收益 live%/xs%\n  ./etf brief    # 三合一速览\n  ./etf data     # 行情状态/决策\n  ./etf next     # 唯一推荐下一步\n  ./etf preview\n  ./etf live\n  ./etf check --checks data_asof,asof\n  ./etf refresh   # 日常预演\n距可判: 0 交易日  READY\nETA: 样本已够, 若无 DATA_LAG 则应 READY\n轨迹: ./etf progress\n口径: 有效收益=live%+xs%; DATA_LAG 等行情; 生产 c01 冻结\n========"
 }
