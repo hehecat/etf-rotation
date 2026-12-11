@@ -1,8 +1,8 @@
 ======== DIGEST ========
-可判性: READY
-asof: 2026-12-09 lag=False
-live=-0.502 xs=14.497 Lrets=48 thin=False
-decision: ok
+可判性: WAIT_DATA
+asof: 2026-12-10 lag=True
+live=-0.506 xs=13.9916 Lrets=49 thin=False
+decision: wait_data
 eta: 样本已够, 若无 DATA_LAG 则应 READY
-推荐: ./etf yield
+推荐: ./etf wait --timeout 600
 ========

@@ -225,7 +225,7 @@ footer{
     <div class="brand-row">
       <div class="brand-meta">
         <h1>ETF 轮动 · 日更面板</h1>
-        <div class="muted">生成于 2026-12-09 22:42:04 · 生产账户冻结 · 研究影子观察中</div>
+        <div class="muted">生成于 2026-12-11 00:32:07 · 生产账户冻结 · 研究影子观察中</div>
       </div>
       <span class="chip">只读 · 非投资建议</span>
     </div>
@@ -234,7 +234,7 @@ footer{
 </header>
 <main>
 
-
+<div class='card banner warn'>⚠ 行情未更新: 行情截至 2026-12-10 · wall/交易日 2026-12-11 · <code>./etf asof</code></div>
 <div class="card hero">
   <div class="hero-main">
     <div class="action">原文备查</div>
@@ -246,23 +246,26 @@ footer{
 </div>
 <p><span class="badge ok">无告警</span></p>
 <div class="card"><details><summary>今日速览</summary><pre class='raw'>======== ETF 今日速览 ========
-时间: 2026-12-09T22:41:58
+时间: 2026-12-11T00:32:02
 信号默认影子: c01_q10_vt08_soft_oh38_xgn
 ----------------------------
-生产动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%
-市场: 关  宽度=0.19230769230769232  配置=C01_效15d  信号时间: 2026-12-09 22:41  行情截至: 2026-12-09
+生产动作: 🟢 买入 食品饮料ETF
+市场: 开  宽度=0.2692307692307692  配置=C01_效15d  信号时间: 2026-12-11 00:31  行情截至: 2026-12-10
+⚠ 行情滞后: wall/交易日 2026-12-11 &gt; 行情截至 2026-12-10 (nav/live 以行情日为准)
 原因:
-  · 沪深300跌破MA20 → 清仓
-研究影子动作: SELL (沪深300跌破MA20 → 清仓)
-研究目标暴露: 0.0%
+  · 空仓+趋势开 → 买入 食品饮料ETF
+研究影子动作: BUY 食品饮料ETF @暴露77%
+研究目标暴露: 76.6%
 -------- 有效收益 (SIGNAL) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=-0.502%  xs=+14.497%  bench=-14.999%
-  from=2026-07-21  Lrets=48  持仓=空仓
-  行情截至: 2026-12-09
+  live=-0.506%  xs=+13.992%  bench=-14.498%
+  from=2026-07-21  Lrets=49  持仓=食品饮料ETF
+  行情截至: 2026-12-10  DATA_LAG
 -------- 监控告警 --------
   error=0 warn=0 ok=True
 -------- 下一步 --------
+  ./etf asof     # 优先: DATA_LAG 取证, 等行情
+  # 勿反复 refresh 空转; 行情更新后再判 xs
   ./etf yield    # 有效收益 live%/xs%
   ./etf brief    # 三合一速览
   ./etf data     # 行情状态/决策
@@ -270,91 +273,85 @@ footer{
   ./etf preview
   ./etf live
   ./etf check --checks data_asof,asof
-  ./etf refresh   # 日常预演
 距可判: 0 交易日  READY
 ETA: 样本已够, 若无 DATA_LAG 则应 READY
 轨迹: ./etf progress
 口径: 有效收益=live%+xs%; DATA_LAG 等行情; 生产 c01 冻结
 ========
 </pre></details><details><summary>脉搏</summary><pre class='raw'>======== PULSE 脉搏 ========
-level: READY
-asof: 2026-12-09 lag=False
-live=-0.502 xs=14.497 Lrets=48 thin=False
+level: WAIT_DATA
+asof: 2026-12-10 lag=True
+live=-0.506 xs=13.9916 Lrets=49 thin=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
-decision: ok
-next_action: read_yield
-why: 可判: 以 live%+xs% 为真实有效收益
-推荐: ./etf yield
-exit_code: 0
-readable_yield: True
+decision: wait_data
+next_action: wait_asof
+why: DATA_LAG/样本不足: 等 asof 推进后再判 live%/xs%
+推荐: ./etf wait --timeout 600
+exit_code: 3
+readable_yield: False
 ========
 </pre></details><details><summary>摘要</summary><pre class='raw'>======== DIGEST ========
-可判性: READY
-asof: 2026-12-09 lag=False
-live=-0.502 xs=14.497 Lrets=48 thin=False
-decision: ok
+可判性: WAIT_DATA
+asof: 2026-12-10 lag=True
+live=-0.506 xs=13.9916 Lrets=49 thin=False
+decision: wait_data
 eta: 样本已够, 若无 DATA_LAG 则应 READY
-推荐: ./etf yield
+推荐: ./etf wait --timeout 600
 ========
 </pre></details><details><summary>可判性</summary><pre class='raw'>======== READY 有效收益可判性 ========
-level: READY
-asof: 2026-12-09 lag=False
-live=-0.502 xs=14.497 Lrets=48 thin=False
-decision: ok
+level: WAIT_DATA
+asof: 2026-12-10 lag=True
+live=-0.506 xs=13.9916 Lrets=49 thin=False
+decision: wait_data
 days_to_ready: 0
 eta: 样本已够, 若无 DATA_LAG 则应 READY
-blockers: 无
+blockers: DATA_LAG: 行情未到 wall 日, xs 勿解读
 ========
 </pre></details><details><summary>有效收益</summary><pre class='raw'>======== 有效收益 (live段) ========
-时间: 2026-12-09T22:41:59
-行情截至: 2026-12-09
-动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%  市场: 关
+时间: 2026-12-11T00:32:02
+行情截至: 2026-12-10  DATA_LAG
+动作: 🟢 买入 食品饮料ETF  市场: 开
 策略: c01_q10_vt08_soft_oh38_xgn
-live=-0.502 xs=14.497 bench=-14.999 Lrets=48 thin=False
-from=2026-07-21 持仓=空仓
+live=-0.506 xs=13.9916 bench=-14.4976 Lrets=49 thin=False
+from=2026-07-21 持仓=食品饮料ETF
 days_to_ready=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details id='asof'><summary>行情取证</summary><pre class='raw'>======== 行情/收益取证 ========
-时间: 2026-12-09T22:41:58
-交易日: True date=2026-12-09 source=bench_calendar
-行情截至: 2026-12-09
-信号时间: 2026-12-09 22:41  动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%  市场: 关
+时间: 2026-12-11T00:32:02
+交易日: True date=2026-12-11 source=cn_holidays_beyond_bench
+行情截至: 2026-12-10  DATA_LAG
+信号时间: 2026-12-11 00:31  动作: 🟢 买入 食品饮料ETF  市场: 开
 SIGNAL: c01_q10_vt08_soft_oh38_xgn
-  live=-0.502 xs=14.497 Lrets=48 thin=False 持仓=空仓
-pipeline_last: stamp=20261208_194131 ok=True asof=2026-12-08 lag=False
-site_meta: asof=2026-12-08 lag=False
+  live=-0.506 xs=13.9916 Lrets=49 thin=False 持仓=食品饮料ETF
+pipeline_last: stamp=20261209_224136 ok=True asof=2026-12-09 lag=False
+site_meta: asof=2026-12-09 lag=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY
 ========
 </pre></details><details id='data'><summary>行情状态</summary><pre class='raw'>======== 行情状态 ========
-行情截至: 2026-12-09
-信号时间: 2026-12-09 22:41
-决策: ok
+行情截至: 2026-12-10  DATA_LAG
+信号时间: 2026-12-11 00:31
+决策: wait_data
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details><summary>下一步</summary><pre class='raw'>======== NEXT 决策 ========
-decision: ok
-asof: 2026-12-09 lag=False stale=False
-推荐: ./etf
+decision: wait_data
+asof: 2026-12-10 lag=True stale=False
+推荐: ./etf wait --timeout 600
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details id='pull'><summary>强刷行情</summary><pre class='raw'>======== PULL 强刷行情 ========
-刷前 asof=2026-12-09 lag=False
-刷后 asof=2026-12-09 lag=False
+刷前 asof=2026-12-10 lag=True
+刷后 asof=2026-12-10 lag=True
 advanced=False cleared_lag=False
 ok=1 fail=0
 ========
 </pre></details><details id='go'><summary>一键闭环</summary><pre class='raw'>======== GO 一键闭环 ========
-decision=ok
-asof=2026-12-09 lag=False
+decision=wait_data
+asof=2026-12-10 lag=True
 did_wait=False wait_code=0
-推荐: ./etf
+推荐: ./etf wait --timeout 600
 ========
 </pre></details><details><summary>可判性轨迹</summary><pre class='raw'>======== PROGRESS 可判性轨迹 ========
-2026-12-07 level=READY asof=2026-12-07 Lrets=46 dtr=0 live=-0.495 xs=14.6293 lag=False src=digest
-2026-12-07 level=READY asof=2026-12-07 Lrets=46 dtr=0 live=-0.495 xs=14.6293 lag=False src=pulse
-2026-12-07 level=READY asof=2026-12-07 Lrets=46 dtr=0 live=-0.495 xs=14.6293 lag=False src=pull_noadv
-2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=go
-2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=ready
 2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=digest
 2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=pulse
 2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=pull_noadv
@@ -362,95 +359,104 @@ did_wait=False wait_code=0
 2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=ready
 2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=digest
 2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=pulse
+2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=pull_noadv
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=go
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=ready
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=digest
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=pulse
 ========
 </pre></details><details><summary>三合一速览</summary><pre class='raw'>======== BRIEF 速览 ========
-时间: 2026-12-09T22:41:59
-行情截至: 2026-12-09
-动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%  市场: 关
-live=-0.502 xs=14.497 Lrets=48 thin=False
+时间: 2026-12-11T00:32:03
+行情截至: 2026-12-10  DATA_LAG
+动作: 🟢 买入 食品饮料ETF  市场: 开
+live=-0.506 xs=13.9916 Lrets=49 thin=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
 </pre></details><details id='signal'><summary>信号原文</summary><pre class='raw'>================================================================
-  ETF跨行业轮动 · C01_效15d  2026-12-09 22:41
+  ETF跨行业轮动 · C01_效15d  2026-12-11 00:31
   因子: {&#x27;eff&#x27;: 0.6, &#x27;mtf&#x27;: 0.4} | 调仓15日 | 止损-8%
   迟滞20% | 最小持仓5日 | 冻结:True
 ================================================================
 
-📊 沪深300: 4.069  MA20:4.075(-0.1%)  20日:-2.0%  ❌ 向下(空仓)
-📈 市场宽度: 19%  有效池:52  剔除异常:0
+📊 沪深300: 4.093  MA20:4.074(+0.5%)  20日:-0.5%  ✅ 向上(可开仓)
+📈 市场宽度: 27%  有效池:52  剔除异常:0
 
   【主策略】效率排名 TOP10
     # 名称                  现价     20日     效率  MTF     得分 状态
   --------------------------------------------------------------
-   1  食品饮料ETF          0.514   +8.2%  0.481 1.00  +2.28 空仓期
-   2  酒ETF             0.472   +9.0%  0.402 1.00  +1.88 空仓期
-   3  中概互联ETF          0.872  -12.3%  0.379 0.67  +1.21 空仓期
-   4  恒生科技ETF          0.437  -13.5%  0.425 0.33  +0.89 空仓期
-   5  建材ETF            0.516   -7.4%  0.291 0.67  +0.77 空仓期
-   6  游戏ETF            0.903  -17.1%  0.387 0.33  +0.71 空仓期
-   7  黄金ETF            7.996   -7.7%  0.265 0.67  +0.64 空仓期
-   8  电池ETF广发          0.672  -12.7%  0.371 0.33  +0.62 空仓期
-   9  储能电池ETF          0.580  -14.5%  0.348 0.33  +0.51 空仓期
-  10  新能源ETF           1.818  -11.3%  0.342 0.33  +0.48 空仓期
+   1★ 食品饮料ETF          0.525  +10.3%  0.538 1.00  +2.73 可选
+   2  酒ETF             0.485  +11.8%  0.468 1.00  +2.35 可选
+   3  家电ETF            1.421   +4.9%  0.221 1.00  +1.04 可选
+   4  恒生科技ETF          0.444   -9.6%  0.307 0.67  +0.99 可选
+   5  中概互联ETF          0.880   -8.4%  0.273 0.67  +0.81 可选
+   6  碳中和ETF           0.564   -7.5%  0.365 0.33  +0.80 可选
+   7  红利ETF            3.422   +1.9%  0.165 1.00  +0.73 可选
+   8  旅游ETF            0.568   +2.5%  0.119 1.00  +0.49 可选
+   9  科创50ETF          1.470   +6.4%  0.111 1.00  +0.45 可选
+  10  物流ETF            1.150   +1.6%  0.102 1.00  +0.40 可选
 
   【影子】C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ TOP5 (不交易)
     # 名称                 20日     5日    影子分
   ------------------------------------------
-    1 食品饮料ETF          +8.2%  +4.7%  +0.00
-    2 酒ETF             +9.0%  +5.1%  +0.00
-    3 中概互联ETF         -12.3%  +0.1%  +0.00
-    4 恒生科技ETF         -13.5%  -1.1%  +0.00
-    5 建材ETF            -7.4%  +1.2%  +0.00
+    1 食品饮料ETF         +10.3%  +6.7%  +0.00
+    2 酒ETF            +11.8%  +8.3%  +0.00
+    3 家电ETF            +4.9%  +1.6%  +0.00
+    4 恒生科技ETF          -9.6%  +0.9%  +0.00
+    5 中概互联ETF          -8.4%  +2.0%  +0.00
 
 ================================================================
-  ▸ 今日动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%
+  ▸ 今日动作: 🟢 买入 食品饮料ETF
 ================================================================
-    · 沪深300跌破MA20 → 清仓
+    · 空仓+趋势开 → 买入 食品饮料ETF
 
   决策检查清单
-    [✗] 大盘&gt;MA20     趋势过滤
-    [✗] 调仓窗口        距上次1日 / 需≥15日
-    [✗] 最小持仓        已持1/5日
-    [✓] 未触止损        浮盈亏+0.0% / 线-8%
-    [✓] 有合格标的       食品饮料ETF 得分+2.28
-    [✓] 目标暴露        0.0%
+    [✓] 大盘&gt;MA20     趋势过滤
+    [✗] 调仓窗口        距上次2日 / 需≥15日
+    [✓] 空仓可买        当前无持仓
+    [✓] 有合格标的       食品饮料ETF 得分+2.73
+    [✓] 目标暴露        95.0%
 
-  调仓时钟: 上次 2026-12-08 | 已过 1 交易日 | 还需 14 交易日 | 锁定中
+  调仓时钟: 上次 2026-12-11 | 已过 2 交易日 | 还需 13 交易日 | 锁定中
 
 ================================================================
   模拟账户 · C01_效15d · 起步10万
 ================================================================
-  持仓: 空仓
-  现金:  99,250.31   持仓市值:       0.00
-  总资产:  99,250.31   总收益: -0.75%   累计盈亏: -735.58
+  持仓: 食品饮料ETF(SH515170)  179500股
+  成本:0.525  止损:0.483
+  持仓天数: 999
+  现金:   5,008.10   持仓市值:  94,237.50
+  总资产:  99,245.60   总收益: -0.75%   累计盈亏: -735.58
   交易: 3笔 (胜1/负2)  胜率:33%
 
   最近交易:
-    2026-12-04 SELL 家电ETF          1.402×67300 盈亏:+1.23% 趋势空仓
     2026-12-08 BUY  食品饮料ETF        0.514×183400 信号买入
     2026-12-09 SELL 食品饮料ETF        0.514×183400 盈亏:+0.00% 趋势空仓
+    2026-12-11 BUY  食品饮料ETF        0.525×179500 信号买入
 
   对照 · C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ
-    影子趋势: ❌  建议: SELL (沪深300跌破MA20 → 清仓)
-    研究暴露: 0.0%  regime=bear×0.0  vol_scale=0.8965 src=portfolio  inv=1.0
-    影子账户: 总资产=99497.72  收益=-0.5%  port_rets=48  path=/home/runner/work/etf-rotation/etf-rotation/output/shadow_states/c01_q10_vt08_soft_oh38_xgn.json
+    影子趋势: ✅  建议: BUY 食品饮料ETF @暴露77%
+    研究暴露: 76.6%  regime=chop×0.9  vol_scale=0.8965 src=portfolio  inv=1.0
+    影子账户: 总资产=99493.91  收益=-0.51%  port_rets=49  path=/home/runner/work/etf-rotation/etf-rotation/output/shadow_states/c01_q10_vt08_soft_oh38_xgn.json
+    影子持仓: 食品饮料ETF 145200股 @ 0.525
     注: vol_target 用组合已实现波动
-    注: 趋势关 → 目标暴露 0
-    · 沪深300跌破MA20 → 清仓
-    主策略现态: 空仓
-    主策略目标暴露: 0.0%
+    · 空仓+趋势开 → 买入 食品饮料ETF
+    主策略现态: 食品饮料ETF
+    主策略目标暴露: 95.0%
 
 ================================================================
   实盘备忘 (非投资建议)
-    1. 卖出 食品饮料ETF  原因:趋势空仓
-    2. 当前空仓, 等趋势恢复或下一调仓窗
+    1. 买入 食品饮料ETF  参考价附近
+    2. 止损设在成本×0.92
+    3. 下次评估不早于 15 个交易日后
     · 固定配置至少跑满3个月再调参
 ================================================================
+
+  [持仓快照] 现价:0.525 浮盈亏:+0.00% 止损:0.483(距8.0%) 得分:+2.73
 -------- 有效收益 (SIGNAL live) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=-0.502%  xs=+14.497%  bench=-14.999%
-  from=2026-07-21  Lrets=48  持仓=空仓
-  行情截至: 2026-12-09
+  live=-0.506%  xs=+13.992%  bench=-14.498%
+  from=2026-07-21  Lrets=49  持仓=食品饮料ETF
+  行情截至: 2026-12-10  DATA_LAG
   口径: live%=暖机末→今 · xs%=live−基准 · 非全样本
 ----------------------------------------
 </pre></details><details><summary>影子对照</summary><pre class='raw'>======== 主线影子对照 ========
@@ -458,10 +464,10 @@ dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 目录: /home/runner/work/etf-rotation/etf-rotation/output/shadow_states
 ----------------------------
 name                              sh     dd   live%     xs%         tv gate note
-  c01_q10_vt08_soft_oh38           —      —   -0.50  +14.10      99498    ? T=SELL 食品饮料ETF L@2026-07-21
-  c01_q10_vt08_soft_oh38_xgn       —      —   -0.50  +14.10      99498    ? SIGNAL T=SELL 食品饮料ETF L@2026-07-21
-  c01_q10_vt09_oh35                —      —   -0.56  +14.05      99439    ? T=SELL 食品饮料ETF L@2026-07-21
-  c01_q10_vt11                     —      —   -0.56  +14.04      99438    ? T=SELL 食品饮料ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38           —      —   -0.51  +14.50      99494    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38_xgn       —      —   -0.51  +14.50      99494    ? SIGNAL CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
+  c01_q10_vt09_oh35                —      —   -0.56  +14.44      99435    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
+  c01_q10_vt11                     —      —   -0.57  +14.44      99434    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
 ----------------------------
 说明: sh/dd=暖机; live%/xs%=暖机末→今 (xs=live-基准); THIN=样本&lt;5日
   python3 scripts/etf.py live
@@ -474,60 +480,57 @@ name                              sh     dd   live%     xs%         tv gate note
 超额: excess% = live% - 基准SH510300同期%
 ----------------------------
 name                              live%   bench%      xs%        nav Lrets note
-  c01_q10_vt08_soft_oh38        -0.502% -14.999% +14.497%      99498    48 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.243
-  c01_q10_vt08_soft_oh38_xgn    -0.502% -14.999% +14.497%      99498    48 SIGNAL from 2026-07-21 SELL 食品饮料ETF Lsh=-0.243
-  c01_q10_vt09_oh35             -0.561% -14.999% +14.438%      99439    48 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.239
-  c01_q10_vt11                  -0.562% -14.999% +14.437%      99438    48 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.24
+  c01_q10_vt08_soft_oh38        -0.506% -14.498% +13.992%      99494    49 H=食品饮料ETF from 2026-07-21 BUY 食品饮料ETF Lsh=-0.242
+  c01_q10_vt08_soft_oh38_xgn    -0.506% -14.498% +13.992%      99494    49 SIGNAL H=食品饮料ETF from 2026-07-21 BUY 食品饮料ETF Lsh=-0.242
+  c01_q10_vt09_oh35             -0.565% -14.498% +13.933%      99435    49 H=食品饮料ETF from 2026-07-21 BUY 食品饮料ETF Lsh=-0.239
+  c01_q10_vt11                  -0.566% -14.498% +13.932%      99434    49 H=食品饮料ETF from 2026-07-21 BUY 食品饮料ETF Lsh=-0.24
 ----------------------------
 提示: 趋势关空仓 live≈0; 若基准下跌则 excess&gt;0 表示避险有效
   python3 scripts/etf.py daily --dry-run
 ========
 </pre></details><details><summary>影子监控</summary><pre class='raw'>======== 影子只读监控 ========
-基准 SH510300: 4.069 MA20=4.075(-0.1%) 20日=-2.0% 趋势=关
+基准 SH510300: 4.093 MA20=4.074(+0.5%) 20日=-0.5% 趋势=开
 生产 STATE: /home/runner/work/etf-rotation/etf-rotation/output/模拟仓位.json (本脚本只读)
 --------
-c01_q10_vt08_soft_oh38  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8965  rets=48
-  账户=99497.72 收益=-0.5 持仓0: 空仓
-  live=-0.502% xs=+14.104% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt08_soft_oh38  暴露= 76.6%  regime=chop×0.9  vol_src=portfolio scale=0.8965  rets=49
+  账户=99493.91 收益=-0.51 持仓1: 食品饮料ETF
+  live=-0.506% xs=+14.497% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt08_soft_oh38_xgn  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8965  rets=48
-  账户=99497.72 收益=-0.5 持仓0: 空仓
-  live=-0.502% xs=+14.104% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt08_soft_oh38_xgn  暴露= 76.6%  regime=chop×0.9  vol_src=portfolio scale=0.8965  rets=49
+  账户=99493.91 收益=-0.51 持仓1: 食品饮料ETF
+  live=-0.506% xs=+14.497% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt09_oh35  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=0.9072  rets=48
-  账户=99439.29 收益=-0.56 持仓0: 空仓
-  live=-0.561% xs=+14.046% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt09_oh35  暴露= 86.2%  regime=None×1.0  vol_src=portfolio scale=0.9072  rets=49
+  账户=99435.01 收益=-0.56 持仓1: 食品饮料ETF
+  live=-0.565% xs=+14.438% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt11  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=48
-  账户=99438.41 收益=-0.56 持仓0: 空仓
-  live=-0.562% xs=+14.045% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=49
+  账户=99433.69 收益=-0.57 持仓1: 食品饮料ETF
+  live=-0.566% xs=+14.437% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
 告警汇总: error=0 warn=0
-行情截至: 2026-12-09
+行情截至: 2026-12-10
 </pre></details><details><summary>影子摘要</summary><pre class='raw'>--------
 影子仓位 · /home/runner/work/etf-rotation/etf-rotation/output/shadow_states
 --------
-  c01_q10_vt08_soft_oh38               资产=  99497.72  live=  -0.50%  xs= +14.50%  全样本=   -0.5  持仓0: 空仓  rets=48
-    更新: 2026-12-09 22:41  上次调仓: 2026-12-08  live_from=2026-07-21  Lrets=48
-  c01_q10_vt08_soft_oh38_xgn           资产=  99497.72  live=  -0.50%  xs= +14.50%  全样本=   -0.5  持仓0: 空仓  rets=48
-    更新: 2026-12-09 22:41  上次调仓: 2026-12-08  live_from=2026-07-21  Lrets=48
-  c01_q10_vt09_oh35                    资产=  99439.29  live=  -0.56%  xs= +14.44%  全样本=  -0.56  持仓0: 空仓  rets=48
-    更新: 2026-12-09 22:41  上次调仓: 2026-12-08  live_from=2026-07-21  Lrets=48
-  c01_q10_vt11                         资产=  99438.41  live=  -0.56%  xs= +14.44%  全样本=  -0.56  持仓0: 空仓  rets=48
-    更新: 2026-12-09 22:41  上次调仓: 2026-12-08  live_from=2026-07-21  Lrets=48
-  行情截至: 2026-12-09
+  c01_q10_vt08_soft_oh38               资产=  99493.91  live=  -0.51%  xs= +13.99%  全样本=  -0.51  持仓1: 食品饮料ETF  rets=49
+    更新: 2026-12-11 00:31  上次调仓: 2026-12-11  live_from=2026-07-21  Lrets=49
+  c01_q10_vt08_soft_oh38_xgn           资产=  99493.91  live=  -0.51%  xs= +13.99%  全样本=  -0.51  持仓1: 食品饮料ETF  rets=49
+    更新: 2026-12-11 00:31  上次调仓: 2026-12-11  live_from=2026-07-21  Lrets=49
+  c01_q10_vt09_oh35                    资产=  99435.01  live=  -0.56%  xs= +13.93%  全样本=  -0.56  持仓1: 食品饮料ETF  rets=49
+    更新: 2026-12-11 00:31  上次调仓: 2026-12-11  live_from=2026-07-21  Lrets=49
+  c01_q10_vt11                         资产=  99433.69  live=  -0.57%  xs= +13.93%  全样本=  -0.57  持仓1: 食品饮料ETF  rets=49
+    更新: 2026-12-11 00:31  上次调仓: 2026-12-11  live_from=2026-07-21  Lrets=49
+  行情截至: 2026-12-10  DATA_LAG (nav/live 以 asof 为准)
 </pre></details><details><summary>研究状态</summary><pre class='raw'>======== 研究状态面板 ========
-时间: 2026-12-09T22:41:58
-交易日: True source=bench_calendar date=2026-12-09  行情截至=2026-12-09
-生产 state: True  latest: True  信号时间: 2026-12-09 22:41
+时间: 2026-12-11T00:32:02
+交易日: True source=cn_holidays_beyond_bench date=2026-12-11  行情截至=2026-12-10  DATA_LAG
+生产 state: True  latest: True  信号时间: 2026-12-11 00:31
+⚠ 行情滞后: wall/交易日 2026-12-11 &gt; 行情截至 2026-12-10 (nav/live 以行情日为准, 等数据更新后再判 xs)
 -------- 可判性首屏 --------
   level=READY  → ./etf pulse | ./etf digest
   days_to_ready=0  → ./etf pulse | ./etf progress
@@ -535,54 +538,54 @@ c01_q10_vt11  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets
   推荐: ./etf yield
 -------- 有效收益 (SIGNAL) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=-0.502%  xs=+14.497%  bench=-14.999%
-  from=2026-07-21  Lrets=48  持仓=空仓
-  行情截至: 2026-12-09
+  live=-0.506%  xs=+13.992%  bench=-14.498%
+  from=2026-07-21  Lrets=49  持仓=食品饮料ETF
+  行情截至: 2026-12-10  DATA_LAG
 -------- 行情取证 (asof) --------
-  行情截至=2026-12-08  lag=False  动作=🟢 买入 食品饮料ETF
-  live=-0.498 xs=14.104 Lrets=47 thin=False
+  行情截至=2026-12-09  lag=False  动作=🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%
+  live=-0.502 xs=14.497 Lrets=48 thin=False
   · 全文 → ./etf asof
 -------- 有效收益产物 (yield) --------
-  live=-0.498 xs=14.104 Lrets=47 thin=False asof=2026-12-08
+  live=-0.502 xs=14.497 Lrets=48 thin=False asof=2026-12-09
   · 全文 → ./etf yield
 -------- 三合一 (brief) --------
-  asof=2026-12-08 lag=False 动作=🟢 买入 食品饮料ETF
-  live=-0.498 xs=14.104 Lrets=47
+  asof=2026-12-09 lag=False 动作=🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%
+  live=-0.502 xs=14.497 Lrets=48
   · 全文 → ./etf brief
 -------- 行情状态 (data) --------
-  asof=2026-12-08 lag=False stale=False decision=ok
+  asof=2026-12-09 lag=False stale=False decision=ok
   · 全文 → ./etf data
 -------- 下一步 (next) --------
-  decision=ok asof=2026-12-08 lag=False
+  decision=ok asof=2026-12-09 lag=False
   推荐: ./etf
   · 全文 → ./etf next
 -------- 行情强刷 (pull) --------
-  before=2026-12-09→after=2026-12-09 advanced=False lag=False
+  before=2026-12-10→after=2026-12-10 advanced=False lag=True
   · 全文 → ./etf pull --bench-only
 -------- 一键闭环 (go) --------
-  decision=ok asof=2026-12-08 lag=False did_wait=False
+  decision=ok asof=2026-12-09 lag=False did_wait=False
   · 全文 → ./etf go --no-wait
 -------- 可判性 (ready) --------
-  level=READY asof=2026-12-08 Lrets=47 thin=False days_to_ready=0
+  level=READY asof=2026-12-09 Lrets=48 thin=False days_to_ready=0
   说明: 可用 live%/xs% 做真实有效收益结论
   · 全文 → ./etf ready
 -------- 摘要 (digest) --------
-  level=READY decision=ok live=-0.498 xs=14.104
+  level=READY decision=ok live=-0.502 xs=14.497
   推荐: ./etf yield
   · 全文 → ./etf digest
 -------- 收盘闭环 (eod) --------
   · 未生成 → ./etf eod --timeout 1800
 -------- 可判轨迹 (progress) --------
-  latest: 2026-12-08 level=READY Lrets=47 dtr=0 live=-0.498 xs=14.104 src=pull_noadv
+  latest: 2026-12-09 level=READY Lrets=48 dtr=0 live=-0.502 xs=14.497 src=pull_noadv
   ETA: 样本已够 (若无 DATA_LAG → READY)
-  Δ: Lrets 0→47 (+47)  level NOT_READY→READY
-  2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=ready
-  2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=digest
-  2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=pulse
-  2026-12-08 level=READY asof=2026-12-08 Lrets=47 dtr=0 live=-0.498 xs=14.104 lag=False src=pull_noadv
+  Δ: Lrets 0→48 (+48)  level NOT_READY→READY
+  2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=ready
+  2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=digest
+  2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=pulse
+  2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=pull_noadv
   · 全文 → ./etf pulse | ./etf progress | ./etf progress --json
 -------- 脉搏 (pulse) --------
-  level=READY dtr=0 live=-0.498 xs=14.104 asof=2026-12-08
+  level=READY dtr=0 live=-0.502 xs=14.497 asof=2026-12-09
   next_action=read_yield readable=True → ./etf do
   ETA: 样本已够, 若无 DATA_LAG 则应 READY
   推荐: ./etf yield
@@ -594,56 +597,59 @@ c01_q10_vt11  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets
   c01_q10_vt09_oh35: frozen=False research=True vt=0.09 top_n=1
   c01_q10_vt11: frozen=False research=True vt=0.11 top_n=1
 -------- 影子 --------
-  c01_q10_vt08_soft_oh38: rets=48 资产=99497.72 live=-0.50% xs=+14.50% 持仓=空仓 warmup=False Lrets=48
-  c01_q10_vt08_soft_oh38_xgn: rets=48 资产=99497.72 live=-0.50% xs=+14.50% 持仓=空仓 warmup=False Lrets=48
-  c01_q10_vt09_oh35: rets=48 资产=99439.29 live=-0.56% xs=+14.44% 持仓=空仓 warmup=False Lrets=48
-  c01_q10_vt11: rets=48 资产=99438.41 live=-0.56% xs=+14.44% 持仓=空仓 warmup=False Lrets=48
+  c01_q10_vt08_soft_oh38: rets=49 资产=99493.91 live=-0.51% xs=+13.99% 持仓=食品饮料ETF warmup=False Lrets=49
+  c01_q10_vt08_soft_oh38_xgn: rets=49 资产=99493.91 live=-0.51% xs=+13.99% 持仓=食品饮料ETF warmup=False Lrets=49
+  c01_q10_vt09_oh35: rets=49 资产=99435.01 live=-0.56% xs=+13.93% 持仓=食品饮料ETF warmup=False Lrets=49
+  c01_q10_vt11: rets=49 资产=99433.69 live=-0.57% xs=+13.93% 持仓=食品饮料ETF warmup=False Lrets=49
 -------- 监控告警 --------
   error=0 warn=0 ok=True
 -------- pipeline 上次 --------
-  stamp=20261208_194131 ok=True alerts=0/0 td=True asof=2026-12-08 lag=False
+  stamp=20261209_224136 ok=True alerts=0/0 td=True asof=2026-12-09 lag=False
 -------- healthcheck 上次 --------
   stamp=None ok=None secs=None
 -------- weekly 上次 --------
   stamp=None ok=None alert_fail=None
 -------- site --------
-  built=2026-12-08T19:42:09 alerts=0/0 today=True live=True compare=True
+  built=2026-12-09T22:42:04 alerts=0/0 today=True live=True compare=True
 -------- 主线对照 --------
   ======== 主线影子对照 ========
   信号默认: c01_q10_vt08_soft_oh38_xgn
-  c01_q10_vt08_soft_oh38           —      —   -0.50  +14.10      99498    ? T=SELL 食品饮料ETF L@2026-07-21
-  c01_q10_vt08_soft_oh38_xgn       —      —   -0.50  +14.10      99498    ? SIGNAL T=SELL 食品饮料ETF L@2026-07-21
-  c01_q10_vt09_oh35                —      —   -0.56  +14.05      99439    ? T=SELL 食品饮料ETF L@2026-07-21
-  c01_q10_vt11                     —      —   -0.56  +14.04      99438    ? T=SELL 食品饮料ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38           —      —   -0.51  +14.50      99494    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
+  c01_q10_vt08_soft_oh38_xgn       —      —   -0.51  +14.50      99494    ? SIGNAL CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
+  c01_q10_vt09_oh35                —      —   -0.56  +14.44      99435    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
+  c01_q10_vt11                     —      —   -0.57  +14.44      99434    ? CASH≠NAV H=食品饮料ETF T=BUY 食品饮料ETF L@2026-07-21
   ========
 -------- 主线 LIVE --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=-0.502%  xs=+14.497%  bench=-14.999%
-  from=2026-07-21  Lrets=48  持仓=空仓
+  live=-0.506%  xs=+13.992%  bench=-14.498%
+  from=2026-07-21  Lrets=49  持仓=食品饮料ETF
 -------- 影子摘要 --------
   影子仓位 · /home/runner/work/etf-rotation/etf-rotation/output/shadow_states
-  c01_q10_vt08_soft_oh38               资产=  99497.72  live=  -0.50%  xs= +14.10%  全样本=   -0.5  持仓0: 空仓  rets=48
-  c01_q10_vt08_soft_oh38_xgn           资产=  99497.72  live=  -0.50%  xs= +14.10%  全样本=   -0.5  持仓0: 空仓  rets=48
-  c01_q10_vt09_oh35                    资产=  99439.29  live=  -0.56%  xs= +14.05%  全样本=  -0.56  持仓0: 空仓  rets=48
-  c01_q10_vt11                         资产=  99438.41  live=  -0.56%  xs= +14.04%  全样本=  -0.56  持仓0: 空仓  rets=48
+  c01_q10_vt08_soft_oh38               资产=  99493.91  live=  -0.51%  xs= +14.50%  全样本=  -0.51  持仓1: 食品饮料ETF  rets=49
+  c01_q10_vt08_soft_oh38_xgn           资产=  99493.91  live=  -0.51%  xs= +14.50%  全样本=  -0.51  持仓1: 食品饮料ETF  rets=49
+  c01_q10_vt09_oh35                    资产=  99435.01  live=  -0.56%  xs= +14.44%  全样本=  -0.56  持仓1: 食品饮料ETF  rets=49
+  c01_q10_vt11                         资产=  99433.69  live=  -0.57%  xs= +14.44%  全样本=  -0.57  持仓1: 食品饮料ETF  rets=49
 -------- 今日速览 --------
-  时间: 2026-12-08T19:42:03
+  时间: 2026-12-09T22:41:58
   信号默认影子: c01_q10_vt08_soft_oh38_xgn
   ----------------------------
-  生产动作: 🟢 买入 食品饮料ETF
-  市场: 开  宽度=0.19230769230769232  配置=C01_效15d  信号时间: 2026-12-08 19:41  行情截至: 2026-12-08
+  生产动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%
+  市场: 关  宽度=0.19230769230769232  配置=C01_效15d  信号时间: 2026-12-09 22:41  行情截至: 2026-12-09
   原因:
-  · 空仓+趋势开 → 买入 食品饮料ETF
-  研究影子动作: BUY 食品饮料ETF @暴露77%
-  研究目标暴露: 76.7%
+  · 沪深300跌破MA20 → 清仓
+  研究影子动作: SELL (沪深300跌破MA20 → 清仓)
+  研究目标暴露: 0.0%
   -------- 有效收益 (SIGNAL) --------
   策略: c01_q10_vt08_soft_oh38_xgn
-  live=-0.498%  xs=+14.104%  bench=-14.602%
-  from=2026-07-21  Lrets=47  持仓=食品饮料ETF
-  行情截至: 2026-12-08
+  live=-0.502%  xs=+14.497%  bench=-14.999%
+  from=2026-07-21  Lrets=48  持仓=空仓
+  行情截至: 2026-12-09
   -------- 监控告警 --------
   error=0 warn=0 ok=True
 -------- 下一步 --------
+  · ⚠ DATA_LAG: 行情截至 2026-12-10 → ./etf next|wait-asof  (优先)
+  · 明细取证 → ./etf asof
+  · 等行情更新后再 refresh/判 xs (勿反复 refresh 空转)
   · 看信号: output/latest.txt · 面板: output/site/index.html
   · 今日速览 → ./etf today
   · 刷新面板 → ./etf preview

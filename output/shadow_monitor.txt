@@ -1,30 +1,26 @@
 ======== 影子只读监控 ========
-基准 SH510300: 4.069 MA20=4.075(-0.1%) 20日=-2.0% 趋势=关
+基准 SH510300: 4.093 MA20=4.074(+0.5%) 20日=-0.5% 趋势=开
 生产 STATE: /home/runner/work/etf-rotation/etf-rotation/output/模拟仓位.json (本脚本只读)
 --------
-c01_q10_vt08_soft_oh38  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8965  rets=48
-  账户=99497.72 收益=-0.5 持仓0: 空仓
-  live=-0.502% xs=+14.104% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt08_soft_oh38  暴露= 76.6%  regime=chop×0.9  vol_src=portfolio scale=0.8965  rets=49
+  账户=99493.91 收益=-0.51 持仓1: 食品饮料ETF
+  live=-0.506% xs=+14.497% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt08_soft_oh38_xgn  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8965  rets=48
-  账户=99497.72 收益=-0.5 持仓0: 空仓
-  live=-0.502% xs=+14.104% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt08_soft_oh38_xgn  暴露= 76.6%  regime=chop×0.9  vol_src=portfolio scale=0.8965  rets=49
+  账户=99493.91 收益=-0.51 持仓1: 食品饮料ETF
+  live=-0.506% xs=+14.497% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt09_oh35  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=0.9072  rets=48
-  账户=99439.29 收益=-0.56 持仓0: 空仓
-  live=-0.561% xs=+14.046% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt09_oh35  暴露= 86.2%  regime=None×1.0  vol_src=portfolio scale=0.9072  rets=49
+  账户=99435.01 收益=-0.56 持仓1: 食品饮料ETF
+  live=-0.565% xs=+14.438% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt11  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=48
-  账户=99438.41 收益=-0.56 持仓0: 空仓
-  live=-0.562% xs=+14.045% bench=-14.602% anchor=100000.0 from=2026-07-21 Lrets=47
+c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=49
+  账户=99433.69 收益=-0.57 持仓1: 食品饮料ETF
+  live=-0.566% xs=+14.437% bench=-14.999% anchor=100000.0 from=2026-07-21 Lrets=48
   注: vol_target 用组合已实现波动
-  注: 趋势关 → 目标暴露 0
 --------
 告警汇总: error=0 warn=0
-行情截至: 2026-12-09
+行情截至: 2026-12-10

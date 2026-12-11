@@ -1,216 +1,223 @@
 {
-  "time": "2026-12-09 22:41",
-  "market_asof": "2026-12-09",
+  "time": "2026-12-11 00:31",
+  "market_asof": "2026-12-10",
   "config": "C01_效15d",
   "frozen": true,
-  "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
+  "action": "🟢 买入 食品饮料ETF",
   "reasons": [
-    "沪深300跌破MA20 → 清仓"
+    "空仓+趋势开 → 买入 食品饮料ETF"
   ],
-  "market_ok": false,
-  "breadth": 0.19230769230769232,
-  "holding": null,
-  "total_value": 99250.31,
+  "market_ok": true,
+  "breadth": 0.2692307692307692,
+  "holding": {
+    "code": "SH515170",
+    "name": "食品饮料ETF",
+    "buy_price": 0.525,
+    "shares": 179500,
+    "buy_date": "2026-12-11",
+    "park": false
+  },
+  "total_value": 99245.6,
   "return_pct": -0.75,
-  "days_to_rebalance": 14,
+  "days_to_rebalance": 13,
   "top3": [
     {
       "code": "SH515170",
       "name": "食品饮料ETF",
-      "score": 2.278
+      "score": 2.731
     },
     {
       "code": "SH512690",
       "name": "酒ETF",
-      "score": 1.88
+      "score": 2.354
     },
     {
-      "code": "SH513050",
-      "name": "中概互联ETF",
-      "score": 1.214
+      "code": "SZ159996",
+      "name": "家电ETF",
+      "score": 1.035
     }
   ],
   "shadow": {
     "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
     "research": true,
-    "market_ok": false,
+    "market_ok": true,
     "picks": [
       {
         "code": "SH515170",
         "name": "食品饮料ETF",
-        "score": 2.278
+        "score": 2.731
       }
     ],
-    "action": "SELL (沪深300跌破MA20 → 清仓)",
+    "action": "BUY 食品饮料ETF @暴露77%",
     "mainline": [
       {
         "name": "c01_q10_vt08_soft_oh38_xgn",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
-        "market_ok": false,
+        "action": "BUY 食品饮料ETF @暴露77%",
+        "market_ok": true,
         "signal": true,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 99497.72,
-        "return_pct": -0.5,
+        "holdings": "食品饮料ETF",
+        "n_holdings": 1,
+        "total_value": 99493.91,
+        "return_pct": -0.51,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99497.72,
-          "return_pct": -0.502,
-          "n_nav": 49,
-          "n_rets": 48,
-          "sharpe": -0.243,
-          "n_trades": 6,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-09 22:41",
+          "nav": 99493.91,
+          "return_pct": -0.506,
+          "n_nav": 50,
+          "n_rets": 49,
+          "sharpe": -0.242,
+          "n_trades": 7,
+          "n_holdings": 1,
+          "holdings": "食品饮料ETF",
+          "asof": "2026-12-11 00:31",
           "from_warmup": false
         },
-        "live_return_pct": -0.502,
+        "live_return_pct": -0.506,
         "executed": {
-          "side": "卖出",
+          "side": "买入",
           "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
+          "pnl": null,
+          "reason": "信号买入"
         },
-        "live_excess_pct": 14.497,
-        "bench_return_pct": -14.999,
-        "days_live": 48,
+        "live_excess_pct": 13.9916,
+        "bench_return_pct": -14.4976,
+        "days_live": 49,
         "thin_live": false
       },
       {
         "name": "c01_q10_vt08_soft_oh38",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
-        "market_ok": false,
+        "action": "BUY 食品饮料ETF @暴露77%",
+        "market_ok": true,
         "signal": false,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 99497.72,
-        "return_pct": -0.5,
+        "holdings": "食品饮料ETF",
+        "n_holdings": 1,
+        "total_value": 99493.91,
+        "return_pct": -0.51,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99497.72,
-          "return_pct": -0.502,
-          "n_nav": 49,
-          "n_rets": 48,
-          "sharpe": -0.243,
-          "n_trades": 6,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-09 22:41",
+          "nav": 99493.91,
+          "return_pct": -0.506,
+          "n_nav": 50,
+          "n_rets": 49,
+          "sharpe": -0.242,
+          "n_trades": 7,
+          "n_holdings": 1,
+          "holdings": "食品饮料ETF",
+          "asof": "2026-12-11 00:31",
           "from_warmup": false
         },
-        "live_return_pct": -0.502,
+        "live_return_pct": -0.506,
         "executed": {
-          "side": "卖出",
+          "side": "买入",
           "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
+          "pnl": null,
+          "reason": "信号买入"
         },
-        "live_excess_pct": 14.497,
-        "bench_return_pct": -14.999,
-        "days_live": 48,
+        "live_excess_pct": 13.9916,
+        "bench_return_pct": -14.4976,
+        "days_live": 49,
         "thin_live": false
       },
       {
         "name": "c01_q10_vt09_oh35",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
-        "market_ok": false,
+        "action": "BUY 食品饮料ETF @暴露86%",
+        "market_ok": true,
         "signal": false,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 99439.29,
+        "holdings": "食品饮料ETF",
+        "n_holdings": 1,
+        "total_value": 99435.01,
         "return_pct": -0.56,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99439.29,
-          "return_pct": -0.561,
-          "n_nav": 49,
-          "n_rets": 48,
+          "nav": 99435.01,
+          "return_pct": -0.565,
+          "n_nav": 50,
+          "n_rets": 49,
           "sharpe": -0.239,
-          "n_trades": 6,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-09 22:41",
+          "n_trades": 7,
+          "n_holdings": 1,
+          "holdings": "食品饮料ETF",
+          "asof": "2026-12-11 00:31",
           "from_warmup": false
         },
-        "live_return_pct": -0.561,
+        "live_return_pct": -0.565,
         "executed": {
-          "side": "卖出",
+          "side": "买入",
           "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
+          "pnl": null,
+          "reason": "信号买入"
         },
-        "live_excess_pct": 14.438,
-        "bench_return_pct": -14.999,
-        "days_live": 48,
+        "live_excess_pct": 13.9326,
+        "bench_return_pct": -14.4976,
+        "days_live": 49,
         "thin_live": false
       },
       {
         "name": "c01_q10_vt11",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
-        "market_ok": false,
+        "action": "BUY 食品饮料ETF @暴露95%",
+        "market_ok": true,
         "signal": false,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 99438.41,
-        "return_pct": -0.56,
+        "holdings": "食品饮料ETF",
+        "n_holdings": 1,
+        "total_value": 99433.69,
+        "return_pct": -0.57,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99438.41,
-          "return_pct": -0.562,
-          "n_nav": 49,
-          "n_rets": 48,
+          "nav": 99433.69,
+          "return_pct": -0.566,
+          "n_nav": 50,
+          "n_rets": 49,
           "sharpe": -0.24,
-          "n_trades": 6,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-09 22:41",
+          "n_trades": 7,
+          "n_holdings": 1,
+          "holdings": "食品饮料ETF",
+          "asof": "2026-12-11 00:31",
           "from_warmup": false
         },
-        "live_return_pct": -0.562,
+        "live_return_pct": -0.566,
         "executed": {
-          "side": "卖出",
+          "side": "买入",
           "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
+          "pnl": null,
+          "reason": "信号买入"
         },
-        "live_excess_pct": 14.437,
-        "bench_return_pct": -14.999,
-        "days_live": 48,
+        "live_excess_pct": 13.9316,
+        "bench_return_pct": -14.4976,
+        "days_live": 49,
         "thin_live": false
       }
     ],
     "decision": {
-      "action": "SELL",
-      "target": null,
-      "name": "",
-      "target_exposure": 0.0,
+      "action": "BUY",
+      "target": "SH515170",
+      "name": "食品饮料ETF",
+      "target_exposure": 0.7665,
       "reasons": [
-        "沪深300跌破MA20 → 清仓"
+        "空仓+趋势开 → 买入 食品饮料ETF"
       ],
       "exposure": {
-        "target_exposure": 0.0,
+        "target_exposure": 0.7665,
         "parts": {
           "position_pct": 0.95,
           "inv_vol_scale": 1.0,
           "inv_vol_src": "portfolio",
           "vol20": 0.005621,
-          "regime": "bear",
-          "regime_mult": 0.0,
+          "regime": "chop",
+          "regime_mult": 0.9,
           "regime_info": {
-            "market_ok": false,
-            "ma20": 4.0749,
-            "ma60": 4.242633,
+            "market_ok": true,
+            "ma20": 4.07385,
+            "ma60": 4.233567,
             "ma_up": false,
-            "vol20": 0.013562
+            "vol20": 0.013513
           },
           "vol_target": 0.08,
           "vol_ann": 0.0892,
@@ -218,86 +225,96 @@
           "vol_src": "portfolio"
         },
         "notes": [
-          "vol_target 用组合已实现波动",
-          "趋势关 → 目标暴露 0"
+          "vol_target 用组合已实现波动"
         ]
       }
     },
     "state_path": "/home/runner/work/etf-rotation/etf-rotation/output/shadow_states/c01_q10_vt08_soft_oh38_xgn.json",
     "state": {
-      "holding": null,
-      "holdings": [],
-      "holdings_str": "空仓",
-      "n_holdings": 0,
-      "cash": 99497.72,
-      "total_value": 99497.72,
-      "return_pct": -0.5,
-      "n_port_rets": 48,
+      "holding": {
+        "code": "SH515170",
+        "name": "食品饮料ETF",
+        "buy_price": 0.525,
+        "shares": 145200,
+        "buy_date": "2026-12-11",
+        "park": false
+      },
+      "holdings": [
+        {
+          "code": "SH515170",
+          "name": "食品饮料ETF",
+          "buy_price": 0.525,
+          "shares": 145200,
+          "buy_date": "2026-12-11",
+          "park": false
+        }
+      ],
+      "holdings_str": "食品饮料ETF",
+      "n_holdings": 1,
+      "cash": 23263.91,
+      "total_value": 99493.91,
+      "return_pct": -0.51,
+      "n_port_rets": 49,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
-        "nav": 99497.72,
-        "return_pct": -0.502,
-        "n_nav": 49,
-        "n_rets": 48,
-        "sharpe": -0.243,
-        "n_trades": 6,
-        "n_holdings": 0,
-        "holdings": "空仓",
-        "asof": "2026-12-09",
+        "nav": 99493.91,
+        "return_pct": -0.506,
+        "n_nav": 50,
+        "n_rets": 49,
+        "sharpe": -0.242,
+        "n_trades": 7,
+        "n_holdings": 1,
+        "holdings": "食品饮料ETF",
+        "asof": "2026-12-10",
         "from_warmup": false
       },
       "executed": {
-        "side": "卖出",
+        "side": "买入",
         "name": "食品饮料ETF",
-        "pnl": 0.0,
-        "reason": "趋势空仓"
+        "pnl": null,
+        "reason": "信号买入"
       }
     }
   },
   "checks": [
     {
       "name": "大盘>MA20",
-      "ok": false,
+      "ok": true,
       "detail": "趋势过滤"
     },
     {
       "name": "调仓窗口",
       "ok": false,
-      "detail": "距上次1日 / 需≥15日"
+      "detail": "距上次2日 / 需≥15日"
     },
     {
-      "name": "最小持仓",
-      "ok": false,
-      "detail": "已持1/5日"
-    },
-    {
-      "name": "未触止损",
+      "name": "空仓可买",
       "ok": true,
-      "detail": "浮盈亏+0.0% / 线-8%"
+      "detail": "当前无持仓"
     },
     {
       "name": "有合格标的",
       "ok": true,
-      "detail": "食品饮料ETF 得分+2.28"
+      "detail": "食品饮料ETF 得分+2.73"
     },
     {
       "name": "目标暴露",
       "ok": true,
-      "detail": "0.0%"
+      "detail": "95.0%"
     }
   ],
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.502,
-    "bench_return_pct": -14.999,
-    "live_excess_pct": 14.497,
-    "days_live": 48,
+    "live_return_pct": -0.506,
+    "bench_return_pct": -14.4976,
+    "live_excess_pct": 13.9916,
+    "days_live": 49,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "空仓",
-    "total_value": 99497.72,
-    "market_asof": "2026-12-09",
-    "data_lag": false
+    "holdings": "食品饮料ETF",
+    "total_value": 99493.91,
+    "market_asof": "2026-12-10",
+    "data_lag": true
   }
 }

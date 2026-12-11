@@ -1,6 +1,13 @@
 {
-  "cash": 99497.72,
-  "holding": null,
+  "cash": 23263.91,
+  "holding": {
+    "code": "SH515170",
+    "name": "食品饮料ETF",
+    "buy_price": 0.525,
+    "shares": 145200,
+    "buy_date": "2026-12-11",
+    "park": false
+  },
   "trades": [
     {
       "date": "2026-08-07",
@@ -58,20 +65,38 @@
       "shares": 148400,
       "pnl_pct": 0.0,
       "reason": "趋势空仓"
+    },
+    {
+      "date": "2026-12-11",
+      "action": "BUY",
+      "code": "SH515170",
+      "name": "食品饮料ETF",
+      "price": 0.525,
+      "shares": 145200,
+      "reason": "信号买入"
     }
   ],
   "total_trades": 3,
   "wins": 1,
   "losses": 2,
   "total_pnl": -490.43,
-  "total_value": 99497.72,
-  "return_pct": -0.5,
-  "last_rebalance": "2026-12-08",
+  "total_value": 99493.91,
+  "return_pct": -0.51,
+  "last_rebalance": "2026-12-11",
   "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
-  "last_update": "2026-12-09 22:41",
-  "holdings": [],
-  "days_to_rebalance": 9,
-  "market_ok": false,
+  "last_update": "2026-12-11 00:31",
+  "holdings": [
+    {
+      "code": "SH515170",
+      "name": "食品饮料ETF",
+      "buy_price": 0.525,
+      "shares": 145200,
+      "buy_date": "2026-12-11",
+      "park": false
+    }
+  ],
+  "days_to_rebalance": 10,
+  "market_ok": true,
   "nav_history": [
     {
       "date": "2026-07-21",
@@ -268,6 +293,10 @@
     {
       "date": "2026-12-09",
       "nav": 99497.72
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 99493.91
     }
   ],
   "port_rets": [
@@ -318,22 +347,23 @@
     0.0024030189348303033,
     0.0,
     -3.8289402357727376e-05,
-    -3.8290868492163455e-05
+    -3.8290868492163455e-05,
+    -3.8292334738954104e-05
   ],
   "live_start_date": "2026-07-21",
   "live_anchor_nav": 100000.0,
   "live": {
     "anchor_nav": 100000.0,
     "start_date": "2026-07-21",
-    "nav": 99497.72,
-    "return_pct": -0.502,
-    "n_nav": 49,
-    "n_rets": 48,
-    "sharpe": -0.243,
-    "n_trades": 6,
-    "n_holdings": 0,
-    "holdings": "空仓",
-    "asof": "2026-12-09 22:41",
+    "nav": 99493.91,
+    "return_pct": -0.506,
+    "n_nav": 50,
+    "n_rets": 49,
+    "sharpe": -0.242,
+    "n_trades": 7,
+    "n_holdings": 1,
+    "holdings": "食品饮料ETF",
+    "asof": "2026-12-11 00:31",
     "from_warmup": false
   }
 }

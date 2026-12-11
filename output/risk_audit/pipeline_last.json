@@ -1,5 +1,5 @@
 {
-  "stamp": "20261209_224136",
+  "stamp": "20261211_003139",
   "steps_requested": [
     "pull",
     "signal",
@@ -48,9 +48,9 @@
   "shadow": "c01_q10_vt08_soft_oh38_xgn",
   "dry_run": false,
   "trading_day": true,
-  "trading_day_note": "source=bench_calendar date=2026-12-09 bench_n=120 closed=False makeup=False asof=2026-12-09 lag=False",
-  "data_asof": "2026-12-09",
-  "data_lag": false,
+  "trading_day_note": "source=cn_holidays_beyond_bench date=2026-12-11 bench_n=120 closed=False makeup=False asof=2026-12-10 lag=True",
+  "data_asof": "2026-12-10",
+  "data_lag": true,
   "ok": true,
   "alert_error_n": 0,
   "alert_warn_n": 0,
@@ -68,7 +68,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.53
+      "seconds": 1.91
     },
     {
       "step": "signal",
@@ -88,7 +88,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 16.82
+      "seconds": 14.54
     },
     {
       "step": "monitor",
@@ -107,7 +107,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.05
+      "seconds": 0.04
     },
     {
       "step": "summary",
@@ -123,7 +123,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.05
+      "seconds": 0.03
     },
     {
       "step": "compare",
@@ -137,7 +137,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.03
+      "seconds": 0.02
     },
     {
       "step": "live",
@@ -154,7 +154,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.44
+      "seconds": 1.35
     },
     {
       "step": "status",
@@ -168,7 +168,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.05
+      "seconds": 0.04
     },
     {
       "step": "today",
@@ -179,7 +179,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "asof",
@@ -190,7 +190,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "yield",
@@ -201,7 +201,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "brief",
@@ -212,7 +212,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "data",
@@ -223,7 +223,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "next",
@@ -235,7 +235,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.05
     },
     {
       "step": "go",
@@ -246,9 +246,11 @@
         "--no-wait",
         "--no-pull"
       ],
-      "exit": 0,
+      "exit": 3,
       "ok": true,
-      "seconds": 0.61
+      "seconds": 0.4,
+      "decision_exit": 3,
+      "note": "go decision code ignored for pipeline ok"
     },
     {
       "step": "ready",
@@ -257,9 +259,11 @@
         "/home/runner/work/etf-rotation/etf-rotation/scripts/etf.py",
         "ready"
       ],
-      "exit": 0,
+      "exit": 3,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06,
+      "decision_exit": 3,
+      "note": "ready level code ignored for pipeline ok"
     },
     {
       "step": "digest",
@@ -269,9 +273,11 @@
         "digest",
         "--no-refresh"
       ],
-      "exit": 0,
+      "exit": 3,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06,
+      "decision_exit": 3,
+      "note": "digest level code ignored for pipeline ok"
     },
     {
       "step": "progress",
@@ -283,7 +289,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.05
     },
     {
       "step": "pulse",
@@ -294,17 +300,19 @@
         "--no-refresh",
         "--quiet"
       ],
-      "exit": 0,
+      "exit": 3,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.05,
+      "decision_exit": 3,
+      "note": "pulse level code ignored for pipeline ok"
     },
     {
       "step": "ledger",
       "ok": true,
       "exit": 0,
-      "date": "2026-12-09",
-      "readable_yield": true,
-      "level": "READY",
+      "date": "2026-12-10",
+      "readable_yield": false,
+      "level": "WAIT_DATA",
       "seconds": 0
     },
     {
@@ -333,7 +341,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 3.87
+      "seconds": 3.64
     },
     {
       "step": "pages",
@@ -345,145 +353,145 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.46
+      "seconds": 0.05
     }
   ],
   "latest_txt": "/home/runner/work/etf-rotation/etf-rotation/output/latest.txt",
   "latest_json": "/home/runner/work/etf-rotation/etf-rotation/output/latest.json",
-  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261209_224136.log",
+  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261211_003139.log",
   "pages_out": "output/site",
   "yield": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.502,
-    "live_excess_pct": 14.497,
-    "bench_return_pct": -14.999,
-    "days_live": 48,
+    "live_return_pct": -0.506,
+    "live_excess_pct": 13.9916,
+    "bench_return_pct": -14.4976,
+    "days_live": 49,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "空仓",
-    "market_asof": "2026-12-09",
-    "data_lag": false
+    "holdings": "食品饮料ETF",
+    "market_asof": "2026-12-10",
+    "data_lag": true
   },
   "brief": {
-    "stamp": "2026-12-09T22:41:59",
-    "market_asof": "2026-12-09",
-    "data_lag": false,
-    "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
-    "market_ok": false,
-    "live_return_pct": -0.502,
-    "live_excess_pct": 14.497,
-    "days_live": 48,
+    "stamp": "2026-12-11T00:32:03",
+    "market_asof": "2026-12-10",
+    "data_lag": true,
+    "action": "🟢 买入 食品饮料ETF",
+    "market_ok": true,
+    "live_return_pct": -0.506,
+    "live_excess_pct": 13.9916,
+    "days_live": 49,
     "thin_live": false,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/brief.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/brief.json"
   },
   "data_status": {
-    "market_asof": "2026-12-09",
-    "data_lag": false,
+    "market_asof": "2026-12-10",
+    "data_lag": true,
     "latest_stale": false,
-    "decision": "ok",
-    "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
+    "decision": "wait_data",
+    "action": "🟢 买入 食品饮料ETF",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/data_status.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/data_status.json"
   },
   "next": {
-    "decision": "ok",
-    "market_asof": "2026-12-09",
-    "data_lag": false,
+    "decision": "wait_data",
+    "market_asof": "2026-12-10",
+    "data_lag": true,
     "latest_stale": false,
-    "recommend": "./etf",
-    "why": "数据齐: 裸 ./etf=pulse 看可判后读 yield",
+    "recommend": "./etf wait --timeout 600",
+    "why": "DATA_LAG: 等 asof; 巡检 ./etf pulse --quiet",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/next.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/next.json"
   },
   "pull": {
-    "stamp": "2026-12-09T22:41:40",
+    "stamp": "2026-12-11T00:31:46",
     "before": {
-      "data_asof": "2026-12-09",
-      "data_lag": false
+      "data_asof": "2026-12-10",
+      "data_lag": true
     },
     "after": {
-      "data_asof": "2026-12-09",
-      "data_lag": false
+      "data_asof": "2026-12-10",
+      "data_lag": true
     },
     "advanced": false,
     "cleared_lag": false,
     "ok_n": 1,
     "fail_n": 0,
-    "bench_last": "2026-12-09",
+    "bench_last": "2026-12-10",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/pull.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pull.json"
   },
   "go": {
-    "stamp": "2026-12-09T22:41:59",
-    "decision": "ok",
-    "market_asof": "2026-12-09",
-    "data_lag": false,
+    "stamp": "2026-12-11T00:32:03",
+    "decision": "wait_data",
+    "market_asof": "2026-12-10",
+    "data_lag": true,
     "did_wait": false,
     "wait_code": 0,
-    "recommend": "./etf",
+    "recommend": "./etf wait --timeout 600",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/go.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/go.json"
   },
   "ready": {
-    "level": "READY",
-    "ready": true,
-    "market_asof": "2026-12-09",
-    "data_lag": false,
-    "days_live": 48,
+    "level": "WAIT_DATA",
+    "ready": false,
+    "market_asof": "2026-12-10",
+    "data_lag": true,
+    "days_live": 49,
     "thin_live": false,
-    "live_return_pct": -0.502,
-    "live_excess_pct": 14.497,
-    "note": "可用 live%/xs% 做真实有效收益结论",
+    "live_return_pct": -0.506,
+    "live_excess_pct": 13.9916,
+    "note": "行情滞后; 收益字段可能仅锚日 → ./etf wait-asof",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/ready.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/ready.json"
   },
   "digest": {
-    "level": "READY",
-    "market_asof": "2026-12-09",
-    "data_lag": false,
-    "decision": "ok",
-    "live_return_pct": -0.502,
-    "live_excess_pct": 14.497,
-    "days_live": 48,
-    "recommend": "./etf yield",
+    "level": "WAIT_DATA",
+    "market_asof": "2026-12-10",
+    "data_lag": true,
+    "decision": "wait_data",
+    "live_return_pct": -0.506,
+    "live_excess_pct": 13.9916,
+    "days_live": 49,
+    "recommend": "./etf wait --timeout 600",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/digest.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/digest.json"
   },
   "progress": {
-    "date": "2026-12-09",
-    "level": "READY",
-    "market_asof": "2026-12-09",
-    "days_live": 48,
+    "date": "2026-12-10",
+    "level": "WAIT_DATA",
+    "market_asof": "2026-12-10",
+    "days_live": 49,
     "days_to_ready": 0,
-    "live_return_pct": -0.502,
-    "live_excess_pct": 14.497,
-    "data_lag": false,
+    "live_return_pct": -0.506,
+    "live_excess_pct": 13.9916,
+    "data_lag": true,
     "source": "pulse",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/progress.txt",
     "path_jsonl": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/progress.jsonl"
   },
   "pulse": {
-    "level": "READY",
-    "market_asof": "2026-12-09",
-    "days_live": 48,
+    "level": "WAIT_DATA",
+    "market_asof": "2026-12-10",
+    "days_live": 49,
     "days_to_ready": 0,
     "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-    "decision": "ok",
-    "next_action": "read_yield",
-    "why": "可判: 以 live%+xs% 为真实有效收益",
-    "recommend": "./etf yield",
-    "exit_code": 0,
-    "readable_yield": true,
-    "live_return_pct": -0.502,
-    "live_excess_pct": 14.497,
+    "decision": "wait_data",
+    "next_action": "wait_asof",
+    "why": "DATA_LAG/样本不足: 等 asof 推进后再判 live%/xs%",
+    "recommend": "./etf wait --timeout 600",
+    "exit_code": 3,
+    "readable_yield": false,
+    "live_return_pct": -0.506,
+    "live_excess_pct": 13.9916,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/pulse.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pulse.json"
   },
-  "ready_level": "READY",
+  "ready_level": "WAIT_DATA",
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "next_action": "read_yield",
-  "readable_yield": true,
-  "pulse_exit": 0
+  "next_action": "wait_asof",
+  "readable_yield": false,
+  "pulse_exit": 3
 }
