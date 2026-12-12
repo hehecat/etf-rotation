@@ -1,7 +1,7 @@
 ======== BRIEF 速览 ========
-时间: 2026-12-11T00:32:07
+时间: 2026-12-12T00:43:44
 行情截至: 2026-12-10  DATA_LAG
 动作: 🟢 买入 食品饮料ETF  市场: 开
-live=-0.506 xs=13.9916 Lrets=49 thin=False
+live=-0.506 xs=14.5347 Lrets=49 thin=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========

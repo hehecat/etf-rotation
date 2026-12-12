@@ -1,11 +1,11 @@
 {
-  "stamp": "2026-12-11T00:32:03",
-  "decision": "wait_data",
+  "stamp": "2026-12-12T00:43:43",
+  "decision": "refresh",
   "data_lag": true,
   "market_asof": "2026-12-10",
   "wait_code": 0,
   "did_wait": false,
-  "recommend": "./etf wait --timeout 600",
+  "recommend": "./etf refresh",
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "WAIT_DATA"

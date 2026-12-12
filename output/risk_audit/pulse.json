@@ -1,22 +1,22 @@
 {
-  "stamp": "2026-12-11T00:32:03",
+  "stamp": "2026-12-12T00:43:44",
   "level": "WAIT_DATA",
   "market_asof": "2026-12-10",
   "data_lag": true,
-  "decision": "wait_data",
-  "next_action": "wait_asof",
-  "why": "DATA_LAG/样本不足: 等 asof 推进后再判 live%/xs%",
+  "decision": "refresh",
+  "next_action": "refresh",
+  "why": "latest 过旧, 先刷信号",
   "live_return_pct": -0.506,
-  "live_excess_pct": 13.9916,
+  "live_excess_pct": 14.5347,
   "days_live": 49,
   "thin_live": false,
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "recommend": "./etf wait --timeout 600",
+  "recommend": "./etf refresh",
   "exit_code": 3,
   "readable_yield": false,
   "progress_latest": {
-    "stamp": "2026-12-11T00:32:03",
+    "stamp": "2026-12-12T00:43:44",
     "date": "2026-12-10",
     "level": "WAIT_DATA",
     "market_asof": "2026-12-10",
@@ -25,10 +25,10 @@
     "days_to_ready": 0,
     "thin_live": false,
     "live_return_pct": -0.506,
-    "live_excess_pct": 13.9916,
-    "decision": "wait_data",
+    "live_excess_pct": 14.5347,
+    "decision": "refresh",
     "action": "🟢 买入 食品饮料ETF",
     "source": "digest"
   },
-  "text": "======== PULSE 脉搏 ========\nlevel: WAIT_DATA\nasof: 2026-12-10 lag=True\nlive=-0.506 xs=13.9916 Lrets=49 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\ndecision: wait_data\nnext_action: wait_asof\nwhy: DATA_LAG/样本不足: 等 asof 推进后再判 live%/xs%\n推荐: ./etf wait --timeout 600\nexit_code: 3\nreadable_yield: False\n========\n"
+  "text": "======== PULSE 脉搏 ========\nlevel: WAIT_DATA\nasof: 2026-12-10 lag=True\nlive=-0.506 xs=14.5347 Lrets=49 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\ndecision: refresh\nnext_action: refresh\nwhy: latest 过旧, 先刷信号\n推荐: ./etf refresh\nexit_code: 3\nreadable_yield: False\n========\n"
 }

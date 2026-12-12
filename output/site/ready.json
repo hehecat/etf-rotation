@@ -1,5 +1,5 @@
 {
-  "stamp": "2026-12-11T00:32:03",
+  "stamp": "2026-12-12T00:43:44",
   "level": "WAIT_DATA",
   "note": "行情滞后; 收益字段可能仅锚日 → ./etf wait-asof",
   "market_asof": "2026-12-10",
@@ -7,11 +7,11 @@
   "days_live": 49,
   "thin_live": false,
   "live_return_pct": -0.506,
-  "live_excess_pct": 13.9916,
+  "live_excess_pct": 14.5347,
   "action": "🟢 买入 食品饮料ETF",
   "market_ok": true,
   "holdings": "食品饮料ETF",
-  "decision": "wait_data",
+  "decision": "refresh",
   "blockers": [
     "DATA_LAG: 行情未到 wall 日, xs 勿解读"
   ],

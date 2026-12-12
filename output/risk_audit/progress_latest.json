@@ -1,5 +1,5 @@
 {
-  "stamp": "2026-12-11T00:32:08",
+  "stamp": "2026-12-12T00:43:46",
   "date": "2026-12-10",
   "level": "WAIT_DATA",
   "market_asof": "2026-12-10",
@@ -8,8 +8,8 @@
   "days_to_ready": 0,
   "thin_live": false,
   "live_return_pct": -0.506,
-  "live_excess_pct": 13.9916,
-  "decision": "wait_data",
+  "live_excess_pct": 14.5347,
+  "decision": "refresh",
   "action": "🟢 买入 食品饮料ETF",
   "source": "pull_noadv"
 }

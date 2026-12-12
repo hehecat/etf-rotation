@@ -6,9 +6,9 @@
 2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=digest
 2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=pulse
 2026-12-09 level=READY asof=2026-12-09 Lrets=48 dtr=0 live=-0.502 xs=14.497 lag=False src=pull_noadv
-2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=go
-2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=ready
-2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=digest
-2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=pulse
-2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=13.9916 lag=True src=pull_noadv
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=14.5347 lag=True src=go
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=14.5347 lag=True src=ready
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=14.5347 lag=True src=digest
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=14.5347 lag=True src=pulse
+2026-12-10 level=WAIT_DATA asof=2026-12-10 Lrets=49 dtr=0 live=-0.506 xs=14.5347 lag=True src=pull_noadv
 ========

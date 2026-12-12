@@ -4,22 +4,22 @@
   "date": "2026-12-10",
   "market_asof": "2026-12-10",
   "data_lag": true,
-  "latest_stale": false,
+  "latest_stale": true,
   "trading_day": {
-    "date": "2026-12-11",
-    "is_trading_day": true,
-    "data_asof": "2026-12-10",
+    "date": "2026-12-12",
+    "is_trading_day": false,
+    "data_asof": "2026-12-11",
     "data_lag": true
   },
   "level": "WAIT_DATA",
-  "decision": "wait_data",
-  "next_action": "wait_asof",
+  "decision": "refresh",
+  "next_action": "refresh",
   "readable_yield": false,
   "days_live": 49,
   "days_to_ready": 0,
   "thin_live": false,
   "live_return_pct": -0.506,
-  "live_excess_pct": 13.9916,
+  "live_excess_pct": 14.5347,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "prod": {
     "config": "C01_效15d",
@@ -33,7 +33,7 @@
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.506,
-    "live_excess_pct": 13.9916,
+    "live_excess_pct": 14.5347,
     "days_live": 49,
     "thin_live": false,
     "holdings": "食品饮料ETF",
@@ -43,7 +43,7 @@
     {
       "name": "c01_q10_vt08_soft_oh38",
       "live_return_pct": -0.506,
-      "live_excess_pct": 13.9916,
+      "live_excess_pct": 14.5347,
       "days_live": 49,
       "thin_live": false,
       "holdings": "食品饮料ETF",
@@ -53,7 +53,7 @@
     {
       "name": "c01_q10_vt08_soft_oh38_xgn",
       "live_return_pct": -0.506,
-      "live_excess_pct": 13.9916,
+      "live_excess_pct": 14.5347,
       "days_live": 49,
       "thin_live": false,
       "holdings": "食品饮料ETF",
@@ -63,7 +63,7 @@
     {
       "name": "c01_q10_vt09_oh35",
       "live_return_pct": -0.565,
-      "live_excess_pct": 13.9326,
+      "live_excess_pct": 14.4757,
       "days_live": 49,
       "thin_live": false,
       "holdings": "食品饮料ETF",
@@ -73,7 +73,7 @@
     {
       "name": "c01_q10_vt11",
       "live_return_pct": -0.566,
-      "live_excess_pct": 13.9316,
+      "live_excess_pct": 14.4747,
       "days_live": 49,
       "thin_live": false,
       "holdings": "食品饮料ETF",
@@ -86,6 +86,6 @@
     "warn_n": 0
   },
   "pipeline_ok": true,
-  "pipeline_stamp": "20261209_224136",
-  "stamp": "2026-12-11T00:32:03"
+  "pipeline_stamp": "20261211_003139",
+  "stamp": "2026-12-12T00:43:44"
 }

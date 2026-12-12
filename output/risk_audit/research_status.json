@@ -1,13 +1,13 @@
 {
-  "stamp": "2026-12-11T00:32:02",
+  "stamp": "2026-12-12T00:43:43",
   "trading_day": {
-    "date": "2026-12-11",
-    "is_trading_day": true,
+    "date": "2026-12-12",
+    "is_trading_day": false,
     "source": "cn_holidays_beyond_bench",
     "bench_n": 120,
-    "bench_first": "2026-06-17",
-    "bench_last": "2026-12-10",
-    "data_asof": "2026-12-10",
+    "bench_first": "2026-06-18",
+    "bench_last": "2026-12-11",
+    "data_asof": "2026-12-11",
     "data_lag": true,
     "in_closed_table": false,
     "in_makeup_table": false
@@ -19,8 +19,8 @@
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.506,
-    "bench_return_pct": -14.4976,
-    "live_excess_pct": 13.9916,
+    "bench_return_pct": -15.0407,
+    "live_excess_pct": 14.5347,
     "days_live": 49,
     "thin_live": false,
     "live_start": "2026-07-21",
@@ -80,8 +80,8 @@
       "live_return_pct": -0.506,
       "live_start": "2026-07-21",
       "live_anchor": 100000.0,
-      "bench_return_pct": -14.4976,
-      "live_excess_pct": 13.9916,
+      "bench_return_pct": -15.0407,
+      "live_excess_pct": 14.5347,
       "days_live": 49,
       "thin_live": false
     },
@@ -98,8 +98,8 @@
       "live_return_pct": -0.506,
       "live_start": "2026-07-21",
       "live_anchor": 100000.0,
-      "bench_return_pct": -14.4976,
-      "live_excess_pct": 13.9916,
+      "bench_return_pct": -15.0407,
+      "live_excess_pct": 14.5347,
       "days_live": 49,
       "thin_live": false
     },
@@ -116,8 +116,8 @@
       "live_return_pct": -0.565,
       "live_start": "2026-07-21",
       "live_anchor": 100000.0,
-      "bench_return_pct": -14.4976,
-      "live_excess_pct": 13.9326,
+      "bench_return_pct": -15.0407,
+      "live_excess_pct": 14.4757,
       "days_live": 49,
       "thin_live": false
     },
@@ -134,8 +134,8 @@
       "live_return_pct": -0.566,
       "live_start": "2026-07-21",
       "live_anchor": 100000.0,
-      "bench_return_pct": -14.4976,
-      "live_excess_pct": 13.9316,
+      "bench_return_pct": -15.0407,
+      "live_excess_pct": 14.4747,
       "days_live": 49,
       "thin_live": false
     }
@@ -146,13 +146,13 @@
     "ok": true
   },
   "pipeline_last": {
-    "stamp": "20261209_224136",
+    "stamp": "20261211_003139",
     "ok": true,
     "alert_error_n": 0,
     "alert_warn_n": 0,
     "trading_day": true,
-    "data_asof": "2026-12-09",
-    "data_lag": false
+    "data_asof": "2026-12-10",
+    "data_lag": true
   },
   "healthcheck_last": {
     "stamp": null,
@@ -165,7 +165,7 @@
     "alert_fail": null
   },
   "site": {
-    "built_at": "2026-12-09T22:42:04",
+    "built_at": "2026-12-11T00:32:07",
     "has_latest": true,
     "has_monitor": true,
     "has_summary": true,
@@ -185,18 +185,18 @@
     "has_progress": true,
     "days_to_ready": 0,
     "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-    "ready_level": "READY",
-    "next_action": "read_yield",
-    "readable_yield": true,
+    "ready_level": "WAIT_DATA",
+    "next_action": "wait_asof",
+    "readable_yield": false,
     "has_wait_asof": true,
     "has_dashboard": true,
     "has_research": true,
     "has_raw": true,
     "has_live": true,
     "has_compare": true,
-    "market_asof": "2026-12-09",
-    "data_lag": false,
-    "pipeline_asof": "2026-12-08",
+    "market_asof": "2026-12-10",
+    "data_lag": true,
+    "pipeline_asof": "2026-12-09",
     "pipeline_lag": false,
     "alert_error_n": 0,
     "alert_warn_n": 0,

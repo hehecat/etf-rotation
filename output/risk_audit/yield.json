@@ -1,5 +1,5 @@
 {
-  "stamp": "2026-12-11T00:32:02",
+  "stamp": "2026-12-12T00:43:43",
   "market_asof": "2026-12-10",
   "data_lag": true,
   "action": "🟢 买入 食品饮料ETF",
@@ -8,8 +8,8 @@
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.506,
-    "bench_return_pct": -14.4976,
-    "live_excess_pct": 13.9916,
+    "bench_return_pct": -15.0407,
+    "live_excess_pct": 14.5347,
     "days_live": 49,
     "thin_live": false,
     "live_start": "2026-07-21",
@@ -19,12 +19,12 @@
     "data_lag": true
   },
   "live_return_pct": -0.506,
-  "live_excess_pct": 13.9916,
-  "bench_return_pct": -14.4976,
+  "live_excess_pct": 14.5347,
+  "bench_return_pct": -15.0407,
   "days_live": 49,
   "thin_live": false,
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "readable_yield": false,
-  "text": "======== 有效收益 (live段) ========\n时间: 2026-12-11T00:32:02\n行情截至: 2026-12-10  DATA_LAG\n动作: 🟢 买入 食品饮料ETF  市场: 开\n策略: c01_q10_vt08_soft_oh38_xgn\nlive=-0.506 xs=13.9916 bench=-14.4976 Lrets=49 thin=False\nfrom=2026-07-21 持仓=食品饮料ETF\ndays_to_ready=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
+  "text": "======== 有效收益 (live段) ========\n时间: 2026-12-12T00:43:43\n行情截至: 2026-12-10  DATA_LAG\n动作: 🟢 买入 食品饮料ETF  市场: 开\n策略: c01_q10_vt08_soft_oh38_xgn\nlive=-0.506 xs=14.5347 bench=-15.0407 Lrets=49 thin=False\nfrom=2026-07-21 持仓=食品饮料ETF\ndays_to_ready=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
 }

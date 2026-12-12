@@ -1,12 +1,12 @@
 {
-  "stamp": "2026-12-11T00:32:07",
-  "decision": "wait_data",
+  "stamp": "2026-12-12T00:43:44",
+  "decision": "refresh",
   "market_asof": "2026-12-10",
   "data_lag": true,
-  "latest_stale": false,
+  "latest_stale": true,
   "action": "🟢 买入 食品饮料ETF",
-  "why": "DATA_LAG: 等 asof; 巡检 ./etf pulse --quiet",
-  "recommend": "./etf wait --timeout 600",
+  "why": "latest 过旧, 需刷信号; 然后 ./etf",
+  "recommend": "./etf refresh",
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "WAIT_DATA"

@@ -1,13 +1,13 @@
 {
-  "stamp": "2026-12-11T00:32:02",
+  "stamp": "2026-12-12T00:43:43",
   "signal_shadow": "c01_q10_vt08_soft_oh38_xgn",
   "latest_action": "🟢 买入 食品饮料ETF",
   "market_ok": true,
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.506,
-    "bench_return_pct": -14.4976,
-    "live_excess_pct": 13.9916,
+    "bench_return_pct": -15.0407,
+    "live_excess_pct": 14.5347,
     "days_live": 49,
     "thin_live": false,
     "live_start": "2026-07-21",
@@ -18,6 +18,6 @@
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "ready_level": "READY",
-  "text": "======== ETF 今日速览 ========\n时间: 2026-12-11T00:32:02\n信号默认影子: c01_q10_vt08_soft_oh38_xgn\n----------------------------\n生产动作: 🟢 买入 食品饮料ETF\n市场: 开  宽度=0.2692307692307692  配置=C01_效15d  信号时间: 2026-12-11 00:31  行情截至: 2026-12-10\n⚠ 行情滞后: wall/交易日 2026-12-11 > 行情截至 2026-12-10 (nav/live 以行情日为准)\n原因:\n  · 空仓+趋势开 → 买入 食品饮料ETF\n研究影子动作: BUY 食品饮料ETF @暴露77%\n研究目标暴露: 76.6%\n-------- 有效收益 (SIGNAL) --------\n  策略: c01_q10_vt08_soft_oh38_xgn\n  live=-0.506%  xs=+13.992%  bench=-14.498%\n  from=2026-07-21  Lrets=49  持仓=食品饮料ETF\n  行情截至: 2026-12-10  DATA_LAG\n-------- 监控告警 --------\n  error=0 warn=0 ok=True\n-------- 下一步 --------\n  ./etf asof     # 优先: DATA_LAG 取证, 等行情\n  # 勿反复 refresh 空转; 行情更新后再判 xs\n  ./etf yield    # 有效收益 live%/xs%\n  ./etf brief    # 三合一速览\n  ./etf data     # 行情状态/决策\n  ./etf next     # 唯一推荐下一步\n  ./etf preview\n  ./etf live\n  ./etf check --checks data_asof,asof\n距可判: 0 交易日  READY\nETA: 样本已够, 若无 DATA_LAG 则应 READY\n轨迹: ./etf progress\n口径: 有效收益=live%+xs%; DATA_LAG 等行情; 生产 c01 冻结\n========"
+  "ready_level": "WAIT_DATA",
+  "text": "======== ETF 今日速览 ========\n时间: 2026-12-12T00:43:43\n信号默认影子: c01_q10_vt08_soft_oh38_xgn\n----------------------------\n生产动作: 🟢 买入 食品饮料ETF\n市场: 开  宽度=0.2692307692307692  配置=C01_效15d  信号时间: 2026-12-11 00:31  行情截至: 2026-12-10\n⚠ 行情滞后: wall/交易日 2026-12-12 > 行情截至 2026-12-10 (nav/live 以行情日为准)\n原因:\n  · 空仓+趋势开 → 买入 食品饮料ETF\n研究影子动作: BUY 食品饮料ETF @暴露77%\n研究目标暴露: 76.6%\n-------- 有效收益 (SIGNAL) --------\n  策略: c01_q10_vt08_soft_oh38_xgn\n  live=-0.506%  xs=+14.535%  bench=-15.041%\n  from=2026-07-21  Lrets=49  持仓=食品饮料ETF\n  行情截至: 2026-12-10  DATA_LAG\n-------- 监控告警 --------\n  error=0 warn=0 ok=True\n-------- 下一步 --------\n  ./etf asof     # 优先: DATA_LAG 取证, 等行情\n  # 勿反复 refresh 空转; 行情更新后再判 xs\n  ./etf yield    # 有效收益 live%/xs%\n  ./etf brief    # 三合一速览\n  ./etf data     # 行情状态/决策\n  ./etf next     # 唯一推荐下一步\n  ./etf preview\n  ./etf live\n  ./etf check --checks data_asof,asof\n距可判: 0 交易日  WAIT_DATA\nETA: 样本已够, 若无 DATA_LAG 则应 READY\n轨迹: ./etf progress\n口径: 有效收益=live%+xs%; DATA_LAG 等行情; 生产 c01 冻结\n========"
 }

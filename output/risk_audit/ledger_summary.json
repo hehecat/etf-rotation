@@ -33,9 +33,9 @@
     "level": "WAIT_DATA",
     "readable_yield": false,
     "live_return_pct": -0.506,
-    "live_excess_pct": 13.9916,
+    "live_excess_pct": 14.5347,
     "data_lag": true,
-    "next_action": "wait_asof",
+    "next_action": "refresh",
     "action": "🟢 买入 食品饮料ETF"
   }
 }

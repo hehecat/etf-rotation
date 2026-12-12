@@ -1,12 +1,12 @@
 ======== PULSE 脉搏 ========
 level: WAIT_DATA
 asof: 2026-12-10 lag=True
-live=-0.506 xs=13.9916 Lrets=49 thin=False
+live=-0.506 xs=14.5347 Lrets=49 thin=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
-decision: wait_data
-next_action: wait_asof
-why: DATA_LAG/样本不足: 等 asof 推进后再判 live%/xs%
-推荐: ./etf wait --timeout 600
+decision: refresh
+next_action: refresh
+why: latest 过旧, 先刷信号
+推荐: ./etf refresh
 exit_code: 3
 readable_yield: False
 ========

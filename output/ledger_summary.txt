@@ -4,7 +4,7 @@
 趋势开/关: 14/33  生产空仓/有仓: 33/14
 可读 xs%: n=43 中位=1.9497  min=-0.203 max=14.6293  +日42/-日1  last=14.497
 可读 live%: n=43 中位=-0.551  min=-1.522 max=2.362  last=-0.502
-最新: 2026-12-10 level=WAIT_DATA readable=False live=-0.506 xs=13.9916 action=🟢 买入 食品饮料ETF next=wait_asof
+最新: 2026-12-10 level=WAIT_DATA readable=False live=-0.506 xs=14.5347 action=🟢 买入 食品饮料ETF next=refresh
 口径: 只认 live%+xs%; lag/THIN 日不参与改进判断
 改进门槛: 可读日≥60 且 dual-end 门控仍过, 才讨论结构变更
 ========

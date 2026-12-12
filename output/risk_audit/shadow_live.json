@@ -35,9 +35,9 @@
     "days_live": 49,
     "thin_live": false,
     "bench": "SH510300",
-    "bench_return_pct": -14.4976,
-    "bench_end": "2026-12-10",
-    "live_excess_pct": 13.9916
+    "bench_return_pct": -15.0407,
+    "bench_end": "2026-12-11",
+    "live_excess_pct": 14.5347
   },
   {
     "name": "c01_q10_vt08_soft_oh38_xgn",
@@ -75,9 +75,9 @@
     "days_live": 49,
     "thin_live": false,
     "bench": "SH510300",
-    "bench_return_pct": -14.4976,
-    "bench_end": "2026-12-10",
-    "live_excess_pct": 13.9916
+    "bench_return_pct": -15.0407,
+    "bench_end": "2026-12-11",
+    "live_excess_pct": 14.5347
   },
   {
     "name": "c01_q10_vt09_oh35",
@@ -115,9 +115,9 @@
     "days_live": 49,
     "thin_live": false,
     "bench": "SH510300",
-    "bench_return_pct": -14.4976,
-    "bench_end": "2026-12-10",
-    "live_excess_pct": 13.9326
+    "bench_return_pct": -15.0407,
+    "bench_end": "2026-12-11",
+    "live_excess_pct": 14.4757
   },
   {
     "name": "c01_q10_vt11",
@@ -155,8 +155,8 @@
     "days_live": 49,
     "thin_live": false,
     "bench": "SH510300",
-    "bench_return_pct": -14.4976,
-    "bench_end": "2026-12-10",
-    "live_excess_pct": 13.9316
+    "bench_return_pct": -15.0407,
+    "bench_end": "2026-12-11",
+    "live_excess_pct": 14.4747
   }
 ]

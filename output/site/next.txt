@@ -1,6 +1,6 @@
 ======== NEXT 决策 ========
-decision: wait_data
-asof: 2026-12-10 lag=True stale=False
-推荐: ./etf wait --timeout 600
+decision: refresh
+asof: 2026-12-10 lag=True stale=True
+推荐: ./etf refresh
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 ========
