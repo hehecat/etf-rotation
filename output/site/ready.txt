@@ -1,9 +1,9 @@
 ======== READY 有效收益可判性 ========
-level: WAIT_DATA
-asof: 2026-12-10 lag=True
-live=-0.506 xs=14.5347 Lrets=49 thin=False
-decision: refresh
+level: READY
+asof: 2026-12-15 lag=False
+live=-0.945 xs=14.2837 Lrets=50 thin=False
+decision: ok
 days_to_ready: 0
 eta: 样本已够, 若无 DATA_LAG 则应 READY
-blockers: DATA_LAG: 行情未到 wall 日, xs 勿解读
+blockers: 无
 ========

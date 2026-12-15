@@ -1,21 +1,19 @@
 {
-  "stamp": "2026-12-12T00:43:44",
-  "level": "WAIT_DATA",
-  "note": "行情滞后; 收益字段可能仅锚日 → ./etf wait-asof",
-  "market_asof": "2026-12-10",
-  "data_lag": true,
-  "days_live": 49,
+  "stamp": "2026-12-15T03:58:48",
+  "level": "READY",
+  "note": "可用 live%/xs% 做真实有效收益结论",
+  "market_asof": "2026-12-15",
+  "data_lag": false,
+  "days_live": 50,
   "thin_live": false,
-  "live_return_pct": -0.506,
-  "live_excess_pct": 14.5347,
-  "action": "🟢 买入 食品饮料ETF",
-  "market_ok": true,
-  "holdings": "食品饮料ETF",
-  "decision": "refresh",
-  "blockers": [
-    "DATA_LAG: 行情未到 wall 日, xs 勿解读"
-  ],
+  "live_return_pct": -0.945,
+  "live_excess_pct": 14.2837,
+  "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏-0.6%",
+  "market_ok": false,
+  "holdings": "空仓",
+  "decision": "ok",
+  "blockers": [],
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "ready": false
+  "ready": true
 }

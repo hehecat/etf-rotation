@@ -1,37 +1,37 @@
 {
-  "stamp": "2026-12-12T00:43:43",
+  "stamp": "2026-12-15T03:58:47",
   "trading_day": {
-    "date": "2026-12-12",
-    "is_trading_day": false,
-    "source": "cn_holidays_beyond_bench",
+    "date": "2026-12-15",
+    "is_trading_day": true,
+    "source": "bench_calendar",
     "bench_n": 120,
-    "bench_first": "2026-06-18",
-    "bench_last": "2026-12-11",
-    "data_asof": "2026-12-11",
-    "data_lag": true,
+    "bench_first": "2026-06-23",
+    "bench_last": "2026-12-15",
+    "data_asof": "2026-12-15",
+    "data_lag": false,
     "in_closed_table": false,
     "in_makeup_table": false
   },
-  "market_asof": "2026-12-10",
-  "data_lag": true,
-  "latest_time": "2026-12-11 00:31",
-  "action": "🟢 买入 食品饮料ETF",
-  "market_ok": true,
+  "market_asof": "2026-12-15",
+  "data_lag": false,
+  "latest_time": "2026-12-15 03:58",
+  "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏-0.6%",
+  "market_ok": false,
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.506,
-    "bench_return_pct": -15.0407,
-    "live_excess_pct": 14.5347,
-    "days_live": 49,
+    "live_return_pct": -0.945,
+    "bench_return_pct": -15.2287,
+    "live_excess_pct": 14.2837,
+    "days_live": 50,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "食品饮料ETF",
-    "total_value": 99493.91,
-    "market_asof": "2026-12-10",
-    "data_lag": true
+    "holdings": "空仓",
+    "total_value": 99054.52,
+    "market_asof": "2026-12-15",
+    "data_lag": false
   },
   "pipeline_last": {
-    "stamp": "20261211_003139",
+    "stamp": "20261212_004337",
     "ok": true,
     "data_asof": "2026-12-10",
     "data_lag": true
@@ -39,10 +39,10 @@
   "site_meta": {
     "market_asof": "2026-12-10",
     "data_lag": true,
-    "built_at": "2026-12-11T00:32:07"
+    "built_at": "2026-12-12T00:43:44"
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "WAIT_DATA",
-  "text": "======== 行情/收益取证 ========\n时间: 2026-12-12T00:43:43\n交易日: False date=2026-12-12 source=cn_holidays_beyond_bench\n行情截至: 2026-12-10  DATA_LAG\n信号时间: 2026-12-11 00:31  动作: 🟢 买入 食品饮料ETF  市场: 开\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.506 xs=14.5347 Lrets=49 thin=False 持仓=食品饮料ETF\npipeline_last: stamp=20261211_003139 ok=True asof=2026-12-10 lag=True\nsite_meta: asof=2026-12-10 lag=True\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=WAIT_DATA\n========\n"
+  "text": "======== 行情/收益取证 ========\n时间: 2026-12-15T03:58:47\n交易日: True date=2026-12-15 source=bench_calendar\n行情截至: 2026-12-15\n信号时间: 2026-12-15 03:58  动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏-0.6%  市场: 关\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.945 xs=14.2837 Lrets=50 thin=False 持仓=空仓\npipeline_last: stamp=20261212_004337 ok=True asof=2026-12-10 lag=True\nsite_meta: asof=2026-12-10 lag=True\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=WAIT_DATA\n========\n"
 }
