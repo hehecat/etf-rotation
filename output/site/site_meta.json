@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-15T03:58:52",
+  "built_at": "2026-12-16T03:04:55",
   "has_latest": true,
   "has_monitor": true,
   "has_summary": true,
@@ -28,10 +28,10 @@
   "has_raw": true,
   "has_live": true,
   "has_compare": true,
-  "market_asof": "2026-12-15",
-  "data_lag": true,
-  "pipeline_asof": "2026-12-10",
-  "pipeline_lag": true,
+  "market_asof": "2026-12-16",
+  "data_lag": false,
+  "pipeline_asof": "2026-12-15",
+  "pipeline_lag": false,
   "alert_error_n": 0,
   "alert_warn_n": 0,
   "out": "output/site"

@@ -1,8 +1,8 @@
 {
-  "stamp": "2026-12-15T03:58:48",
+  "stamp": "2026-12-16T03:04:51",
   "decision": "ok",
   "data_lag": false,
-  "market_asof": "2026-12-15",
+  "market_asof": "2026-12-16",
   "wait_code": 0,
   "did_wait": false,
   "recommend": "./etf",
