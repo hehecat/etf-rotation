@@ -1,5 +1,5 @@
 {
-  "stamp": "20261216_030429",
+  "stamp": "20261216_181440",
   "steps_requested": [
     "pull",
     "signal",
@@ -68,7 +68,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.29
+      "seconds": 1.66
     },
     {
       "step": "signal",
@@ -88,7 +88,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 16.22
+      "seconds": 21.1
     },
     {
       "step": "monitor",
@@ -107,7 +107,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.05
+      "seconds": 0.06
     },
     {
       "step": "summary",
@@ -137,7 +137,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.03
+      "seconds": 0.04
     },
     {
       "step": "live",
@@ -154,7 +154,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.34
+      "seconds": 1.63
     },
     {
       "step": "status",
@@ -168,7 +168,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.06
     },
     {
       "step": "today",
@@ -179,7 +179,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.1
+      "seconds": 0.09
     },
     {
       "step": "asof",
@@ -190,7 +190,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.12
     },
     {
       "step": "yield",
@@ -201,7 +201,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.09
     },
     {
       "step": "brief",
@@ -223,7 +223,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.14
+      "seconds": 0.1
     },
     {
       "step": "next",
@@ -235,7 +235,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.11
+      "seconds": 0.08
     },
     {
       "step": "go",
@@ -248,7 +248,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.63
+      "seconds": 0.78
     },
     {
       "step": "ready",
@@ -259,7 +259,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.09
     },
     {
       "step": "digest",
@@ -271,7 +271,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.07
+      "seconds": 0.09
     },
     {
       "step": "progress",
@@ -283,7 +283,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.08
     },
     {
       "step": "pulse",
@@ -296,7 +296,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.08
     },
     {
       "step": "ledger",
@@ -333,7 +333,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 3.77
+      "seconds": 4.98
     },
     {
       "step": "pages",
@@ -345,33 +345,33 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.09
     }
   ],
   "latest_txt": "/home/runner/work/etf-rotation/etf-rotation/output/latest.txt",
   "latest_json": "/home/runner/work/etf-rotation/etf-rotation/output/latest.json",
-  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261216_030429.log",
+  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261216_181440.log",
   "pages_out": "output/site",
   "yield": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.949,
-    "live_excess_pct": 13.9246,
-    "bench_return_pct": -14.8736,
+    "live_return_pct": -0.953,
+    "live_excess_pct": 14.0042,
+    "bench_return_pct": -14.9572,
     "days_live": 51,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "食品饮料ETF",
+    "holdings": "空仓",
     "market_asof": "2026-12-16",
     "data_lag": false
   },
   "brief": {
-    "stamp": "2026-12-16T03:04:51",
+    "stamp": "2026-12-16T18:15:08",
     "market_asof": "2026-12-16",
     "data_lag": false,
-    "action": "🟢 买入 食品饮料ETF",
-    "market_ok": true,
-    "live_return_pct": -0.949,
-    "live_excess_pct": 13.9246,
+    "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
+    "market_ok": false,
+    "live_return_pct": -0.953,
+    "live_excess_pct": 14.0042,
     "days_live": 51,
     "thin_live": false,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/brief.txt",
@@ -382,7 +382,7 @@
     "data_lag": false,
     "latest_stale": false,
     "decision": "ok",
-    "action": "🟢 买入 食品饮料ETF",
+    "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/data_status.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/data_status.json"
   },
@@ -397,7 +397,7 @@
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/next.json"
   },
   "pull": {
-    "stamp": "2026-12-16T03:04:32",
+    "stamp": "2026-12-16T18:14:44",
     "before": {
       "data_asof": "2026-12-16",
       "data_lag": false
@@ -415,7 +415,7 @@
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pull.json"
   },
   "go": {
-    "stamp": "2026-12-16T03:04:51",
+    "stamp": "2026-12-16T18:15:08",
     "decision": "ok",
     "market_asof": "2026-12-16",
     "data_lag": false,
@@ -432,8 +432,8 @@
     "data_lag": false,
     "days_live": 51,
     "thin_live": false,
-    "live_return_pct": -0.949,
-    "live_excess_pct": 13.9246,
+    "live_return_pct": -0.953,
+    "live_excess_pct": 14.0042,
     "note": "可用 live%/xs% 做真实有效收益结论",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/ready.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/ready.json"
@@ -443,8 +443,8 @@
     "market_asof": "2026-12-16",
     "data_lag": false,
     "decision": "ok",
-    "live_return_pct": -0.949,
-    "live_excess_pct": 13.9246,
+    "live_return_pct": -0.953,
+    "live_excess_pct": 14.0042,
     "days_live": 51,
     "recommend": "./etf yield",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/digest.txt",
@@ -456,8 +456,8 @@
     "market_asof": "2026-12-16",
     "days_live": 51,
     "days_to_ready": 0,
-    "live_return_pct": -0.949,
-    "live_excess_pct": 13.9246,
+    "live_return_pct": -0.953,
+    "live_excess_pct": 14.0042,
     "data_lag": false,
     "source": "pulse",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/progress.txt",
@@ -475,8 +475,8 @@
     "recommend": "./etf yield",
     "exit_code": 0,
     "readable_yield": true,
-    "live_return_pct": -0.949,
-    "live_excess_pct": 13.9246,
+    "live_return_pct": -0.953,
+    "live_excess_pct": 14.0042,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/pulse.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pulse.json"
   },

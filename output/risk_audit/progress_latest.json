@@ -1,5 +1,5 @@
 {
-  "stamp": "2026-12-16T03:04:57",
+  "stamp": "2026-12-16T18:15:15",
   "date": "2026-12-16",
   "level": "READY",
   "market_asof": "2026-12-16",
@@ -7,9 +7,9 @@
   "days_live": 51,
   "days_to_ready": 0,
   "thin_live": false,
-  "live_return_pct": -0.949,
-  "live_excess_pct": 13.9246,
+  "live_return_pct": -0.953,
+  "live_excess_pct": 14.0042,
   "decision": "ok",
-  "action": "🟢 买入 食品饮料ETF",
+  "action": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
   "source": "pull_noadv"
 }

@@ -1,11 +1,11 @@
 ======== 行情/收益取证 ========
-时间: 2026-12-16T03:04:50
+时间: 2026-12-16T18:15:07
 交易日: True date=2026-12-16 source=bench_calendar
 行情截至: 2026-12-16
-信号时间: 2026-12-16 03:04  动作: 🟢 买入 食品饮料ETF  市场: 开
+信号时间: 2026-12-16 18:14  动作: 🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%  市场: 关
 SIGNAL: c01_q10_vt08_soft_oh38_xgn
-  live=-0.949 xs=13.9246 Lrets=51 thin=False 持仓=食品饮料ETF
-pipeline_last: stamp=20261215_035824 ok=True asof=2026-12-15 lag=False
-site_meta: asof=2026-12-15 lag=True
+  live=-0.953 xs=14.0042 Lrets=51 thin=False 持仓=空仓
+pipeline_last: stamp=20261216_030429 ok=True asof=2026-12-16 lag=False
+site_meta: asof=2026-12-16 lag=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY
 ========
