@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-16T18:15:13",
+  "built_at": "2026-12-17T14:33:13",
   "has_latest": true,
   "has_monitor": true,
   "has_summary": true,
@@ -28,7 +28,7 @@
   "has_raw": true,
   "has_live": true,
   "has_compare": true,
-  "market_asof": "2026-12-16",
+  "market_asof": "2026-12-17",
   "data_lag": false,
   "pipeline_asof": "2026-12-16",
   "pipeline_lag": false,

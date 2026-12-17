@@ -106,27 +106,27 @@
   "return_pct": -1.31,
   "last_rebalance": "2026-12-16",
   "config": "C01_效15d",
-  "last_update": "2026-12-16 18:14",
+  "last_update": "2026-12-17 14:32",
   "note": "重置: 云端首跑无基准误买稀土, 已回滚空仓",
-  "days_to_rebalance": 15,
+  "days_to_rebalance": 14,
   "market_ok": false,
-  "breadth": 0.558,
+  "breadth": 0.615,
   "shadow": {
     "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
     "research": true,
     "market_ok": false,
     "picks": [
       {
-        "code": "SH515170",
-        "name": "食品饮料ETF",
-        "score": 1.648
+        "code": "SH562500",
+        "name": "机器人ETF",
+        "score": 1.78
       }
     ],
-    "action": "SELL (沪深300跌破MA20 → 清仓)",
+    "action": "空仓(趋势关) 暴露0%",
     "mainline": [
       {
         "name": "c01_q10_vt08_soft_oh38_xgn",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": true,
         "error": null,
@@ -139,26 +139,21 @@
           "start_date": "2026-07-21",
           "nav": 99047.08,
           "return_pct": -0.953,
-          "n_nav": 52,
-          "n_rets": 51,
-          "sharpe": -0.484,
+          "n_nav": 53,
+          "n_rets": 52,
+          "sharpe": -0.479,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-16",
+          "asof": "2026-12-17",
           "from_warmup": false
         },
         "live_return_pct": -0.953,
-        "executed": {
-          "side": "卖出",
-          "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       },
       {
         "name": "c01_q10_vt08_soft_oh38",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": false,
         "error": null,
@@ -171,26 +166,21 @@
           "start_date": "2026-07-21",
           "nav": 99047.08,
           "return_pct": -0.953,
-          "n_nav": 52,
-          "n_rets": 51,
-          "sharpe": -0.484,
+          "n_nav": 53,
+          "n_rets": 52,
+          "sharpe": -0.479,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-16",
+          "asof": "2026-12-17",
           "from_warmup": false
         },
         "live_return_pct": -0.953,
-        "executed": {
-          "side": "卖出",
-          "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       },
       {
         "name": "c01_q10_vt09_oh35",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": false,
         "error": null,
@@ -203,26 +193,21 @@
           "start_date": "2026-07-21",
           "nav": 98932.79,
           "return_pct": -1.067,
-          "n_nav": 52,
-          "n_rets": 51,
-          "sharpe": -0.483,
+          "n_nav": 53,
+          "n_rets": 52,
+          "sharpe": -0.479,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-16",
+          "asof": "2026-12-17",
           "from_warmup": false
         },
         "live_return_pct": -1.067,
-        "executed": {
-          "side": "卖出",
-          "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       },
       {
         "name": "c01_q10_vt11",
-        "action": "SELL (沪深300跌破MA20 → 清仓)",
+        "action": "空仓(趋势关) 暴露0%",
         "market_ok": false,
         "signal": false,
         "error": null,
@@ -235,31 +220,26 @@
           "start_date": "2026-07-21",
           "nav": 98879.89,
           "return_pct": -1.12,
-          "n_nav": 52,
-          "n_rets": 51,
-          "sharpe": -0.509,
+          "n_nav": 53,
+          "n_rets": 52,
+          "sharpe": -0.504,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-16",
+          "asof": "2026-12-17",
           "from_warmup": false
         },
         "live_return_pct": -1.12,
-        "executed": {
-          "side": "卖出",
-          "name": "食品饮料ETF",
-          "pnl": 0.0,
-          "reason": "趋势空仓"
-        }
+        "executed": null
       }
     ],
     "decision": {
-      "action": "SELL",
+      "action": "HOLD",
       "target": null,
       "name": "",
       "target_exposure": 0.0,
       "reasons": [
-        "沪深300跌破MA20 → 清仓"
+        "大盘趋势向下 → 保持空仓"
       ],
       "exposure": {
         "target_exposure": 0.0,
@@ -272,10 +252,10 @@
           "regime_mult": 0.0,
           "regime_info": {
             "market_ok": false,
-            "ma20": 4.07565,
-            "ma60": 4.200267,
+            "ma20": 4.0761,
+            "ma60": 4.19225,
             "ma_up": false,
-            "vol20": 0.013341
+            "vol20": 0.013342
           },
           "vol_target": 0.08,
           "vol_ann": 0.0909,
@@ -297,32 +277,27 @@
       "cash": 99047.08,
       "total_value": 99047.08,
       "return_pct": -0.95,
-      "n_port_rets": 51,
+      "n_port_rets": 52,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
         "nav": 99047.08,
         "return_pct": -0.953,
-        "n_nav": 52,
-        "n_rets": 51,
-        "sharpe": -0.484,
+        "n_nav": 53,
+        "n_rets": 52,
+        "sharpe": -0.479,
         "n_trades": 10,
         "n_holdings": 0,
         "holdings": "空仓",
-        "asof": "2026-12-16",
+        "asof": "2026-12-17",
         "from_warmup": false
       },
-      "executed": {
-        "side": "卖出",
-        "name": "食品饮料ETF",
-        "pnl": 0.0,
-        "reason": "趋势空仓"
-      }
+      "executed": null
     }
   },
-  "action_summary": "🔴 卖出 食品饮料ETF (趋势空仓) 盈亏+0.0%",
+  "action_summary": "⚪ 空仓观望",
   "decision_reasons": [
-    "沪深300跌破MA20 → 清仓"
+    "大盘趋势向下 → 保持空仓"
   ],
   "holdings": [],
   "nav_history": [
@@ -533,6 +508,10 @@
     {
       "date": "2026-12-16",
       "nav": 98693.04
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 98693.04
     }
   ],
   "port_rets": [
@@ -586,6 +565,7 @@
     -4.7453519227635965e-05,
     -4.7455771170823446e-05,
     -0.00547308898329002,
-    -9.503313089997967e-05
+    -9.503313089997967e-05,
+    0.0
   ]
 }

@@ -1,7 +1,7 @@
 ======== PULSE 脉搏 ========
 level: READY
-asof: 2026-12-16 lag=False
-live=-0.953 xs=14.0042 Lrets=51 thin=False
+asof: 2026-12-17 lag=False
+live=-0.953 xs=14.046 Lrets=52 thin=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY
 decision: ok
 next_action: read_yield
