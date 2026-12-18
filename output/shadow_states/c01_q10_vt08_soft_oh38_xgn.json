@@ -106,9 +106,9 @@
   "return_pct": -0.95,
   "last_rebalance": "2026-12-16",
   "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
-  "last_update": "2026-12-17 14:32",
+  "last_update": "2026-12-18 14:16",
   "holdings": [],
-  "days_to_rebalance": 9,
+  "days_to_rebalance": 8,
   "market_ok": false,
   "nav_history": [
     {
@@ -322,6 +322,10 @@
     {
       "date": "2026-12-17",
       "nav": 99047.08
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 99047.08
     }
   ],
   "port_rets": [
@@ -376,6 +380,7 @@
     -3.8292334738954104e-05,
     -0.004416250200640404,
     -7.511015146000055e-05,
+    0.0,
     0.0
   ],
   "live_start_date": "2026-07-21",
@@ -385,13 +390,13 @@
     "start_date": "2026-07-21",
     "nav": 99047.08,
     "return_pct": -0.953,
-    "n_nav": 53,
-    "n_rets": 52,
-    "sharpe": -0.479,
+    "n_nav": 54,
+    "n_rets": 53,
+    "sharpe": -0.475,
     "n_trades": 10,
     "n_holdings": 0,
     "holdings": "空仓",
-    "asof": "2026-12-17 14:32",
+    "asof": "2026-12-18 14:16",
     "from_warmup": false
   }
 }

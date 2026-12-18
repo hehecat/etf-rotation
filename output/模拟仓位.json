@@ -106,20 +106,20 @@
   "return_pct": -1.31,
   "last_rebalance": "2026-12-16",
   "config": "C01_效15d",
-  "last_update": "2026-12-17 14:32",
+  "last_update": "2026-12-18 14:16",
   "note": "重置: 云端首跑无基准误买稀土, 已回滚空仓",
-  "days_to_rebalance": 14,
+  "days_to_rebalance": 13,
   "market_ok": false,
-  "breadth": 0.615,
+  "breadth": 0.846,
   "shadow": {
     "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
     "research": true,
     "market_ok": false,
     "picks": [
       {
-        "code": "SH562500",
-        "name": "机器人ETF",
-        "score": 1.78
+        "code": "SH513120",
+        "name": "港股创新药ETF",
+        "score": 2.084
       }
     ],
     "action": "空仓(趋势关) 暴露0%",
@@ -139,13 +139,13 @@
           "start_date": "2026-07-21",
           "nav": 99047.08,
           "return_pct": -0.953,
-          "n_nav": 53,
-          "n_rets": 52,
-          "sharpe": -0.479,
+          "n_nav": 54,
+          "n_rets": 53,
+          "sharpe": -0.475,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-17",
+          "asof": "2026-12-18",
           "from_warmup": false
         },
         "live_return_pct": -0.953,
@@ -166,13 +166,13 @@
           "start_date": "2026-07-21",
           "nav": 99047.08,
           "return_pct": -0.953,
-          "n_nav": 53,
-          "n_rets": 52,
-          "sharpe": -0.479,
+          "n_nav": 54,
+          "n_rets": 53,
+          "sharpe": -0.475,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-17",
+          "asof": "2026-12-18",
           "from_warmup": false
         },
         "live_return_pct": -0.953,
@@ -193,13 +193,13 @@
           "start_date": "2026-07-21",
           "nav": 98932.79,
           "return_pct": -1.067,
-          "n_nav": 53,
-          "n_rets": 52,
-          "sharpe": -0.479,
+          "n_nav": 54,
+          "n_rets": 53,
+          "sharpe": -0.474,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-17",
+          "asof": "2026-12-18",
           "from_warmup": false
         },
         "live_return_pct": -1.067,
@@ -220,13 +220,13 @@
           "start_date": "2026-07-21",
           "nav": 98879.89,
           "return_pct": -1.12,
-          "n_nav": 53,
-          "n_rets": 52,
-          "sharpe": -0.504,
+          "n_nav": 54,
+          "n_rets": 53,
+          "sharpe": -0.499,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-17",
+          "asof": "2026-12-18",
           "from_warmup": false
         },
         "live_return_pct": -1.12,
@@ -252,10 +252,10 @@
           "regime_mult": 0.0,
           "regime_info": {
             "market_ok": false,
-            "ma20": 4.0761,
-            "ma60": 4.19225,
+            "ma20": 4.0791,
+            "ma60": 4.184683,
             "ma_up": false,
-            "vol20": 0.013342
+            "vol20": 0.013114
           },
           "vol_target": 0.08,
           "vol_ann": 0.0909,
@@ -277,19 +277,19 @@
       "cash": 99047.08,
       "total_value": 99047.08,
       "return_pct": -0.95,
-      "n_port_rets": 52,
+      "n_port_rets": 53,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
         "nav": 99047.08,
         "return_pct": -0.953,
-        "n_nav": 53,
-        "n_rets": 52,
-        "sharpe": -0.479,
+        "n_nav": 54,
+        "n_rets": 53,
+        "sharpe": -0.475,
         "n_trades": 10,
         "n_holdings": 0,
         "holdings": "空仓",
-        "asof": "2026-12-17",
+        "asof": "2026-12-18",
         "from_warmup": false
       },
       "executed": null
@@ -512,6 +512,10 @@
     {
       "date": "2026-12-17",
       "nav": 98693.04
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 98693.04
     }
   ],
   "port_rets": [
@@ -566,6 +570,7 @@
     -4.7455771170823446e-05,
     -0.00547308898329002,
     -9.503313089997967e-05,
+    0.0,
     0.0
   ]
 }
