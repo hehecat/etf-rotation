@@ -5,10 +5,10 @@
 超额: excess% = live% - 基准SH510300同期%
 ----------------------------
 name                              live%   bench%      xs%        nav Lrets note
-  c01_q10_vt08_soft_oh38        -0.953% -14.811% +13.858%      99047    53 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.475
-  c01_q10_vt08_soft_oh38_xgn    -0.953% -14.811% +13.858%      99047    53 SIGNAL from 2026-07-21 SELL 食品饮料ETF Lsh=-0.475
-  c01_q10_vt09_oh35             -1.067% -14.811% +13.744%      98933    53 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.474
-  c01_q10_vt11                  -1.120% -14.811% +13.691%      98880    53 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.499
+  c01_q10_vt08_soft_oh38        -0.953% -15.082% +14.130%      99047    54 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.47
+  c01_q10_vt08_soft_oh38_xgn    -0.953% -15.082% +14.130%      99047    54 SIGNAL from 2026-07-21 SELL 食品饮料ETF Lsh=-0.47
+  c01_q10_vt09_oh35             -1.067% -15.082% +14.015%      98933    54 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.47
+  c01_q10_vt11                  -1.120% -15.082% +13.963%      98880    54 from 2026-07-21 SELL 食品饮料ETF Lsh=-0.495
 ----------------------------
 提示: 趋势关空仓 live≈0; 若基准下跌则 excess>0 表示避险有效
   python3 scripts/etf.py daily --dry-run
