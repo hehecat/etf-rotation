@@ -1,24 +1,24 @@
 {
-  "stamp": "2026-12-23T15:06:14",
-  "market_asof": "2026-12-23",
+  "stamp": "2026-12-24T15:01:15",
+  "market_asof": "2026-12-24",
   "data_lag": false,
   "action": "⚪ 空仓观望",
   "market_ok": false,
-  "latest_time": "2026-12-23 15:05",
+  "latest_time": "2026-12-24 15:00",
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.953,
-    "bench_return_pct": -16.3777,
-    "live_excess_pct": 15.4247,
-    "days_live": 56,
+    "bench_return_pct": -16.315,
+    "live_excess_pct": 15.362,
+    "days_live": 57,
     "thin_live": false,
     "live_start": "2026-07-21",
     "holdings": "空仓",
     "total_value": 99047.08,
-    "market_asof": "2026-12-23",
+    "market_asof": "2026-12-24",
     "data_lag": false
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "text": "======== BRIEF 速览 ========\n时间: 2026-12-23T15:06:14\n行情截至: 2026-12-23\n动作: ⚪ 空仓观望  市场: 关\nlive=-0.953 xs=15.4247 Lrets=56 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
+  "text": "======== BRIEF 速览 ========\n时间: 2026-12-24T15:01:15\n行情截至: 2026-12-24\n动作: ⚪ 空仓观望  市场: 关\nlive=-0.953 xs=15.362 Lrets=57 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
 }

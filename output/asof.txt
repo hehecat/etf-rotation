@@ -1,11 +1,11 @@
 ======== 行情/收益取证 ========
-时间: 2026-12-23T15:06:08
-交易日: True date=2026-12-23 source=bench_calendar
-行情截至: 2026-12-23
-信号时间: 2026-12-23 15:05  动作: ⚪ 空仓观望  市场: 关
+时间: 2026-12-24T15:01:10
+交易日: True date=2026-12-24 source=bench_calendar
+行情截至: 2026-12-24
+信号时间: 2026-12-24 15:00  动作: ⚪ 空仓观望  市场: 关
 SIGNAL: c01_q10_vt08_soft_oh38_xgn
-  live=-0.953 xs=15.4247 Lrets=56 thin=False 持仓=空仓
-pipeline_last: stamp=20261222_151421 ok=True asof=2026-12-22 lag=False
-site_meta: asof=2026-12-22 lag=False
+  live=-0.953 xs=15.362 Lrets=57 thin=False 持仓=空仓
+pipeline_last: stamp=20261223_150541 ok=True asof=2026-12-23 lag=False
+site_meta: asof=2026-12-23 lag=False
 dtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY
 ========

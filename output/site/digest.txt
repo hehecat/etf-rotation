@@ -1,7 +1,7 @@
 ======== DIGEST ========
 可判性: READY
-asof: 2026-12-23 lag=False
-live=-0.953 xs=15.4247 Lrets=56 thin=False
+asof: 2026-12-24 lag=False
+live=-0.953 xs=15.362 Lrets=57 thin=False
 decision: ok
 eta: 样本已够, 若无 DATA_LAG 则应 READY
 推荐: ./etf yield
