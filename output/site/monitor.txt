@@ -1,30 +1,30 @@
 ======== 影子只读监控 ========
-基准 SH510300: 4.006 MA20=4.085(-1.9%) 20日=+1.2% 趋势=关
+基准 SH510300: 3.978 MA20=4.076(-2.4%) 20日=-4.4% 趋势=关
 生产 STATE: /home/runner/work/etf-rotation/etf-rotation/output/模拟仓位.json (本脚本只读)
 --------
-c01_q10_vt08_soft_oh38  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8796  rets=57
+c01_q10_vt08_soft_oh38  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8796  rets=58
   账户=99047.08 收益=-0.95 持仓0: 空仓
-  live=-0.953% xs=+15.425% bench=-16.378% anchor=100000.0 from=2026-07-21 Lrets=56
+  live=-0.953% xs=+15.362% bench=-16.315% anchor=100000.0 from=2026-07-21 Lrets=57
   注: vol_target 用组合已实现波动
   注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt08_soft_oh38_xgn  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8796  rets=57
+c01_q10_vt08_soft_oh38_xgn  暴露=  0.0%  regime=bear×0.0  vol_src=portfolio scale=0.8796  rets=58
   账户=99047.08 收益=-0.95 持仓0: 空仓
-  live=-0.953% xs=+15.425% bench=-16.378% anchor=100000.0 from=2026-07-21 Lrets=56
+  live=-0.953% xs=+15.362% bench=-16.315% anchor=100000.0 from=2026-07-21 Lrets=57
   注: vol_target 用组合已实现波动
   注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt09_oh35  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=0.8898  rets=57
+c01_q10_vt09_oh35  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=0.8898  rets=58
   账户=98932.79 收益=-1.07 持仓0: 空仓
-  live=-1.067% xs=+15.311% bench=-16.378% anchor=100000.0 from=2026-07-21 Lrets=56
+  live=-1.067% xs=+15.248% bench=-16.315% anchor=100000.0 from=2026-07-21 Lrets=57
   注: vol_target 用组合已实现波动
   注: 趋势关 → 目标暴露 0
 --------
-c01_q10_vt11  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=57
+c01_q10_vt11  暴露=  0.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=58
   账户=98879.89 收益=-1.12 持仓0: 空仓
-  live=-1.120% xs=+15.258% bench=-16.378% anchor=100000.0 from=2026-07-21 Lrets=56
+  live=-1.120% xs=+15.195% bench=-16.315% anchor=100000.0 from=2026-07-21 Lrets=57
   注: vol_target 用组合已实现波动
   注: 趋势关 → 目标暴露 0
 --------
 告警汇总: error=0 warn=0
-行情截至: 2026-12-24
+行情截至: 2026-12-25

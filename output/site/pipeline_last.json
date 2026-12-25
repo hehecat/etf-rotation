@@ -1,5 +1,5 @@
 {
-  "stamp": "20261223_150541",
+  "stamp": "20261224_150051",
   "steps_requested": [
     "pull",
     "signal",
@@ -48,8 +48,8 @@
   "shadow": "c01_q10_vt08_soft_oh38_xgn",
   "dry_run": false,
   "trading_day": true,
-  "trading_day_note": "source=bench_calendar date=2026-12-23 bench_n=120 closed=False makeup=False asof=2026-12-23 lag=False",
-  "data_asof": "2026-12-23",
+  "trading_day_note": "source=bench_calendar date=2026-12-24 bench_n=120 closed=False makeup=False asof=2026-12-24 lag=False",
+  "data_asof": "2026-12-24",
   "data_lag": false,
   "ok": true,
   "alert_error_n": 0,
@@ -68,7 +68,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.64
+      "seconds": 1.26
     },
     {
       "step": "signal",
@@ -88,7 +88,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 21.08
+      "seconds": 14.25
     },
     {
       "step": "monitor",
@@ -107,7 +107,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.04
     },
     {
       "step": "summary",
@@ -123,7 +123,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.05
+      "seconds": 0.03
     },
     {
       "step": "compare",
@@ -137,7 +137,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.04
+      "seconds": 0.02
     },
     {
       "step": "live",
@@ -154,7 +154,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 1.62
+      "seconds": 1.24
     },
     {
       "step": "status",
@@ -168,7 +168,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.06
+      "seconds": 0.04
     },
     {
       "step": "today",
@@ -179,7 +179,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.09
+      "seconds": 0.06
     },
     {
       "step": "asof",
@@ -190,7 +190,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.09
+      "seconds": 0.06
     },
     {
       "step": "yield",
@@ -201,7 +201,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.09
+      "seconds": 0.06
     },
     {
       "step": "brief",
@@ -212,7 +212,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.09
+      "seconds": 0.06
     },
     {
       "step": "data",
@@ -223,7 +223,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.09
+      "seconds": 0.06
     },
     {
       "step": "next",
@@ -235,7 +235,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.06
     },
     {
       "step": "go",
@@ -248,7 +248,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.81
+      "seconds": 0.55
     },
     {
       "step": "ready",
@@ -259,7 +259,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.1
+      "seconds": 0.06
     },
     {
       "step": "digest",
@@ -271,7 +271,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.1
+      "seconds": 0.06
     },
     {
       "step": "progress",
@@ -283,7 +283,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.06
     },
     {
       "step": "pulse",
@@ -296,13 +296,13 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.08
+      "seconds": 0.06
     },
     {
       "step": "ledger",
       "ok": true,
       "exit": 0,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "readable_yield": true,
       "level": "READY",
       "seconds": 0
@@ -333,7 +333,7 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 4.37
+      "seconds": 3.25
     },
     {
       "step": "pages",
@@ -345,40 +345,40 @@
       ],
       "exit": 0,
       "ok": true,
-      "seconds": 0.09
+      "seconds": 0.07
     }
   ],
   "latest_txt": "/home/runner/work/etf-rotation/etf-rotation/output/latest.txt",
   "latest_json": "/home/runner/work/etf-rotation/etf-rotation/output/latest.json",
-  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261223_150541.log",
+  "log": "/home/runner/work/etf-rotation/etf-rotation/output/logs/pipeline_20261224_150051.log",
   "pages_out": "output/site",
   "yield": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.953,
-    "live_excess_pct": 15.4247,
-    "bench_return_pct": -16.3777,
-    "days_live": 56,
+    "live_excess_pct": 15.362,
+    "bench_return_pct": -16.315,
+    "days_live": 57,
     "thin_live": false,
     "live_start": "2026-07-21",
     "holdings": "空仓",
-    "market_asof": "2026-12-23",
+    "market_asof": "2026-12-24",
     "data_lag": false
   },
   "brief": {
-    "stamp": "2026-12-23T15:06:09",
-    "market_asof": "2026-12-23",
+    "stamp": "2026-12-24T15:01:11",
+    "market_asof": "2026-12-24",
     "data_lag": false,
     "action": "⚪ 空仓观望",
     "market_ok": false,
     "live_return_pct": -0.953,
-    "live_excess_pct": 15.4247,
-    "days_live": 56,
+    "live_excess_pct": 15.362,
+    "days_live": 57,
     "thin_live": false,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/brief.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/brief.json"
   },
   "data_status": {
-    "market_asof": "2026-12-23",
+    "market_asof": "2026-12-24",
     "data_lag": false,
     "latest_stale": false,
     "decision": "ok",
@@ -388,7 +388,7 @@
   },
   "next": {
     "decision": "ok",
-    "market_asof": "2026-12-23",
+    "market_asof": "2026-12-24",
     "data_lag": false,
     "latest_stale": false,
     "recommend": "./etf",
@@ -397,27 +397,27 @@
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/next.json"
   },
   "pull": {
-    "stamp": "2026-12-23T15:05:45",
+    "stamp": "2026-12-24T15:00:54",
     "before": {
-      "data_asof": "2026-12-23",
+      "data_asof": "2026-12-24",
       "data_lag": false
     },
     "after": {
-      "data_asof": "2026-12-23",
+      "data_asof": "2026-12-24",
       "data_lag": false
     },
     "advanced": false,
     "cleared_lag": false,
     "ok_n": 1,
     "fail_n": 0,
-    "bench_last": "2026-12-23",
+    "bench_last": "2026-12-24",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/pull.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pull.json"
   },
   "go": {
-    "stamp": "2026-12-23T15:06:09",
+    "stamp": "2026-12-24T15:01:11",
     "decision": "ok",
-    "market_asof": "2026-12-23",
+    "market_asof": "2026-12-24",
     "data_lag": false,
     "did_wait": false,
     "wait_code": 0,
@@ -428,36 +428,36 @@
   "ready": {
     "level": "READY",
     "ready": true,
-    "market_asof": "2026-12-23",
+    "market_asof": "2026-12-24",
     "data_lag": false,
-    "days_live": 56,
+    "days_live": 57,
     "thin_live": false,
     "live_return_pct": -0.953,
-    "live_excess_pct": 15.4247,
+    "live_excess_pct": 15.362,
     "note": "可用 live%/xs% 做真实有效收益结论",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/ready.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/ready.json"
   },
   "digest": {
     "level": "READY",
-    "market_asof": "2026-12-23",
+    "market_asof": "2026-12-24",
     "data_lag": false,
     "decision": "ok",
     "live_return_pct": -0.953,
-    "live_excess_pct": 15.4247,
-    "days_live": 56,
+    "live_excess_pct": 15.362,
+    "days_live": 57,
     "recommend": "./etf yield",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/digest.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/digest.json"
   },
   "progress": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "level": "READY",
-    "market_asof": "2026-12-23",
-    "days_live": 56,
+    "market_asof": "2026-12-24",
+    "days_live": 57,
     "days_to_ready": 0,
     "live_return_pct": -0.953,
-    "live_excess_pct": 15.4247,
+    "live_excess_pct": 15.362,
     "data_lag": false,
     "source": "pulse",
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/progress.txt",
@@ -465,8 +465,8 @@
   },
   "pulse": {
     "level": "READY",
-    "market_asof": "2026-12-23",
-    "days_live": 56,
+    "market_asof": "2026-12-24",
+    "days_live": 57,
     "days_to_ready": 0,
     "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
     "decision": "ok",
@@ -476,7 +476,7 @@
     "exit_code": 0,
     "readable_yield": true,
     "live_return_pct": -0.953,
-    "live_excess_pct": 15.4247,
+    "live_excess_pct": 15.362,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/pulse.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/pulse.json"
   },

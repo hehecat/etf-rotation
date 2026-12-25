@@ -1,9 +1,4 @@
 ======== PROGRESS 可判性轨迹 ========
-2026-12-22 level=READY asof=2026-12-22 Lrets=55 dtr=0 live=-0.953 xs=14.8189 lag=False src=pulse
-2026-12-22 level=READY asof=2026-12-22 Lrets=55 dtr=0 live=-0.953 xs=14.8189 lag=False src=pull_noadv
-2026-12-23 level=READY asof=2026-12-23 Lrets=56 dtr=0 live=-0.953 xs=15.4247 lag=False src=go
-2026-12-23 level=READY asof=2026-12-23 Lrets=56 dtr=0 live=-0.953 xs=15.4247 lag=False src=ready
-2026-12-23 level=READY asof=2026-12-23 Lrets=56 dtr=0 live=-0.953 xs=15.4247 lag=False src=digest
 2026-12-23 level=READY asof=2026-12-23 Lrets=56 dtr=0 live=-0.953 xs=15.4247 lag=False src=pulse
 2026-12-23 level=READY asof=2026-12-23 Lrets=56 dtr=0 live=-0.953 xs=15.4247 lag=False src=pull_noadv
 2026-12-24 level=READY asof=2026-12-24 Lrets=57 dtr=0 live=-0.953 xs=15.362 lag=False src=go
@@ -11,4 +6,9 @@
 2026-12-24 level=READY asof=2026-12-24 Lrets=57 dtr=0 live=-0.953 xs=15.362 lag=False src=digest
 2026-12-24 level=READY asof=2026-12-24 Lrets=57 dtr=0 live=-0.953 xs=15.362 lag=False src=pulse
 2026-12-24 level=READY asof=2026-12-24 Lrets=57 dtr=0 live=-0.953 xs=15.362 lag=False src=pull_noadv
+2026-12-25 level=READY asof=2026-12-25 Lrets=58 dtr=0 live=-0.953 xs=15.9469 lag=False src=go
+2026-12-25 level=READY asof=2026-12-25 Lrets=58 dtr=0 live=-0.953 xs=15.9469 lag=False src=ready
+2026-12-25 level=READY asof=2026-12-25 Lrets=58 dtr=0 live=-0.953 xs=15.9469 lag=False src=digest
+2026-12-25 level=READY asof=2026-12-25 Lrets=58 dtr=0 live=-0.953 xs=15.9469 lag=False src=pulse
+2026-12-25 level=READY asof=2026-12-25 Lrets=58 dtr=0 live=-0.953 xs=15.9469 lag=False src=pull_noadv
 ========
