@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-25 15:02",
-  "market_asof": "2026-12-25",
+  "time": "2026-12-28 18:04",
+  "market_asof": "2026-12-28",
   "config": "C01_效15d",
   "frozen": true,
   "action": "⚪ 空仓观望",
@@ -8,26 +8,26 @@
     "大盘趋势向下 → 保持空仓"
   ],
   "market_ok": false,
-  "breadth": 0.4423076923076923,
+  "breadth": 0.28846153846153844,
   "holding": null,
   "total_value": 98693.04,
   "return_pct": -1.31,
-  "days_to_rebalance": 8,
+  "days_to_rebalance": 7,
   "top3": [
-    {
-      "code": "SH512880",
-      "name": "证券ETF",
-      "score": 1.4
-    },
-    {
-      "code": "SH513100",
-      "name": "纳指ETF",
-      "score": 1.388
-    },
     {
       "code": "SH510300",
       "name": "沪深300ETF",
-      "score": 1.342
+      "score": 1.38
+    },
+    {
+      "code": "SH510880",
+      "name": "红利ETF",
+      "score": 1.354
+    },
+    {
+      "code": "SH516910",
+      "name": "物流ETF",
+      "score": 1.168
     }
   ],
   "shadow": {
@@ -36,9 +36,9 @@
     "market_ok": false,
     "picks": [
       {
-        "code": "SH512880",
-        "name": "证券ETF",
-        "score": 1.4
+        "code": "SH510300",
+        "name": "沪深300ETF",
+        "score": 1.38
       }
     ],
     "action": "空仓(趋势关) 暴露0%",
@@ -58,20 +58,20 @@
           "start_date": "2026-07-21",
           "nav": 99047.08,
           "return_pct": -0.953,
-          "n_nav": 59,
-          "n_rets": 58,
-          "sharpe": -0.454,
+          "n_nav": 60,
+          "n_rets": 59,
+          "sharpe": -0.45,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-25 15:02",
+          "asof": "2026-12-28 18:04",
           "from_warmup": false
         },
         "live_return_pct": -0.953,
         "executed": null,
-        "live_excess_pct": 15.9469,
-        "bench_return_pct": -16.8999,
-        "days_live": 58,
+        "live_excess_pct": 16.0932,
+        "bench_return_pct": -17.0462,
+        "days_live": 59,
         "thin_live": false
       },
       {
@@ -89,20 +89,20 @@
           "start_date": "2026-07-21",
           "nav": 99047.08,
           "return_pct": -0.953,
-          "n_nav": 59,
-          "n_rets": 58,
-          "sharpe": -0.454,
+          "n_nav": 60,
+          "n_rets": 59,
+          "sharpe": -0.45,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-25 15:02",
+          "asof": "2026-12-28 18:04",
           "from_warmup": false
         },
         "live_return_pct": -0.953,
         "executed": null,
-        "live_excess_pct": 15.9469,
-        "bench_return_pct": -16.8999,
-        "days_live": 58,
+        "live_excess_pct": 16.0932,
+        "bench_return_pct": -17.0462,
+        "days_live": 59,
         "thin_live": false
       },
       {
@@ -120,20 +120,20 @@
           "start_date": "2026-07-21",
           "nav": 98932.79,
           "return_pct": -1.067,
-          "n_nav": 59,
-          "n_rets": 58,
-          "sharpe": -0.454,
+          "n_nav": 60,
+          "n_rets": 59,
+          "sharpe": -0.45,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-25 15:02",
+          "asof": "2026-12-28 18:04",
           "from_warmup": false
         },
         "live_return_pct": -1.067,
         "executed": null,
-        "live_excess_pct": 15.8329,
-        "bench_return_pct": -16.8999,
-        "days_live": 58,
+        "live_excess_pct": 15.9792,
+        "bench_return_pct": -17.0462,
+        "days_live": 59,
         "thin_live": false
       },
       {
@@ -151,20 +151,20 @@
           "start_date": "2026-07-21",
           "nav": 98879.89,
           "return_pct": -1.12,
-          "n_nav": 59,
-          "n_rets": 58,
-          "sharpe": -0.478,
+          "n_nav": 60,
+          "n_rets": 59,
+          "sharpe": -0.474,
           "n_trades": 10,
           "n_holdings": 0,
           "holdings": "空仓",
-          "asof": "2026-12-25 15:02",
+          "asof": "2026-12-28 18:04",
           "from_warmup": false
         },
         "live_return_pct": -1.12,
         "executed": null,
-        "live_excess_pct": 15.7799,
-        "bench_return_pct": -16.8999,
-        "days_live": 58,
+        "live_excess_pct": 15.9262,
+        "bench_return_pct": -17.0462,
+        "days_live": 59,
         "thin_live": false
       }
     ],
@@ -187,10 +187,10 @@
           "regime_mult": 0.0,
           "regime_info": {
             "market_ok": false,
-            "ma20": 4.07595,
-            "ma60": 4.137617,
+            "ma20": 4.06535,
+            "ma60": 4.130183,
             "ma_up": false,
-            "vol20": 0.004966
+            "vol20": 0.004664
           },
           "vol_target": 0.08,
           "vol_ann": 0.0909,
@@ -212,19 +212,19 @@
       "cash": 99047.08,
       "total_value": 99047.08,
       "return_pct": -0.95,
-      "n_port_rets": 58,
+      "n_port_rets": 59,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
         "nav": 99047.08,
         "return_pct": -0.953,
-        "n_nav": 59,
-        "n_rets": 58,
-        "sharpe": -0.454,
+        "n_nav": 60,
+        "n_rets": 59,
+        "sharpe": -0.45,
         "n_trades": 10,
         "n_holdings": 0,
         "holdings": "空仓",
-        "asof": "2026-12-25",
+        "asof": "2026-12-28",
         "from_warmup": false
       },
       "executed": null
@@ -239,7 +239,7 @@
     {
       "name": "调仓窗口",
       "ok": false,
-      "detail": "距上次7日 / 需≥15日"
+      "detail": "距上次8日 / 需≥15日"
     },
     {
       "name": "空仓可买",
@@ -249,7 +249,7 @@
     {
       "name": "有合格标的",
       "ok": true,
-      "detail": "证券ETF 得分+1.40"
+      "detail": "沪深300ETF 得分+1.38"
     },
     {
       "name": "目标暴露",
@@ -260,14 +260,14 @@
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.953,
-    "bench_return_pct": -16.8999,
-    "live_excess_pct": 15.9469,
-    "days_live": 58,
+    "bench_return_pct": -17.0462,
+    "live_excess_pct": 16.0932,
+    "days_live": 59,
     "thin_live": false,
     "live_start": "2026-07-21",
     "holdings": "空仓",
     "total_value": 99047.08,
-    "market_asof": "2026-12-25",
+    "market_asof": "2026-12-28",
     "data_lag": false
   }
 }

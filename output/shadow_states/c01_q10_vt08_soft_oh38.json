@@ -106,9 +106,9 @@
   "return_pct": -0.95,
   "last_rebalance": "2026-12-16",
   "config": "C01_Q10_VT08_SOFT_OH38_双端研究候选",
-  "last_update": "2026-12-25 15:02",
+  "last_update": "2026-12-28 18:04",
   "holdings": [],
-  "days_to_rebalance": 3,
+  "days_to_rebalance": 2,
   "market_ok": false,
   "nav_history": [
     {
@@ -346,6 +346,10 @@
     {
       "date": "2026-12-25",
       "nav": 99047.08
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 99047.08
     }
   ],
   "port_rets": [
@@ -406,6 +410,7 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
   ],
   "live_start_date": "2026-07-21",
@@ -415,13 +420,13 @@
     "start_date": "2026-07-21",
     "nav": 99047.08,
     "return_pct": -0.953,
-    "n_nav": 59,
-    "n_rets": 58,
-    "sharpe": -0.454,
+    "n_nav": 60,
+    "n_rets": 59,
+    "sharpe": -0.45,
     "n_trades": 10,
     "n_holdings": 0,
     "holdings": "空仓",
-    "asof": "2026-12-25 15:02",
+    "asof": "2026-12-28 18:04",
     "from_warmup": false
   }
 }
