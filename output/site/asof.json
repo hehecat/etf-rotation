@@ -1,48 +1,48 @@
 {
-  "stamp": "2026-12-28T18:04:36",
+  "stamp": "2026-12-29T15:55:20",
   "trading_day": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "is_trading_day": true,
     "source": "bench_calendar",
     "bench_n": 120,
-    "bench_first": "2026-07-06",
-    "bench_last": "2026-12-28",
-    "data_asof": "2026-12-28",
+    "bench_first": "2026-07-07",
+    "bench_last": "2026-12-29",
+    "data_asof": "2026-12-29",
     "data_lag": false,
     "in_closed_table": false,
     "in_makeup_table": false
   },
-  "market_asof": "2026-12-28",
+  "market_asof": "2026-12-29",
   "data_lag": false,
-  "latest_time": "2026-12-28 18:04",
+  "latest_time": "2026-12-29 15:55",
   "action": "⚪ 空仓观望",
   "market_ok": false,
   "signal_live": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
     "live_return_pct": -0.953,
-    "bench_return_pct": -17.0462,
-    "live_excess_pct": 16.0932,
-    "days_live": 59,
+    "bench_return_pct": -16.691,
+    "live_excess_pct": 15.738,
+    "days_live": 60,
     "thin_live": false,
     "live_start": "2026-07-21",
     "holdings": "空仓",
     "total_value": 99047.08,
-    "market_asof": "2026-12-28",
+    "market_asof": "2026-12-29",
     "data_lag": false
   },
   "pipeline_last": {
-    "stamp": "20261225_150220",
+    "stamp": "20261228_180417",
     "ok": true,
-    "data_asof": "2026-12-25",
+    "data_asof": "2026-12-28",
     "data_lag": false
   },
   "site_meta": {
-    "market_asof": "2026-12-25",
+    "market_asof": "2026-12-28",
     "data_lag": false,
-    "built_at": "2026-12-25T15:02:51"
+    "built_at": "2026-12-28T18:04:41"
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "READY",
-  "text": "======== 行情/收益取证 ========\n时间: 2026-12-28T18:04:36\n交易日: True date=2026-12-28 source=bench_calendar\n行情截至: 2026-12-28\n信号时间: 2026-12-28 18:04  动作: ⚪ 空仓观望  市场: 关\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.953 xs=16.0932 Lrets=59 thin=False 持仓=空仓\npipeline_last: stamp=20261225_150220 ok=True asof=2026-12-25 lag=False\nsite_meta: asof=2026-12-25 lag=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY\n========\n"
+  "text": "======== 行情/收益取证 ========\n时间: 2026-12-29T15:55:20\n交易日: True date=2026-12-29 source=bench_calendar\n行情截至: 2026-12-29\n信号时间: 2026-12-29 15:55  动作: ⚪ 空仓观望  市场: 关\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.953 xs=15.738 Lrets=60 thin=False 持仓=空仓\npipeline_last: stamp=20261228_180417 ok=True asof=2026-12-28 lag=False\nsite_meta: asof=2026-12-28 lag=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY\n========\n"
 }
