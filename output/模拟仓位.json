@@ -1,6 +1,13 @@
 {
-  "cash": 98693.04,
-  "holding": null,
+  "cash": 4947.55,
+  "holding": {
+    "code": "SH516910",
+    "name": "物流ETF",
+    "buy_price": 1.208,
+    "shares": 77600,
+    "buy_date": "2026-12-31",
+    "park": false
+  },
   "trades": [
     {
       "date": "2026-08-07",
@@ -96,166 +103,195 @@
       "shares": 183400,
       "pnl_pct": 0.0,
       "reason": "趋势空仓"
+    },
+    {
+      "date": "2026-12-31",
+      "action": "BUY",
+      "code": "SH516910",
+      "name": "物流ETF",
+      "price": 1.208,
+      "shares": 77600,
+      "reason": "信号买入"
     }
   ],
   "total_trades": 5,
   "wins": 1,
   "losses": 4,
   "total_pnl": -1283.45,
-  "total_value": 98693.04,
+  "total_value": 98688.35,
   "return_pct": -1.31,
-  "last_rebalance": "2026-12-16",
+  "last_rebalance": "2026-12-31",
   "config": "C01_效15d",
-  "last_update": "2026-12-30 15:33",
+  "last_update": "2026-12-31 15:37",
   "note": "重置: 云端首跑无基准误买稀土, 已回滚空仓",
-  "days_to_rebalance": 5,
-  "market_ok": false,
-  "breadth": 0.346,
+  "days_to_rebalance": 15,
+  "market_ok": true,
+  "breadth": 0.423,
   "shadow": {
     "config": "C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ",
     "research": true,
-    "market_ok": false,
+    "market_ok": true,
     "picks": [
       {
-        "code": "SH510880",
-        "name": "红利ETF",
-        "score": 1.542
+        "code": "SH516910",
+        "name": "物流ETF",
+        "score": 1.574
       }
     ],
-    "action": "空仓(趋势关) 暴露0%",
+    "action": "BUY 物流ETF @暴露75%",
     "mainline": [
       {
         "name": "c01_q10_vt08_soft_oh38_xgn",
-        "action": "空仓(趋势关) 暴露0%",
-        "market_ok": false,
+        "action": "BUY 物流ETF @暴露75%",
+        "market_ok": true,
         "signal": true,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 99047.08,
-        "return_pct": -0.95,
+        "holdings": "物流ETF",
+        "n_holdings": 1,
+        "total_value": 99043.36,
+        "return_pct": -0.96,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99047.08,
-          "return_pct": -0.953,
-          "n_nav": 62,
-          "n_rets": 61,
-          "sharpe": -0.443,
-          "n_trades": 10,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-30",
+          "nav": 99043.36,
+          "return_pct": -0.957,
+          "n_nav": 63,
+          "n_rets": 62,
+          "sharpe": -0.441,
+          "n_trades": 11,
+          "n_holdings": 1,
+          "holdings": "物流ETF",
+          "asof": "2026-12-31",
           "from_warmup": false
         },
-        "live_return_pct": -0.953,
-        "executed": null
+        "live_return_pct": -0.957,
+        "executed": {
+          "side": "买入",
+          "name": "物流ETF",
+          "pnl": null,
+          "reason": "信号买入"
+        }
       },
       {
         "name": "c01_q10_vt08_soft_oh38",
-        "action": "空仓(趋势关) 暴露0%",
-        "market_ok": false,
+        "action": "BUY 物流ETF @暴露75%",
+        "market_ok": true,
         "signal": false,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 99047.08,
-        "return_pct": -0.95,
+        "holdings": "物流ETF",
+        "n_holdings": 1,
+        "total_value": 99043.36,
+        "return_pct": -0.96,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 99047.08,
-          "return_pct": -0.953,
-          "n_nav": 62,
-          "n_rets": 61,
-          "sharpe": -0.443,
-          "n_trades": 10,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-30",
+          "nav": 99043.36,
+          "return_pct": -0.957,
+          "n_nav": 63,
+          "n_rets": 62,
+          "sharpe": -0.441,
+          "n_trades": 11,
+          "n_holdings": 1,
+          "holdings": "物流ETF",
+          "asof": "2026-12-31",
           "from_warmup": false
         },
-        "live_return_pct": -0.953,
-        "executed": null
+        "live_return_pct": -0.957,
+        "executed": {
+          "side": "买入",
+          "name": "物流ETF",
+          "pnl": null,
+          "reason": "信号买入"
+        }
       },
       {
         "name": "c01_q10_vt09_oh35",
-        "action": "空仓(趋势关) 暴露0%",
-        "market_ok": false,
+        "action": "BUY 物流ETF @暴露85%",
+        "market_ok": true,
         "signal": false,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 98932.79,
+        "holdings": "物流ETF",
+        "n_holdings": 1,
+        "total_value": 98928.61,
         "return_pct": -1.07,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 98932.79,
-          "return_pct": -1.067,
-          "n_nav": 62,
-          "n_rets": 61,
-          "sharpe": -0.442,
-          "n_trades": 10,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-30",
+          "nav": 98928.61,
+          "return_pct": -1.071,
+          "n_nav": 63,
+          "n_rets": 62,
+          "sharpe": -0.441,
+          "n_trades": 11,
+          "n_holdings": 1,
+          "holdings": "物流ETF",
+          "asof": "2026-12-31",
           "from_warmup": false
         },
-        "live_return_pct": -1.067,
-        "executed": null
+        "live_return_pct": -1.071,
+        "executed": {
+          "side": "买入",
+          "name": "物流ETF",
+          "pnl": null,
+          "reason": "信号买入"
+        }
       },
       {
         "name": "c01_q10_vt11",
-        "action": "空仓(趋势关) 暴露0%",
-        "market_ok": false,
+        "action": "BUY 物流ETF @暴露95%",
+        "market_ok": true,
         "signal": false,
         "error": null,
-        "holdings": "空仓",
-        "n_holdings": 0,
-        "total_value": 98879.89,
+        "holdings": "物流ETF",
+        "n_holdings": 1,
+        "total_value": 98875.2,
         "return_pct": -1.12,
         "live": {
           "anchor_nav": 100000.0,
           "start_date": "2026-07-21",
-          "nav": 98879.89,
-          "return_pct": -1.12,
-          "n_nav": 62,
-          "n_rets": 61,
-          "sharpe": -0.466,
-          "n_trades": 10,
-          "n_holdings": 0,
-          "holdings": "空仓",
-          "asof": "2026-12-30",
+          "nav": 98875.2,
+          "return_pct": -1.125,
+          "n_nav": 63,
+          "n_rets": 62,
+          "sharpe": -0.464,
+          "n_trades": 11,
+          "n_holdings": 1,
+          "holdings": "物流ETF",
+          "asof": "2026-12-31",
           "from_warmup": false
         },
-        "live_return_pct": -1.12,
-        "executed": null
+        "live_return_pct": -1.125,
+        "executed": {
+          "side": "买入",
+          "name": "物流ETF",
+          "pnl": null,
+          "reason": "信号买入"
+        }
       }
     ],
     "decision": {
-      "action": "HOLD",
-      "target": null,
-      "name": "",
-      "target_exposure": 0.0,
+      "action": "BUY",
+      "target": "SH516910",
+      "name": "物流ETF",
+      "target_exposure": 0.7521,
       "reasons": [
-        "大盘趋势向下 → 保持空仓"
+        "空仓+趋势开 → 买入 物流ETF"
       ],
       "exposure": {
-        "target_exposure": 0.0,
+        "target_exposure": 0.7521,
         "parts": {
           "position_pct": 0.95,
           "inv_vol_scale": 1.0,
           "inv_vol_src": "portfolio",
           "vol20": 0.005729,
-          "regime": "bear",
-          "regime_mult": 0.0,
+          "regime": "chop",
+          "regime_mult": 0.9,
           "regime_info": {
-            "market_ok": false,
-            "ma20": 4.05085,
-            "ma60": 4.116383,
+            "market_ok": true,
+            "ma20": 4.04775,
+            "ma60": 4.111017,
             "ma_up": false,
-            "vol20": 0.005663
+            "vol20": 0.006013
           },
           "vol_target": 0.08,
           "vol_ann": 0.0909,
@@ -263,43 +299,72 @@
           "vol_src": "portfolio"
         },
         "notes": [
-          "vol_target 用组合已实现波动",
-          "趋势关 → 目标暴露 0"
+          "vol_target 用组合已实现波动"
         ]
       }
     },
     "state_path": "/home/runner/work/etf-rotation/etf-rotation/output/shadow_states/c01_q10_vt08_soft_oh38_xgn.json",
     "state": {
-      "holding": null,
-      "holdings": [],
-      "holdings_str": "空仓",
-      "n_holdings": 0,
-      "cash": 99047.08,
-      "total_value": 99047.08,
-      "return_pct": -0.95,
-      "n_port_rets": 61,
+      "holding": {
+        "code": "SH516910",
+        "name": "物流ETF",
+        "buy_price": 1.208,
+        "shares": 61600,
+        "buy_date": "2026-12-31",
+        "park": false
+      },
+      "holdings": [
+        {
+          "code": "SH516910",
+          "name": "物流ETF",
+          "buy_price": 1.208,
+          "shares": 61600,
+          "buy_date": "2026-12-31",
+          "park": false
+        }
+      ],
+      "holdings_str": "物流ETF",
+      "n_holdings": 1,
+      "cash": 24630.56,
+      "total_value": 99043.36,
+      "return_pct": -0.96,
+      "n_port_rets": 62,
       "live": {
         "anchor_nav": 100000.0,
         "start_date": "2026-07-21",
-        "nav": 99047.08,
-        "return_pct": -0.953,
-        "n_nav": 62,
-        "n_rets": 61,
-        "sharpe": -0.443,
-        "n_trades": 10,
-        "n_holdings": 0,
-        "holdings": "空仓",
-        "asof": "2026-12-30",
+        "nav": 99043.36,
+        "return_pct": -0.957,
+        "n_nav": 63,
+        "n_rets": 62,
+        "sharpe": -0.441,
+        "n_trades": 11,
+        "n_holdings": 1,
+        "holdings": "物流ETF",
+        "asof": "2026-12-31",
         "from_warmup": false
       },
-      "executed": null
+      "executed": {
+        "side": "买入",
+        "name": "物流ETF",
+        "pnl": null,
+        "reason": "信号买入"
+      }
     }
   },
-  "action_summary": "⚪ 空仓观望",
+  "action_summary": "🟢 买入 物流ETF",
   "decision_reasons": [
-    "大盘趋势向下 → 保持空仓"
+    "空仓+趋势开 → 买入 物流ETF"
   ],
-  "holdings": [],
+  "holdings": [
+    {
+      "code": "SH516910",
+      "name": "物流ETF",
+      "buy_price": 1.208,
+      "shares": 77600,
+      "buy_date": "2026-12-31",
+      "park": false
+    }
+  ],
   "nav_history": [
     {
       "date": "2026-07-21",
@@ -548,6 +613,10 @@
     {
       "date": "2026-12-30",
       "nav": 98693.04
+    },
+    {
+      "date": "2026-12-31",
+      "nav": 98688.35
     }
   ],
   "port_rets": [
@@ -611,6 +680,7 @@
     0.0,
     0.0,
     0.0,
-    0.0
+    0.0,
+    -4.7521081527057696e-05
   ]
 }
