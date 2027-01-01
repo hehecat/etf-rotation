@@ -1,15 +1,15 @@
 {
-  "stamp": "2026-12-31T15:38:12",
+  "stamp": "2027-01-01T15:58:26",
   "date": "2026-12-31",
-  "level": "READY",
+  "level": "WAIT_DATA",
   "market_asof": "2026-12-31",
-  "data_lag": false,
+  "data_lag": true,
   "days_live": 62,
   "days_to_ready": 0,
   "thin_live": false,
   "live_return_pct": -0.957,
   "live_excess_pct": 14.0837,
-  "decision": "ok",
+  "decision": "refresh",
   "action": "🟢 买入 物流ETF",
   "source": "pull_noadv"
 }

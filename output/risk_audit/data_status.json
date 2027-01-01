@@ -1,16 +1,16 @@
 {
-  "stamp": "2026-12-31T15:38:10",
+  "stamp": "2027-01-01T15:58:24",
   "trading_day": {
-    "date": "2026-12-31",
-    "is_trading_day": true,
-    "source": "bench_calendar",
+    "date": "2027-01-01",
+    "is_trading_day": false,
+    "source": "cn_holidays_beyond_bench",
     "data_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "market_asof": "2026-12-31",
-  "data_lag": false,
+  "data_lag": true,
   "latest_time": "2026-12-31 15:37",
-  "latest_stale": false,
+  "latest_stale": true,
   "action": "🟢 买入 物流ETF",
   "market_ok": true,
   "signal_live": {
@@ -24,7 +24,7 @@
     "holdings": "物流ETF",
     "total_value": 99043.36,
     "market_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "pipeline_yield": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
@@ -36,12 +36,12 @@
     "live_start": "2026-07-21",
     "holdings": "物流ETF",
     "market_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "pipeline_brief": {
-    "stamp": "2026-12-31T15:38:06",
+    "stamp": "2027-01-01T15:58:24",
     "market_asof": "2026-12-31",
-    "data_lag": false,
+    "data_lag": true,
     "action": "🟢 买入 物流ETF",
     "market_ok": true,
     "live_return_pct": -0.957,
@@ -51,8 +51,8 @@
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/brief.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/brief.json"
   },
-  "decision": "ok",
+  "decision": "refresh",
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "ready_level": "READY"
+  "ready_level": "WAIT_DATA"
 }

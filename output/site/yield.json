@@ -1,7 +1,7 @@
 {
-  "stamp": "2026-12-31T15:38:06",
+  "stamp": "2027-01-01T15:58:23",
   "market_asof": "2026-12-31",
-  "data_lag": false,
+  "data_lag": true,
   "action": "🟢 买入 物流ETF",
   "market_ok": true,
   "latest_time": "2026-12-31 15:37",
@@ -16,7 +16,7 @@
     "holdings": "物流ETF",
     "total_value": 99043.36,
     "market_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "live_return_pct": -0.957,
   "live_excess_pct": 14.0837,
@@ -25,6 +25,6 @@
   "thin_live": false,
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "readable_yield": true,
-  "text": "======== 有效收益 (live段) ========\n时间: 2026-12-31T15:38:06\n行情截至: 2026-12-31\n动作: 🟢 买入 物流ETF  市场: 开\n策略: c01_q10_vt08_soft_oh38_xgn\nlive=-0.957 xs=14.0837 bench=-15.0407 Lrets=62 thin=False\nfrom=2026-07-21 持仓=物流ETF\ndays_to_ready=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
+  "readable_yield": false,
+  "text": "======== 有效收益 (live段) ========\n时间: 2027-01-01T15:58:23\n行情截至: 2026-12-31  DATA_LAG\n动作: 🟢 买入 物流ETF  市场: 开\n策略: c01_q10_vt08_soft_oh38_xgn\nlive=-0.957 xs=14.0837 bench=-15.0407 Lrets=62 thin=False\nfrom=2026-07-21 持仓=物流ETF\ndays_to_ready=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
 }

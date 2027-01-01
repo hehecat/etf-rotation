@@ -1,19 +1,19 @@
 {
-  "stamp": "2026-12-31T15:38:05",
+  "stamp": "2027-01-01T15:58:23",
   "trading_day": {
-    "date": "2026-12-31",
-    "is_trading_day": true,
-    "source": "bench_calendar",
+    "date": "2027-01-01",
+    "is_trading_day": false,
+    "source": "cn_holidays_beyond_bench",
     "bench_n": 120,
     "bench_first": "2026-07-09",
     "bench_last": "2026-12-31",
     "data_asof": "2026-12-31",
-    "data_lag": false,
-    "in_closed_table": false,
+    "data_lag": true,
+    "in_closed_table": true,
     "in_makeup_table": false
   },
   "market_asof": "2026-12-31",
-  "data_lag": false,
+  "data_lag": true,
   "latest_time": "2026-12-31 15:37",
   "action": "🟢 买入 物流ETF",
   "market_ok": true,
@@ -28,21 +28,21 @@
     "holdings": "物流ETF",
     "total_value": 99043.36,
     "market_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "pipeline_last": {
-    "stamp": "20261230_153334",
+    "stamp": "20261231_153745",
     "ok": true,
-    "data_asof": "2026-12-30",
+    "data_asof": "2026-12-31",
     "data_lag": false
   },
   "site_meta": {
-    "market_asof": "2026-12-30",
+    "market_asof": "2026-12-31",
     "data_lag": false,
-    "built_at": "2026-12-30T15:33:59"
+    "built_at": "2026-12-31T15:38:10"
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "READY",
-  "text": "======== 行情/收益取证 ========\n时间: 2026-12-31T15:38:05\n交易日: True date=2026-12-31 source=bench_calendar\n行情截至: 2026-12-31\n信号时间: 2026-12-31 15:37  动作: 🟢 买入 物流ETF  市场: 开\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.957 xs=14.0837 Lrets=62 thin=False 持仓=物流ETF\npipeline_last: stamp=20261230_153334 ok=True asof=2026-12-30 lag=False\nsite_meta: asof=2026-12-30 lag=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY\n========\n"
+  "text": "======== 行情/收益取证 ========\n时间: 2027-01-01T15:58:23\n交易日: False date=2027-01-01 source=cn_holidays_beyond_bench\n行情截至: 2026-12-31  DATA_LAG\n信号时间: 2026-12-31 15:37  动作: 🟢 买入 物流ETF  市场: 开\nSIGNAL: c01_q10_vt08_soft_oh38_xgn\n  live=-0.957 xs=14.0837 Lrets=62 thin=False 持仓=物流ETF\npipeline_last: stamp=20261231_153745 ok=True asof=2026-12-31 lag=False\nsite_meta: asof=2026-12-31 lag=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY level=READY\n========\n"
 }

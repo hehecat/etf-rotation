@@ -1,7 +1,7 @@
 {
-  "stamp": "2026-12-31T15:38:06",
+  "stamp": "2027-01-01T15:58:24",
   "market_asof": "2026-12-31",
-  "data_lag": false,
+  "data_lag": true,
   "action": "🟢 买入 物流ETF",
   "market_ok": true,
   "latest_time": "2026-12-31 15:37",
@@ -16,9 +16,9 @@
     "holdings": "物流ETF",
     "total_value": 99043.36,
     "market_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "text": "======== BRIEF 速览 ========\n时间: 2026-12-31T15:38:06\n行情截至: 2026-12-31\n动作: 🟢 买入 物流ETF  市场: 开\nlive=-0.957 xs=14.0837 Lrets=62 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
+  "text": "======== BRIEF 速览 ========\n时间: 2027-01-01T15:58:24\n行情截至: 2026-12-31  DATA_LAG\n动作: 🟢 买入 物流ETF  市场: 开\nlive=-0.957 xs=14.0837 Lrets=62 thin=False\ndtr=0 eta=样本已够, 若无 DATA_LAG 则应 READY\n========\n"
 }

@@ -1,15 +1,15 @@
 {
-  "stamp": "2026-12-31T15:38:05",
+  "stamp": "2027-01-01T15:58:23",
   "trading_day": {
-    "date": "2026-12-31",
-    "is_trading_day": true,
-    "source": "bench_calendar",
+    "date": "2027-01-01",
+    "is_trading_day": false,
+    "source": "cn_holidays_beyond_bench",
     "bench_n": 120,
     "bench_first": "2026-07-09",
     "bench_last": "2026-12-31",
     "data_asof": "2026-12-31",
-    "data_lag": false,
-    "in_closed_table": false,
+    "data_lag": true,
+    "in_closed_table": true,
     "in_makeup_table": false
   },
   "prod_state_exists": true,
@@ -27,7 +27,7 @@
     "holdings": "物流ETF",
     "total_value": 99043.36,
     "market_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "configs": [
     {
@@ -146,12 +146,12 @@
     "ok": true
   },
   "pipeline_last": {
-    "stamp": "20261230_153334",
+    "stamp": "20261231_153745",
     "ok": true,
     "alert_error_n": 0,
     "alert_warn_n": 0,
     "trading_day": true,
-    "data_asof": "2026-12-30",
+    "data_asof": "2026-12-31",
     "data_lag": false
   },
   "healthcheck_last": {
@@ -165,7 +165,7 @@
     "alert_fail": null
   },
   "site": {
-    "built_at": "2026-12-30T15:33:59",
+    "built_at": "2026-12-31T15:38:10",
     "has_latest": true,
     "has_monitor": true,
     "has_summary": true,
@@ -194,9 +194,9 @@
     "has_raw": true,
     "has_live": true,
     "has_compare": true,
-    "market_asof": "2026-12-30",
+    "market_asof": "2026-12-31",
     "data_lag": false,
-    "pipeline_asof": "2026-12-29",
+    "pipeline_asof": "2026-12-30",
     "pipeline_lag": false,
     "alert_error_n": 0,
     "alert_warn_n": 0,

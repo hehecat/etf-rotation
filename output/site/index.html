@@ -225,7 +225,7 @@ footer{
     <div class="brand-row">
       <div class="brand-meta">
         <h1>ETF 轮动 · 日更面板</h1>
-        <div class="muted">生成于 2026-12-31 15:38:10 · 生产账户冻结 · 研究影子观察中</div>
+        <div class="muted">生成于 2027-01-01 15:58:24 · 生产账户冻结 · 研究影子观察中</div>
       </div>
       <span class="chip">只读 · 非投资建议</span>
     </div>
@@ -234,9 +234,9 @@ footer{
 </header>
 <main>
 
-<div class="card hero">
+<div class='card banner warn'><b>⚠ 行情滞后 行情未更新</b> · 行情截至 2026-12-31 · wall/交易日 2027-01-01 (nav/live 以 asof 为准) · <code>./etf asof</code></div><div class="card hero">
   <div class="hero-main">
-    <div class="pillrow"><span class="badge ok">趋势开</span> <span class="badge info">生产冻结</span> <span class="badge ok">交易日</span> <span class="badge ok">流水线正常</span> <span class="badge ok">监控正常</span> <span class="badge ok">行情正常</span> <span class="badge ok">可当真收益看</span> <span class="badge ok">无告警</span></div>
+    <div class="pillrow"><span class="badge ok">趋势开</span> <span class="badge info">生产冻结</span> <span class="badge off">非交易日</span> <span class="badge ok">流水线正常</span> <span class="badge ok">监控正常</span> <span class="badge warn">信号过旧→刷新</span> <span class="badge warn">等行情更新</span> <span class="badge ok">无告警</span></div>
     <div class="action" style="margin-top:.5rem">🟢 买入 物流ETF</div>
     <div class="muted" style="margin-top:.3rem">C01_效15d · 2026-12-31 15:37</div>
   </div>
@@ -252,13 +252,13 @@ footer{
   </div>
 </div>
 <div class="grid insight">
-<div class='card insight' id='insight-digest'><div class='k'><b>一句话结论</b><span class='badge ok'>可当真收益看</span></div><div class='v'>实盘段 -0.96% · 相对大盘 +14.08% · 已统计62天 · 样本已够, 若无 行情未更新 则应 可当真看收益</div><div class='v muted' style='margin-top:.35rem'>建议 <code>./etf yield</code></div><div class='links'><a href='#insight-digest'>摘要</a><a href='#insight-progress'>能不能当真</a><a href='#insight-progress'>进度</a><a href='raw.html#eod'>收盘原文</a></div></div><div class='card insight' id='insight-progress'><div class='k'><b>统计进度</b><span class='badge ok'>可当真收益看</span></div><div class='v'>已统计62天 · 样本已够 · 样本已够</div><div class='v muted' style='margin-top:.35rem'>行情截至 2026-12-31</div><div class='links'><a href='#insight-progress'>进度</a><a href='#insight-progress'>能不能当真</a></div></div><div class='card insight' id='insight-pulse'><div class='k'><b>现在怎么办</b><span class='badge ok'>可当真收益看</span></div><div class='v'>下一步: 可以看真实收益了 · 样本已够</div><div class='v muted' style='margin-top:.35rem'>现在可以把数字当真收益看 · 样本已够, 若无 行情未更新 则应 可当真看收益</div><div class='links'><a href='#insight-pulse'>详情</a><code>./etf do</code></div></div>
+<div class='card insight' id='insight-digest'><div class='k'><b>一句话结论</b><span class='badge warn'>等行情更新</span></div><div class='v'>实盘段 -0.96% · 相对大盘 +14.08% · 已统计62天 · 行情还没更新完 · 样本已够, 若无 行情未更新 则应 可当真看收益</div><div class='v muted' style='margin-top:.35rem'>建议 <code>./etf wait --timeout 600</code></div><div class='links'><a href='#insight-digest'>摘要</a><a href='#insight-progress'>能不能当真</a><a href='#insight-progress'>进度</a><a href='raw.html#eod'>收盘原文</a></div></div><div class='card insight' id='insight-progress'><div class='k'><b>统计进度</b><span class='badge warn'>等行情更新</span></div><div class='v'>已统计62天 · 样本已够；但行情还没到齐 · 样本已够</div><div class='v muted' style='margin-top:.35rem'>行情截至 2026-12-31</div><div class='links'><a href='#insight-progress'>进度</a><a href='#insight-progress'>能不能当真</a></div></div><div class='card insight' id='insight-pulse'><div class='k'><b>现在怎么办</b><span class='badge warn'>等行情更新</span></div><div class='v'>下一步: 先刷新信号 · 样本已够；但行情还没到齐</div><div class='v muted' style='margin-top:.35rem'>现在不要当真收益看 · 样本已够, 若无 行情未更新 则应 可当真看收益</div><div class='links'><a href='#insight-pulse'>详情</a><code>./etf do</code></div></div>
 </div>
 <div class="card insight" style="margin:.35rem 0 .75rem"><div class="k"><b>怎么看这个面板</b></div><div class="v">每天先看总览结论。需要对比影子再进研究明细；查日志才看原文备查。</div></div>
 <div class="grid kpis" style="margin-top:.75rem">
   <div class="card kpi"><div class="label">持仓</div><div class="value">物流ETF</div><div class="sub">生产模拟账户</div></div>
   <div class="card kpi"><div class="label">总资产</div><div class="value">98,688.35</div><div class="sub">累计收益 -1.31%</div></div>
-  <div class="card kpi"><div class="label">研究影子·实盘段</div><div class="value">-0.96%</div><div class="sub">C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ · 已统计62天</div></div>
+  <div class="card kpi"><div class="label">研究影子·实盘段</div><div class="value">-0.96%</div><div class="sub">C01_Q10_VT08_SOFT_OH38_EXTRA_GOLD_NQ · 已统计62天 · 行情未更新</div></div>
   <div class="card kpi"><div class="label">相对大盘</div><div class="value green">+14.08%</div><div class="sub">大盘同期 -15.04%</div></div>
 </div>
 <div style="margin:.35rem 0 .95rem"><div class="bar"><i style="width:42.3%"></i></div></div>
@@ -456,7 +456,7 @@ footer{
   策略: c01_q10_vt08_soft_oh38_xgn
   live=-0.957%  xs=+14.084%  bench=-15.041%
   from=2026-07-21  Lrets=62  持仓=物流ETF
-  行情截至: 2026-12-31
+  行情截至: 2026-12-31  DATA_LAG
   口径: live%=暖机末→今 · xs%=live−基准 · 非全样本
 ----------------------------------------
 </pre>

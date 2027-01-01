@@ -1,9 +1,9 @@
 {
-  "stamp": "2026-12-31T15:38:06",
-  "level": "READY",
-  "note": "可用 live%/xs% 做真实有效收益结论",
+  "stamp": "2027-01-01T15:58:24",
+  "level": "WAIT_DATA",
+  "note": "行情滞后; 收益字段可能仅锚日 → ./etf wait-asof",
   "market_asof": "2026-12-31",
-  "data_lag": false,
+  "data_lag": true,
   "days_live": 62,
   "thin_live": false,
   "live_return_pct": -0.957,
@@ -11,9 +11,11 @@
   "action": "🟢 买入 物流ETF",
   "market_ok": true,
   "holdings": "物流ETF",
-  "decision": "ok",
-  "blockers": [],
+  "decision": "refresh",
+  "blockers": [
+    "DATA_LAG: 行情未到 wall 日, xs 勿解读"
+  ],
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
-  "ready": true
+  "ready": false
 }

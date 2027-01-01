@@ -3,18 +3,18 @@
   "source": "pipeline",
   "date": "2026-12-31",
   "market_asof": "2026-12-31",
-  "data_lag": false,
-  "latest_stale": false,
+  "data_lag": true,
+  "latest_stale": true,
   "trading_day": {
-    "date": "2026-12-31",
-    "is_trading_day": true,
+    "date": "2027-01-01",
+    "is_trading_day": false,
     "data_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
-  "level": "READY",
-  "decision": "ok",
-  "next_action": "read_yield",
-  "readable_yield": true,
+  "level": "WAIT_DATA",
+  "decision": "refresh",
+  "next_action": "refresh",
+  "readable_yield": false,
   "days_live": 62,
   "days_to_ready": 0,
   "thin_live": false,
@@ -86,6 +86,6 @@
     "warn_n": 0
   },
   "pipeline_ok": true,
-  "pipeline_stamp": "20261230_153334",
-  "stamp": "2026-12-31T15:38:06"
+  "pipeline_stamp": "20261231_153745",
+  "stamp": "2027-01-01T15:58:24"
 }

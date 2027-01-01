@@ -1,16 +1,16 @@
 {
-  "stamp": "2026-12-31T15:38:06",
+  "stamp": "2027-01-01T15:58:24",
   "trading_day": {
-    "date": "2026-12-31",
-    "is_trading_day": true,
-    "source": "bench_calendar",
+    "date": "2027-01-01",
+    "is_trading_day": false,
+    "source": "cn_holidays_beyond_bench",
     "data_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "market_asof": "2026-12-31",
-  "data_lag": false,
+  "data_lag": true,
   "latest_time": "2026-12-31 15:37",
-  "latest_stale": false,
+  "latest_stale": true,
   "action": "🟢 买入 物流ETF",
   "market_ok": true,
   "signal_live": {
@@ -24,34 +24,34 @@
     "holdings": "物流ETF",
     "total_value": 99043.36,
     "market_asof": "2026-12-31",
-    "data_lag": false
+    "data_lag": true
   },
   "pipeline_yield": {
     "name": "c01_q10_vt08_soft_oh38_xgn",
-    "live_return_pct": -0.953,
-    "live_excess_pct": 14.8189,
-    "bench_return_pct": -15.7719,
-    "days_live": 61,
+    "live_return_pct": -0.957,
+    "live_excess_pct": 14.0837,
+    "bench_return_pct": -15.0407,
+    "days_live": 62,
     "thin_live": false,
     "live_start": "2026-07-21",
-    "holdings": "空仓",
-    "market_asof": "2026-12-30",
+    "holdings": "物流ETF",
+    "market_asof": "2026-12-31",
     "data_lag": false
   },
   "pipeline_brief": {
-    "stamp": "2026-12-30T15:33:56",
-    "market_asof": "2026-12-30",
+    "stamp": "2026-12-31T15:38:06",
+    "market_asof": "2026-12-31",
     "data_lag": false,
-    "action": "⚪ 空仓观望",
-    "market_ok": false,
-    "live_return_pct": -0.953,
-    "live_excess_pct": 14.8189,
-    "days_live": 61,
+    "action": "🟢 买入 物流ETF",
+    "market_ok": true,
+    "live_return_pct": -0.957,
+    "live_excess_pct": 14.0837,
+    "days_live": 62,
     "thin_live": false,
     "path_txt": "/home/runner/work/etf-rotation/etf-rotation/output/brief.txt",
     "path_json": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/brief.json"
   },
-  "decision": "ok",
+  "decision": "refresh",
   "days_to_ready": 0,
   "eta_note": "样本已够, 若无 DATA_LAG 则应 READY",
   "ready_level": "READY"

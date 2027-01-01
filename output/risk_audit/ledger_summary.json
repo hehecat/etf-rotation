@@ -3,39 +3,39 @@
   "path": "/home/runner/work/etf-rotation/etf-rotation/output/risk_audit/daily_scorecard.jsonl",
   "first_date": "2026-07-21",
   "last_date": "2026-12-31",
-  "readable_n": 56,
-  "lag_n": 3,
+  "readable_n": 55,
+  "lag_n": 4,
   "thin_n": 2,
   "trend_on_n": 15,
   "trend_off_n": 45,
   "prod_empty_n": 45,
   "prod_open_n": 15,
   "xs_readable": {
-    "n": 56,
+    "n": 55,
     "min": -0.203,
     "max": 16.0932,
-    "median": 2.8271,
-    "last": 14.0837,
-    "pos": 55,
+    "median": 2.7992,
+    "last": 14.8189,
+    "pos": 54,
     "neg": 1
   },
   "live_readable": {
-    "n": 56,
+    "n": 55,
     "min": -1.522,
     "max": 2.362,
     "median": -0.953,
-    "last": -0.957,
+    "last": -0.953,
     "pos": 7,
-    "neg": 41
+    "neg": 40
   },
   "last_row": {
     "date": "2026-12-31",
-    "level": "READY",
-    "readable_yield": true,
+    "level": "WAIT_DATA",
+    "readable_yield": false,
     "live_return_pct": -0.957,
     "live_excess_pct": 14.0837,
-    "data_lag": false,
-    "next_action": "read_yield",
+    "data_lag": true,
+    "next_action": "refresh",
     "action": "🟢 买入 物流ETF"
   }
 }

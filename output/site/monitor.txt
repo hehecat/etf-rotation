@@ -4,22 +4,22 @@
 --------
 c01_q10_vt08_soft_oh38  暴露= 85.5%  regime=chop×0.9  vol_src=portfolio scale=1.0  rets=62
   账户=99043.36 收益=-0.96 持仓1: 物流ETF
-  live=-0.957% xs=+14.819% bench=-15.772% anchor=100000.0 from=2026-07-21 Lrets=61
+  live=-0.957% xs=+14.084% bench=-15.041% anchor=100000.0 from=2026-07-21 Lrets=62
   注: vol_target 用组合已实现波动
 --------
 c01_q10_vt08_soft_oh38_xgn  暴露= 85.5%  regime=chop×0.9  vol_src=portfolio scale=1.0  rets=62
   账户=99043.36 收益=-0.96 持仓1: 物流ETF
-  live=-0.957% xs=+14.819% bench=-15.772% anchor=100000.0 from=2026-07-21 Lrets=61
+  live=-0.957% xs=+14.084% bench=-15.041% anchor=100000.0 from=2026-07-21 Lrets=62
   注: vol_target 用组合已实现波动
 --------
 c01_q10_vt09_oh35  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=62
   账户=98928.61 收益=-1.07 持仓1: 物流ETF
-  live=-1.071% xs=+14.705% bench=-15.772% anchor=100000.0 from=2026-07-21 Lrets=61
+  live=-1.071% xs=+13.970% bench=-15.041% anchor=100000.0 from=2026-07-21 Lrets=62
   注: vol_target 用组合已实现波动
 --------
 c01_q10_vt11  暴露= 95.0%  regime=None×1.0  vol_src=portfolio scale=1.0  rets=62
   账户=98875.2 收益=-1.12 持仓1: 物流ETF
-  live=-1.125% xs=+14.652% bench=-15.772% anchor=100000.0 from=2026-07-21 Lrets=61
+  live=-1.125% xs=+13.916% bench=-15.041% anchor=100000.0 from=2026-07-21 Lrets=62
   注: vol_target 用组合已实现波动
 --------
 告警汇总: error=0 warn=0
